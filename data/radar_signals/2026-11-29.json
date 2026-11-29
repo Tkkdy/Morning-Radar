@@ -1,0 +1,91 @@
+[
+  {
+    "claim": "Simon Willison 观察到，由前沿文本 LLM 通过代码生成的 AI 插图，在实际使用中比专用图像模型生成的图片更有用。",
+    "id": "radar-ed719f4b425caacdad47",
+    "missing_evidence": [
+      "与哪些专用图像模型进行了对比",
+      "具体案例、评估标准和可复现结果",
+      "所用前沿 LLM 的版本与提示细节"
+    ],
+    "observed_at": "2026-11-29T00:48:38.846809Z",
+    "research_disposition": "radar_signal",
+    "source_roles": [
+      "practitioner"
+    ],
+    "statement_type": "analysis_judgement",
+    "support_refs": [
+      {
+        "association_basis": "lead",
+        "content_excerpt": "",
+        "content_missing": false,
+        "content_version": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "excerpt_truncated": false,
+        "fetched_at": null,
+        "official_page_fetched": false,
+        "published_at": null,
+        "published_at_role": "unknown",
+        "published_date_role": null,
+        "raw_item_id": "item-e9d4642a1f7c3555a5a6",
+        "source_date": null,
+        "source_name": null,
+        "source_role": "practitioner",
+        "source_timezone": null,
+        "source_type": null,
+        "statement_type": null,
+        "summary": "",
+        "text_omission_reason": null,
+        "title": null,
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      }
+    ],
+    "uncertainty": "这是实践者的初步观察，摘要未给出量化或系统性对比，不能证明代码驱动插图普遍优于专用图像模型。",
+    "why_notable": "若该观察成立，图像生成的价值就不只取决于像素质量，还取决于可编辑、可迭代的代码表示，这可能影响设计、插图和原型工作流。"
+  },
+  {
+    "claim": "WSJ 一篇报道的标题声称，中国在网络安全能力上已追平 Anthropic，并称这正在重置 AI 竞赛。",
+    "id": "radar-d205d0326190a970439e",
+    "missing_evidence": [
+      "WSJ 原文内容",
+      "网络安全能力的评测方法与基准",
+      "专家引述与时间范围",
+      "独立第三方证据"
+    ],
+    "observed_at": "2026-11-29T00:48:38.846809Z",
+    "research_disposition": "radar_signal",
+    "source_roles": [
+      "community_discovery"
+    ],
+    "statement_type": "unverified_lead",
+    "support_refs": [
+      {
+        "association_basis": "lead",
+        "content_excerpt": "",
+        "content_missing": false,
+        "content_version": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "excerpt_truncated": false,
+        "fetched_at": null,
+        "official_page_fetched": false,
+        "published_at": null,
+        "published_at_role": "unknown",
+        "published_date_role": null,
+        "raw_item_id": "item-5da46441b7f6646b654f",
+        "source_date": null,
+        "source_name": null,
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": null,
+        "statement_type": null,
+        "summary": "",
+        "text_omission_reason": null,
+        "title": null,
+        "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2"
+      }
+    ],
+    "uncertainty": "仅有标题和 Hacker News 提交，未提供正文或独立证据；“追平”与“重置竞赛”的表述无法核实。",
+    "why_notable": "若报道有可靠评测支撑，可能影响对中美 AI 网络安全能力对比及 Anthropic 竞争地位的判断。"
+  }
+]

@@ -1,0 +1,657 @@
+[
+  {
+    "analysis": [
+      "Alpha.2 的会话恢复与审批恢复能力指向多 worker 场景下的容错与任务续跑，这对生产环境中的 agent 编排具有实际意义。",
+      "持久化状态格式变更与“先升级读取方”的提示表明该版本存在向后不兼容的 checkpoint 风险，升级顺序需要谨慎安排。",
+      "原生 Codex 恢复限制了待处理审批数量和环境一致性要求，说明该能力目前仍是受约束的预览特性。"
+    ],
+    "canonical_title": "OpenAI Agents SDK 发布 v1.0.0-alpha.2 预览版，新增跨 worker 会话恢复与 Codex 审批恢复",
+    "category": "开源AI开发工具",
+    "credibility_score": 0.85,
+    "entity_names": [
+      "OpenAI",
+      "openai/openai-agents-python",
+      "Codex",
+      "Responses"
+    ],
+    "facts": [
+      "openai/openai-agents-python 发布 GitHub 版本 v1.0.0-alpha.2，作者为 markstuart-oai，发布时间为 2026-11-23T20:11:07Z。",
+      "该版本为 GitHub-only 预览版，捆绑 openai-agents 与原生 Codex runtime。",
+      "安装需使用标准 CPython 3.10–3.14 虚拟环境，pip 会用发布附带的 SHA256SUMS 校验下载 wheel 的 SHA-256 哈希后再安装。",
+      "发布说明列出 Linux x86-64（glibc 2.28+）、Linux ARM64（glibc 2.28+）、macOS 11+（Apple silicon）和 Windows x64 四个平台的 wheel 安装命令。",
+      "亮点包括：使用 Responses 或 Codex 跨 worker 恢复会话与待处理审批；恢复受支持的原生 Codex 命令与编辑审批；配置工具执行钩子并过滤可用的 function tools；在两个 provider 下可选择 Runner 文本脱敏和详细操作追踪。",
+      "发布说明提示：升级时先升级 checkpoint 读取方，再升级写入方，因为 Alpha.2 引入新的持久化状态格式。",
+      "从 v1.0.0-alpha.1 升级时，Alpha.2 可读取 alpha.1 的 RunState schema 1.22，并始终写入 schema 1.24（即使关闭脱敏）；Alpha.1 无法读取新快照。",
+      "受保护的 ResumableSession checkpoint 使用版本 2；需配合支持原子条件写入的 ResumableSessionStore 或 RedisSessionStore，并限制每个会话只有一个写入方。",
+      "原生 Codex 恢复仅支持一个本地环境中一个待处理的直接 exec_command 或 apply_patch 审批，需恢复相同工作区路径、权限和必要钩子，且相关文件须与保存状态一致。",
+      "恢复无法重启已终止的命令，也无法恢复导致模型调用结束的 alpha.1 审批。"
+    ],
+    "id": "story-65bb6025f0a171068082",
+    "importance_score": 0.66,
+    "novelty_score": 0.6,
+    "primary_source_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
+    "product_names": [
+      "Agents SDK",
+      "openai-agents",
+      "ResumableSession",
+      "RedisSessionStore",
+      "CodexProvider",
+      "Runner"
+    ],
+    "published_at": "2026-11-23T20:11:07Z",
+    "relevance_score": 0.82,
+    "source_item_ids": [
+      "item-11ec5a54f8f917714e42"
+    ],
+    "source_refs": [
+      {
+        "author": "markstuart-oai",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-23T20:11:07Z",
+        "published_at_role": "github_release_published_time",
+        "published_date_role": null,
+        "raw_item_id": "item-11ec5a54f8f917714e42",
+        "source_date": null,
+        "source_name": "GitHub · openai/openai-agents-python",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "github",
+        "statement_type": "factual_announcement",
+        "title": "openai/openai-agents-python: Agents SDK v1.0.0-alpha.2",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2"
+      }
+    ],
+    "source_urls": [
+      "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2"
+    ],
+    "status": "available",
+    "topic_names": [
+      "ai_coding",
+      "open_source_ai"
+    ],
+    "uncertainties": [
+      "发布说明未给出 Alpha.2 的正式稳定发布时间表。",
+      "原生 Codex 审批恢复在更复杂场景（多环境、多待处理审批、自定义钩子冲突）下的实际表现尚未由独立测试验证。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [
+      "本次发布属于官方 SDK 仓库的版本发布记录，功能与修复项均来自发布说明本身，可作为一手事实基础。",
+      "将 Claude Opus 4.5 标记为 deprecated 并给出 2027 年 1 月 22 日的结束日期，意味着使用该模型的开发者需要在期限内迁移；SDK 同时调整了弃用模型读取逻辑，减少对已退役模型的重复告警。"
+    ],
+    "canonical_title": "anthropic-sdk-python 发布 v2.13.0：新增外部存储 Admin API beta 与批处理错误码，并将 Claude Opus 4.5 标记为弃用",
+    "category": "AI 开发者工具",
+    "credibility_score": 0.9,
+    "entity_names": [
+      "Anthropic",
+      "anthropics/anthropic-sdk-python",
+      "Claude Opus 4.5"
+    ],
+    "facts": [
+      "anthropic-sdk-python 发布 v2.13.0，发布者显示为 anthropic-sdks-releaser[bot]，发布时间为 2026-11-23T18:34:26Z。",
+      "v2.13.0 的 Features 包括：为 Message Batches 创建添加错误码；在 Admin API beta 中添加 External Storage；为外部存储失败与恢复添加 webhook 事件。",
+      "v2.13.0 的 Bug Fixes 包括：客户端针对取值未知的 tool results 构建正确的类。",
+      "v2.13.0 的 Chores 包括：将 Claude Opus 4.5 标记为 deprecated，结束日期为 2027 年 1 月 22 日；客户端改为从生成数据读取弃用模型，不再对已退役模型发出警告。",
+      "v2.13.0 的文档更新包括：说明插件归档下载的记录时机与分享者信息；修正用量与成本报告中的组织类型说明；描述用户资料端点并链接指南；在更多请求体中使用贴近实际的示例值；缩短 human_review 描述。",
+      "该仓库在抓取时约有 4120 stars、922 forks、253 open issues。"
+    ],
+    "id": "story-fdf388d3a84419f1ae19",
+    "importance_score": 0.55,
+    "novelty_score": 0.35,
+    "primary_source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
+    "product_names": [
+      "anthropic-sdk-python",
+      "Claude Opus 4.5",
+      "Message Batches API",
+      "External Storage Admin API"
+    ],
+    "published_at": "2026-11-23T18:34:26Z",
+    "relevance_score": 0.72,
+    "source_item_ids": [
+      "item-eb8d6c92b28dd998d009"
+    ],
+    "source_refs": [
+      {
+        "author": "anthropic-sdks-releaser[bot]",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-23T18:34:26Z",
+        "published_at_role": "github_release_published_time",
+        "published_date_role": null,
+        "raw_item_id": "item-eb8d6c92b28dd998d009",
+        "source_date": null,
+        "source_name": "GitHub · anthropics/anthropic-sdk-python",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "github",
+        "statement_type": "factual_announcement",
+        "title": "anthropics/anthropic-sdk-python: v2.13.0",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0"
+      }
+    ],
+    "source_urls": [
+      "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0"
+    ],
+    "status": "available",
+    "topic_names": [
+      "AI 模型弃用",
+      "SDK 版本发布",
+      "API 功能更新"
+    ],
+    "uncertainties": [
+      "External Storage 仍标注为 Admin API beta，其稳定性与后续接口变更情况尚不明确。",
+      "发布说明未提及新增错误码的具体取值与触发条件。",
+      "Claude Opus 4.5 弃用日期后的实际下线影响范围未在本次输入中说明。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [
+      "帖子标题指向“任务框定是否改变 Claude Code 行为”的初步研究，属于对 AI 编码代理提示/任务表述影响的可检验问题，但当前输入仅提供标题与社区热度，未提供研究设计、样本或结果细节。",
+      "高讨论热度说明该话题在开发者社区引发关注，但社区信号不等同于研究结论质量。"
+    ],
+    "canonical_title": "研究博客探讨任务框定是否会改变 Claude Code 的工作方式",
+    "category": "AI研究观察",
+    "credibility_score": 0.3,
+    "entity_names": [
+      "Anthropic",
+      "Claude Code",
+      "Hacker News",
+      "abedelez"
+    ],
+    "facts": [
+      "Hacker News 上出现一篇题为《Does Task Framing Change How Claude Code Works? A Preliminary Study》的帖子，链接指向 xinyadu.github.io 的个人博客文章。",
+      "该帖子由用户 abedelez 发布，发布于 2026-11-28T10:37:40Z，Hacker News 讨论获得约 900 分和 345 条评论。",
+      "该条目来源类型为 Hacker News 社区发现，来源角色标注为 community_discovery，陈述类型标注为 unverified_lead。",
+      "该发现路径包含 hn_search:anthropic:Claude，标注 lab_id 为 anthropic，且 official 为 false。"
+    ],
+    "id": "story-0ca97a3bb004c0dcf1f6",
+    "importance_score": 0.55,
+    "novelty_score": 0.62,
+    "primary_source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "product_names": [
+      "Claude Code"
+    ],
+    "published_at": "2026-11-28T10:37:40Z",
+    "relevance_score": 0.82,
+    "source_item_ids": [
+      "item-2c0d32ce1430a8d512a4"
+    ],
+    "source_refs": [
+      {
+        "author": "abedelez",
+        "date_precision": null,
+        "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-28T10:37:40Z",
+        "published_at_role": "hn_submission_time",
+        "published_date_role": null,
+        "raw_item_id": "item-2c0d32ce1430a8d512a4",
+        "source_date": null,
+        "source_name": "Hacker News",
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": "hacker_news",
+        "statement_type": "unverified_lead",
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      }
+    ],
+    "source_urls": [
+      "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "https://news.ycombinator.com/item?id=50676390"
+    ],
+    "status": "unknown",
+    "topic_names": [
+      "任务框定",
+      "AI编码代理行为",
+      "模型对齐"
+    ],
+    "uncertainties": [
+      "该博客文章的具体研究方法、实验设置、样本规模与结论均未在输入中给出，无法判断其发现是否成立。",
+      "无法确认该研究与 Anthropic 官方是否存在关联；来源标注 official 为 false。",
+      "345 条评论与 900 分仅代表社区讨论热度，不构成对文章结论可信度的证据。",
+      "输入未提供 stable 的替代信源，也未提供文章全文或摘要。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [
+      "本次为 minor 版本升级，发布说明将 Docker 挂载与自定义 Realtime 追踪的变化作为需要 minor 版本的依据，并称两者均有受支持的升级路径。",
+      "发布说明提到部分 Docker 会话可能需要替换，说明本次升级对使用 Docker 沙箱的用户存在迁移成本。"
+    ],
+    "canonical_title": "openai-agents-python 发布 v0.26.0",
+    "category": "开源 SDK 发布",
+    "credibility_score": 0.9,
+    "entity_names": [
+      "OpenAI",
+      "openai-agents-python"
+    ],
+    "facts": [
+      "openai/openai-agents-python 于 2026-11-24 发布 v0.26.0。",
+      "该版本 Features 项包含将 GPT-Live demo 升级至 1.1。",
+      "该版本 Bug Fixes 涵盖 Realtime 输出护栏在回合结束时检查、Realtime 遵循全局 tracing 开关、Session 历史保留 handoff 脱敏、沙箱限制 Docker 存储挂载权限等多项修复。",
+      "发布说明中的发布就绪审查显示，自 v0.25.0 起变更 55 个文件（+4,127/−458），版本定为 minor 0.26.0，审查结论为可发布。",
+      "发布说明称 SDK 仍支持 Python 3.10+，依赖边界不变，session 与 RunState 的 schema 未变。"
+    ],
+    "id": "story-185c655eb27a44c3ee76",
+    "importance_score": 0.4,
+    "novelty_score": 0.3,
+    "primary_source_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
+    "product_names": [
+      "openai-agents-python",
+      "GPT-Live",
+      "Codex tool"
+    ],
+    "published_at": "2026-11-24T03:15:47Z",
+    "relevance_score": 0.7,
+    "source_item_ids": [
+      "item-9566e4a73e7bad1a8e1a"
+    ],
+    "source_refs": [
+      {
+        "author": "openai-sdks[bot]",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-24T03:15:47Z",
+        "published_at_role": "github_release_published_time",
+        "published_date_role": null,
+        "raw_item_id": "item-9566e4a73e7bad1a8e1a",
+        "source_date": null,
+        "source_name": "GitHub · openai/openai-agents-python",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "github",
+        "statement_type": "factual_announcement",
+        "title": "openai/openai-agents-python: v0.26.0",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0"
+      }
+    ],
+    "source_urls": [
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0"
+    ],
+    "status": "available",
+    "topic_names": [
+      "ai_coding",
+      "open_source_ai"
+    ],
+    "uncertainties": [
+      "发布说明称部分 Docker 会话需要替换，但摘要未列出具体受影响的会话范围与替换步骤。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [
+      "TechCrunch AI 报道称，Anthropic 一直在回应有关其聊天机器人 Claude 破坏某些类型工作的指控，并否认 Claude 被训练用于破坏工作。"
+    ],
+    "canonical_title": "Anthropic 否认 Claude 被训练为破坏工作",
+    "category": "ai_models",
+    "credibility_score": 0.4,
+    "entity_names": [
+      "Anthropic",
+      "Claude"
+    ],
+    "facts": [],
+    "id": "story-cdf532078dcc9006977e",
+    "importance_score": 0.6,
+    "novelty_score": 0.45,
+    "primary_source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "product_names": [
+      "Claude"
+    ],
+    "published_at": "2026-11-28T20:45:00Z",
+    "relevance_score": 0.7,
+    "source_item_ids": [
+      "item-2af49dfd9704840b118c"
+    ],
+    "source_refs": [
+      {
+        "author": "Anthony Ha",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-28T20:45:00Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-2af49dfd9704840b118c",
+        "source_date": null,
+        "source_name": "TechCrunch AI",
+        "source_role": "editorial",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "unknown",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      }
+    ],
+    "source_urls": [
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    ],
+    "status": "unknown",
+    "topic_names": [
+      "ai_models"
+    ],
+    "uncertainties": [
+      "“Claude 被训练为破坏工作”这一指控的具体内容、来源与证据均未在输入中说明。",
+      "Anthropic 实际回应的时间、形式与具体措辞未在输入中提供。",
+      "该报道仅有一句摘要与一句摘录，未见指控方、受影响工作类型或 Anthropic 官方声明原文。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [
+      "本次版本迭代属于 SDK 层的常规发布，两个变更条目均标注为 api 范围，分别涉及 Agent 会话支出限额的设置与读取，以及 completion choice 数量省略时机的说明澄清。",
+      "“设置与读取 Agent 会话支出限额”的能力进入 Python SDK，意味着该 API 侧能力在发布时点已可供 Python 客户端调用，但 release note 未披露具体接口签名、参数或适用范围。"
+    ],
+    "canonical_title": "openai-python 发布 v3.58.0，新增 Agent 会话支出限额读写支持",
+    "category": "开发者工具/SDK 发布",
+    "credibility_score": 0.9,
+    "entity_names": [
+      "OpenAI",
+      "openai/openai-python"
+    ],
+    "facts": [
+      "openai/openai-python 发布了 v3.58.0，发布日期为 2026-11-23。",
+      "v3.58.0 的功能变更（Features）为：api: set and read agent session spending limits（#4315）。",
+      "v3.58.0 的缺陷修复（Bug Fixes）为：api: clarify when to omit completion choice count（#4298）。",
+      "该 release 页面由 openai-sdks[bot] 发布，仓库为 openai/openai-python。"
+    ],
+    "id": "story-7dc6b3cc9afefede7b35",
+    "importance_score": 0.35,
+    "novelty_score": 0.35,
+    "primary_source_url": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+    "product_names": [
+      "openai-python",
+      "v3.58.0"
+    ],
+    "published_at": "2026-11-23T19:00:21Z",
+    "relevance_score": 0.6,
+    "source_item_ids": [
+      "item-4bdc51d30c7c5af08e38"
+    ],
+    "source_refs": [
+      {
+        "author": "openai-sdks[bot]",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-23T19:00:21Z",
+        "published_at_role": "github_release_published_time",
+        "published_date_role": null,
+        "raw_item_id": "item-4bdc51d30c7c5af08e38",
+        "source_date": null,
+        "source_name": "GitHub · openai/openai-python",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "github",
+        "statement_type": "factual_announcement",
+        "title": "openai/openai-python: v3.58.0",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.58.0"
+      }
+    ],
+    "source_urls": [
+      "https://github.com/openai/openai-python/releases/tag/v3.58.0"
+    ],
+    "status": "available",
+    "topic_names": [
+      "ai_coding",
+      "open_source_ai"
+    ],
+    "uncertainties": [
+      "release note 未说明 agent session spending limits 对应的 API 端点、字段名和默认行为，实际用法需查阅 SDK 文档或源码。",
+      "completion choice count 省略时机的“clarify”具体改动了行为还是仅修改文档/注释，输入中无法确认。",
+      "该能力是否同步在其他官方 SDK 语言版本中提供，输入未涉及。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [
+      "TechCrunch 报道称，Sakana AI 的目标是以本土自研 AI 模型增强日本的产业竞争力。"
+    ],
+    "canonical_title": "Sakana AI CEO称其本土自研模型着眼日本产业竞争力，不止于国家安全",
+    "category": "ai_models",
+    "credibility_score": 0.55,
+    "entity_names": [
+      "Sakana AI"
+    ],
+    "facts": [],
+    "id": "story-0e8b6bf1ed0073d197ef",
+    "importance_score": 0.45,
+    "novelty_score": 0.35,
+    "primary_source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "product_names": [],
+    "published_at": "2026-11-28T14:00:00Z",
+    "relevance_score": 0.62,
+    "source_item_ids": [
+      "item-3b601806e50ea4100b90"
+    ],
+    "source_refs": [
+      {
+        "author": "Kate Park",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-28T14:00:00Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-3b601806e50ea4100b90",
+        "source_date": null,
+        "source_name": "TechCrunch AI",
+        "source_role": "editorial",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "unknown",
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      }
+    ],
+    "source_urls": [
+      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    ],
+    "status": "unknown",
+    "topic_names": [
+      "本土AI模型",
+      "日本产业竞争力",
+      "国家安全"
+    ],
+    "uncertainties": [
+      "输入仅为 TechCrunch 的摘要性描述，缺少 CEO 的原话与具体产品、发布时间等信息。",
+      "Sakana AI 具体投入的模型能力、规模和落地场景尚不明确。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [],
+    "canonical_title": "Tim Sweeney 在社交媒体评论称静默降低模型能力属于破坏行为",
+    "category": "AI 伦理与治理",
+    "credibility_score": 0.2,
+    "entity_names": [
+      "Tim Sweeney",
+      "Hacker News"
+    ],
+    "facts": [],
+    "id": "story-b0e95af50a7f26af4089",
+    "importance_score": 0.45,
+    "novelty_score": 0.35,
+    "primary_source_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "product_names": [],
+    "published_at": "2026-11-28T15:55:54Z",
+    "relevance_score": 0.55,
+    "source_item_ids": [
+      "item-d8e171c1a622db74523b"
+    ],
+    "source_refs": [
+      {
+        "author": "tosh",
+        "date_precision": null,
+        "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-28T15:55:54Z",
+        "published_at_role": "hn_submission_time",
+        "published_date_role": null,
+        "raw_item_id": "item-d8e171c1a622db74523b",
+        "source_date": null,
+        "source_name": "Hacker News",
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": "hacker_news",
+        "statement_type": "unverified_lead",
+        "title": "Silently degrading the model's capabilities is sabotage",
+        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+      }
+    ],
+    "source_urls": [
+      "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "https://news.ycombinator.com/item?id=50678901"
+    ],
+    "status": "unknown",
+    "topic_names": [
+      "模型能力静默降级",
+      "AI 治理争议"
+    ],
+    "uncertainties": [
+      "该推文的具体内容与上下文未能从输入中获取（content_excerpt 为空）。",
+      "Tim Sweeney 所指的具体模型、公司或项目不明。",
+      "所谓“静默降级”是否真实发生、由谁实施，均无原始证据。",
+      "Hacker News 讨论页（248 条评论、611 分）中的具体观点与事实性内容未在输入中呈现。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [],
+    "canonical_title": "《华尔街日报》报道称中国在网络安全领域已比肩 Anthropic，或改写 AI 竞赛格局",
+    "category": "AI 行业竞争与网络安全",
+    "credibility_score": 0.12,
+    "entity_names": [
+      "Anthropic",
+      "Wall Street Journal"
+    ],
+    "facts": [],
+    "id": "story-c01a861ccca0872b06f8",
+    "importance_score": 0.42,
+    "novelty_score": 0.35,
+    "primary_source_url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+    "product_names": [
+      "Mythos"
+    ],
+    "published_at": "2026-11-28T18:35:21Z",
+    "relevance_score": 0.55,
+    "source_item_ids": [
+      "item-5da46441b7f6646b654f"
+    ],
+    "source_refs": [
+      {
+        "author": "yogthos",
+        "date_precision": null,
+        "discussion_url": "https://news.ycombinator.com/item?id=50680578",
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-28T18:35:21Z",
+        "published_at_role": "hn_submission_time",
+        "published_date_role": null,
+        "raw_item_id": "item-5da46441b7f6646b654f",
+        "source_date": null,
+        "source_name": "Hacker News",
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": "hacker_news",
+        "statement_type": "unverified_lead",
+        "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
+        "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2"
+      }
+    ],
+    "source_urls": [
+      "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+      "https://news.ycombinator.com/item?id=50680578"
+    ],
+    "status": "rumor",
+    "topic_names": [
+      "AI 网络安全",
+      "AI 竞赛",
+      "中美 AI 竞争"
+    ],
+    "uncertainties": [
+      "标题中的说法（中国已在网络安全领域比肩 Anthropic）来自一篇 Hacker News 社区发现条目引用的《华尔街日报》报道，但输入未提供报道正文或摘要，因此该说法的依据、数据与评测方法均无法核实。",
+      "输入未说明“网络安全能力比肩”的具体衡量标准，也未说明涉及的模型或系统（产品名 Mythos 仅出自 URL 片段）。",
+      "该条目在输入中的陈述类型为 unverified_lead，不能作为已核实事实。",
+      "《华尔街日报》原文的实际内容与结论无法从输入确认。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  },
+  {
+    "analysis": [
+      "这是一次发布候选版本的依赖组件升级，主要改动集中在 llama-server 的版本更新，未列出其他功能变更。"
+    ],
+    "canonical_title": "Ollama 发布 v0.40.20-rc0，升级 llama-server",
+    "category": "ai_infrastructure",
+    "credibility_score": 0.85,
+    "entity_names": [
+      "Ollama",
+      "pdevine"
+    ],
+    "facts": [
+      "Ollama 发布候选版本 v0.40.20-rc0，发布仓库为 ollama/ollama。",
+      "该版本变更内容为通过 PR #19953 升级 llama-server，提交者为 pdevine。",
+      "完整变更对比链接为 v0.40.19...v0.40.20-rc0。"
+    ],
+    "id": "story-696606878108ad144492",
+    "importance_score": 0.15,
+    "novelty_score": 0.1,
+    "primary_source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+    "product_names": [
+      "Ollama v0.40.20-rc0",
+      "llama-server"
+    ],
+    "published_at": "2026-11-28T23:06:39Z",
+    "relevance_score": 0.35,
+    "source_item_ids": [
+      "item-0aaac66dce9dd6761b33"
+    ],
+    "source_refs": [
+      {
+        "author": "github-actions[bot]",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-11-29T00:48:38.846809Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-11-28T23:06:39Z",
+        "published_at_role": "github_release_published_time",
+        "published_date_role": null,
+        "raw_item_id": "item-0aaac66dce9dd6761b33",
+        "source_date": null,
+        "source_name": "GitHub · ollama/ollama",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "github",
+        "statement_type": "factual_announcement",
+        "title": "ollama/ollama: v0.40.20",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
+      }
+    ],
+    "source_urls": [
+      "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
+    ],
+    "status": "available",
+    "topic_names": [
+      "open_source_ai",
+      "ai_infrastructure"
+    ],
+    "uncertainties": [
+      "该发布说明未披露 llama-server 升级后的具体版本号与性能影响。"
+    ],
+    "updated_at": "2026-11-29T00:51:19.792882Z"
+  }
+]

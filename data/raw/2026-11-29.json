@@ -97,6 +97,7 @@
     "id": "item-2af49dfd9704840b118c",
     "language": "en-US",
     "metadata": {
+      "content_version": "c30fc342e429cae3c625",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -127,6 +128,7 @@
     "id": "item-bac1777f48c1ef94d615",
     "language": "en-US",
     "metadata": {
+      "content_version": "58105f74f392ab165f1f",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -188,6 +190,7 @@
     "id": "item-e9d4642a1f7c3555a5a6",
     "language": "en-us",
     "metadata": {
+      "content_version": "639c7c01b619496d827e",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -340,6 +343,7 @@
     "id": "item-7c875fdd7738d5e8023f",
     "language": "en-US",
     "metadata": {
+      "content_version": "771c4c7469ab37c8487f",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -431,6 +435,7 @@
     "id": "item-26a48ef67e2ddeb13327",
     "language": "en-us",
     "metadata": {
+      "content_version": "35afe7f393816475eacd",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -583,6 +588,7 @@
     "id": "item-3b601806e50ea4100b90",
     "language": "en-US",
     "metadata": {
+      "content_version": "8cc20ba9b92591d23a4b",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -46883,6 +46889,7 @@
     "id": "item-4bdc51d30c7c5af08e38",
     "language": "en",
     "metadata": {
+      "content_version": "282b52bfe8c07f7dbbcd",
       "data_anomaly": false,
       "forks": 5772,
       "official": true,
@@ -47187,6 +47194,7 @@
     "id": "item-9566e4a73e7bad1a8e1a",
     "language": "en",
     "metadata": {
+      "content_version": "c4b12cda2cab218e58d0",
       "data_anomaly": false,
       "forks": 5132,
       "official": true,
@@ -47225,6 +47233,7 @@
     "id": "item-11ec5a54f8f917714e42",
     "language": "en",
     "metadata": {
+      "content_version": "6a024552625c70810ce3",
       "data_anomaly": false,
       "forks": 5132,
       "official": true,
@@ -47605,6 +47614,7 @@
     "id": "item-eb8d6c92b28dd998d009",
     "language": "en",
     "metadata": {
+      "content_version": "0d04954890eb08005893",
       "data_anomaly": false,
       "forks": 922,
       "official": true,
@@ -49467,6 +49477,7 @@
     "id": "item-0aaac66dce9dd6761b33",
     "language": "en",
     "metadata": {
+      "content_version": "6dc73910154e4d39db1b",
       "data_anomaly": false,
       "forks": 19267,
       "official": true,
@@ -50649,6 +50660,7 @@
     "metadata": {
       "comments": 414,
       "community_signal": true,
+      "content_version": "1521046d0e4a55bbe7ed",
       "discussion_url": "https://news.ycombinator.com/item?id=50676723",
       "official": false,
       "original_url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
@@ -50709,6 +50721,7 @@
     "metadata": {
       "comments": 408,
       "community_signal": true,
+      "content_version": "4ac4ea4a75219a798b04",
       "discussion_url": "https://news.ycombinator.com/item?id=50676672",
       "official": false,
       "original_url": "https://github.com/p-e-w/heretic/issues/601",
@@ -50769,11 +50782,20 @@
     "metadata": {
       "comments": 345,
       "community_signal": true,
+      "content_version": "1b11d62621d6b1d10452",
+      "discovery_paths": [
+        "hn_search:anthropic:Claude"
+      ],
+      "discovery_reasons": [
+        "high_signal_discovery",
+        "watchlist_discovery"
+      ],
       "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+      "lab_id": "anthropic",
       "official": false,
       "original_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "score": 900,
-      "selection_reason": "high_signal_discovery",
+      "selection_reason": "watchlist_discovery",
       "source_id": "hn"
     },
     "practice_signal_kind": null,
@@ -50889,6 +50911,7 @@
     "metadata": {
       "comments": 248,
       "community_signal": true,
+      "content_version": "5cad7d77622b19ccc867",
       "discussion_url": "https://news.ycombinator.com/item?id=50678901",
       "official": false,
       "original_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
@@ -51203,6 +51226,7 @@
     "metadata": {
       "change_percent": 0.03126794481987279,
       "close": 628.9600219726562,
+      "content_version": "d2f97d7738334242d407",
       "freshness_policy": "latest_market_trading_day",
       "official": false,
       "previous_close": 609.8900146484375,
@@ -52572,6 +52596,7 @@
     "language": "en",
     "metadata": {
       "community_signal": true,
+      "content_version": "e76d113bb6c34f2788da",
       "discovery_paths": [
         "hn_search:anthropic:Anthropic"
       ],
@@ -53150,38 +53175,6 @@
     "title": "In Plain Code: Defeating Claude and ChatGPT",
     "topic_candidates": [],
     "url": "https://github.com/0x90sh/hidden-in-plain-code"
-  },
-  {
-    "author": "abedelez",
-    "company_candidates": [],
-    "content_excerpt": "",
-    "fetched_at": "2026-11-29T00:48:38.846809Z",
-    "id": "item-2c0d32ce1430a8d512a4",
-    "language": "en",
-    "metadata": {
-      "community_signal": true,
-      "discovery_paths": [
-        "hn_search:anthropic:Claude"
-      ],
-      "discussion_url": "https://news.ycombinator.com/item?id=50676390",
-      "hn_submission_time": 1795862260,
-      "lab_id": "anthropic",
-      "original_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "selection_reason": "watchlist_discovery",
-      "source_id": "hn"
-    },
-    "practice_signal_kind": null,
-    "product_candidates": [],
-    "published_at": "2026-11-28T10:37:40Z",
-    "repository_candidates": [],
-    "source_name": "Hacker News",
-    "source_role": "community_discovery",
-    "source_type": "hacker_news",
-    "statement_type": "unverified_lead",
-    "summary": "",
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "topic_candidates": [],
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
   },
   {
     "author": "espeed",
