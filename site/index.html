@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Morning Radar：可追溯的 AI、市场与开发者晨报">
-  <title>Morning Radar · 2026-11-29</title>
+  <title>Morning Radar · 2026-11-30</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <header class="hero">
     <nav><a class="brand" href="index.html">Morning Radar</a><a href="archive.html">历史晨报</a></nav>
-    <p class="eyebrow">2026-11-29 · Asia/Singapore</p>
+    <p class="eyebrow">2026-11-30 · Asia/Singapore</p>
     <h1>少而重要，事实可追溯。</h1>
     <p class="lede">AI 科技、重点公司与开发者生态的每日信号。</p>
   </header>
@@ -18,251 +18,174 @@
 <section>
   <h2>今日重点</h2>
   <div class="cards">
-<article class="brief-card" id="story-story-65bb6025f0a171068082">
+<article class="brief-card" id="story-story-3827ea0d2d0064b7185d">
   <p class="section-label">今日重点</p>
-  <h3>OpenAI Agents SDK 发布 v1.0.0-alpha.2 预览版，新增跨 worker 会话恢复与 Codex 审批恢复</h3>
-  <p>openai/openai-agents-python 发布 GitHub 版本 v1.0.0-alpha.2，作者为 markstuart-oai，发布时间为 2026-11-23T20:11:07Z。</p>
-<p class="why"><strong>为什么重要：</strong>Alpha.2 的会话恢复与审批恢复能力指向多 worker 场景下的容错与任务续跑，这对生产环境中的 agent 编排具有实际意义。</p>    <span class="status-badge">已上线</span>
+  <h3>TrojanMaxxing：通过权重空间编程对 VLM 后门进行一次性注入</h3>
+  <p>TrojanMaxxing：通过权重空间编程对 VLM 后门进行一次性注入</p>
   <div class="card-meta">
-    <a class="primary-source" href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2" rel="noopener noreferrer">
-        GitHub · openai/openai-agents-python · Release
-    </a>
+    <a class="primary-source" href="https://arxiv.org/abs/2611.27425" rel="noopener noreferrer">
+arxiv.org · 原文    </a>
+    <span class="discovery-note">经 Hacker News 发现</span>
+    <a href="https://news.ycombinator.com/item?id=50689903" rel="noopener noreferrer">Hacker News · 讨论</a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-Release 发布于 2026-11-23
+2026-11-29 在 Hacker News 提交
     </span>
   </div>
-<p class="uncertainty"><strong>不确定性：</strong>发布说明未给出 Alpha.2 的正式稳定发布时间表。</p>  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>输入仅包含 Hacker News 社区发现条目与 arXiv 摘要链接（arxiv.org/abs/2611.27425），未提供论文摘要、正文、作者或实验细节，无法核实“一次性注入 VLM 后门”的具体方法与结论。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>该版本为 GitHub-only 预览版，捆绑 openai-agents 与原生 Codex runtime。</li><li>安装需使用标准 CPython 3.10–3.14 虚拟环境，pip 会用发布附带的 SHA256SUMS 校验下载 wheel 的 SHA-256 哈希后再安装。</li><li>发布说明列出 Linux x86-64（glibc 2.28+）、Linux ARM64（glibc 2.28+）、macOS 11+（Apple silicon）和 Windows x64 四个平台的 wheel 安装命令。</li><li>亮点包括：使用 Responses 或 Codex 跨 worker 恢复会话与待处理审批；恢复受支持的原生 Codex 命令与编辑审批；配置工具执行钩子并过滤可用的 function tools；在两个 provider 下可选择 Runner 文本脱敏和详细操作追踪。</li><li>发布说明提示：升级时先升级 checkpoint 读取方，再升级写入方，因为 Alpha.2 引入新的持久化状态格式。</li><li>从 v1.0.0-alpha.1 升级时，Alpha.2 可读取 alpha.1 的 RunState schema 1.22，并始终写入 schema 1.24（即使关闭脱敏）；Alpha.1 无法读取新快照。</li><li>受保护的 ResumableSession checkpoint 使用版本 2；需配合支持原子条件写入的 ResumableSessionStore 或 RedisSessionStore，并限制每个会话只有一个写入方。</li><li>原生 Codex 恢复仅支持一个本地环境中一个待处理的直接 exec_command 或 apply_patch 审批，需恢复相同工作区路径、权限和必要钩子，且相关文件须与保存状态一致。</li><li>恢复无法重启已终止的命令，也无法恢复导致模型调用结束的 alpha.1 审批。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>持久化状态格式变更与“先升级读取方”的提示表明该版本存在向后不兼容的 checkpoint 风险，升级顺序需要谨慎安排。</li><li>原生 Codex 恢复限制了待处理审批数量和环境一致性要求，说明该能力目前仍是受约束的预览特性。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>原生 Codex 审批恢复在更复杂场景（多环境、多待处理审批、自定义钩子冲突）下的实际表现尚未由独立测试验证。</li></ul></div><div class="detail-tags">
-<span>实体：OpenAI、openai/openai-agents-python、Codex、Responses</span><span>产品：Agents SDK、openai-agents、ResumableSession、RedisSessionStore、CodexProvider、Runner</span><span>主题：ai_coding、open_source_ai</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>GitHub · openai/openai-agents-python</strong><span class="primary-indicator">主来源</span></div>
-        <div>openai/openai-agents-python: Agents SDK v1.0.0-alpha.2</div>
-<div>作者：markstuart-oai</div><div class="source-time">
-Release 发布于 2026-11-23
+<div class="detail-block"><h4>不确定性</h4><ul><li>来源被标记为 unverified_lead，且无官方一手材料，论文本身是否真实存在及其内容均未确认。</li><li>社区讨论（HN 68 条评论、192 分）仅代表关注度，不能作为事实依据。</li></ul></div><div class="detail-tags">
+<span>实体：TrojanMaxxing、arXiv</span><span>产品：VLM</span><span>主题：视觉语言模型后门、AI 安全、权重空间编程</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>arxiv.org · 原文</strong><span class="primary-indicator">主来源</span></div>
+<div class="discovery-note">经 Hacker News 发现</div>        <div>TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</div>
+<div>作者：hvp1621</div><div class="source-time">
+2026-11-29 在 Hacker News 提交
         </div>      </li></ul></div>    </div>
   </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article><article class="brief-card" id="story-story-cdf532078dcc9006977e">
-  <p class="section-label">今日重点</p>
-  <h3>Anthropic 否认 Claude 被训练为破坏工作</h3>
-  <p>Anthropic 否认 Claude 被训练为破坏工作</p>
-<p class="why"><strong>为什么重要：</strong>TechCrunch AI 报道称，Anthropic 一直在回应有关其聊天机器人 Claude 破坏某些类型工作的指控，并否认 Claude 被训练用于破坏工作。</p>  <div class="card-meta">
-    <a class="primary-source" href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" rel="noopener noreferrer">
-        TechCrunch AI · 原文
-    </a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-来源条目时间：2026-11-28
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>“Claude 被训练为破坏工作”这一指控的具体内容、来源与证据均未在输入中说明。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>不确定性</h4><ul><li>Anthropic 实际回应的时间、形式与具体措辞未在输入中提供。</li><li>该报道仅有一句摘要与一句摘录，未见指控方、受影响工作类型或 Anthropic 官方声明原文。</li></ul></div><div class="detail-tags">
-<span>实体：Anthropic、Claude</span><span>产品：Claude</span><span>主题：ai_models</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>TechCrunch AI</strong><span class="primary-indicator">主来源</span></div>
-        <div>Anthropic denies that Claude is ‘trained to sabotage work’</div>
-<div>作者：Anthony Ha</div><div class="source-time">
-来源条目时间：2026-11-28
-        </div>      </li></ul></div>    </div>
-  </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article>  </div>
+<p class="generation-note">补充分析未生成，已保留已验证事实与来源。</p></article>  </div>
 </section>
 <section>
   <h2>AI 与开源</h2>
   <div class="cards">
-<article class="brief-card" id="story-story-0ca97a3bb004c0dcf1f6">
+<article class="brief-card" id="story-story-e56be9efc712143e1e35">
   <p class="section-label">AI 与开源</p>
-  <h3>研究博客探讨任务框定是否会改变 Claude Code 的工作方式</h3>
-  <p>Hacker News 上出现一篇题为《Does Task Framing Change How Claude Code Works? A Preliminary Study》的帖子，链接指向 xinyadu.github.io 的个人博客文章。</p>
-<p class="why"><strong>为什么重要：</strong>帖子标题指向“任务框定是否改变 Claude Code 行为”的初步研究，属于对 AI 编码代理提示/任务表述影响的可检验问题，但当前输入仅提供标题与社区热度，未提供研究设计、样本或结果细节。</p>  <div class="card-meta">
-    <a class="primary-source" href="https://xinyadu.github.io/blog/claude-code-sabotage.html" rel="noopener noreferrer">
-xinyadu.github.io · 原文    </a>
-    <span class="discovery-note">经 Hacker News 发现</span>
-    <a href="https://news.ycombinator.com/item?id=50676390" rel="noopener noreferrer">Hacker News · 讨论</a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-2026-11-28 在 Hacker News 提交
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>该博客文章的具体研究方法、实验设置、样本规模与结论均未在输入中给出，无法判断其发现是否成立。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>该帖子由用户 abedelez 发布，发布于 2026-11-28T10:37:40Z，Hacker News 讨论获得约 900 分和 345 条评论。</li><li>该条目来源类型为 Hacker News 社区发现，来源角色标注为 community_discovery，陈述类型标注为 unverified_lead。</li><li>该发现路径包含 hn_search:anthropic:Claude，标注 lab_id 为 anthropic，且 official 为 false。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>高讨论热度说明该话题在开发者社区引发关注，但社区信号不等同于研究结论质量。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>无法确认该研究与 Anthropic 官方是否存在关联；来源标注 official 为 false。</li><li>345 条评论与 900 分仅代表社区讨论热度，不构成对文章结论可信度的证据。</li><li>输入未提供 stable 的替代信源，也未提供文章全文或摘要。</li></ul></div><div class="detail-tags">
-<span>实体：Anthropic、Claude Code、Hacker News、abedelez</span><span>产品：Claude Code</span><span>主题：任务框定、AI编码代理行为、模型对齐</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>xinyadu.github.io · 原文</strong><span class="primary-indicator">主来源</span></div>
-<div class="discovery-note">经 Hacker News 发现</div>        <div>Does Task Framing Change How Claude Code Works? A Preliminary Study</div>
-<div>作者：abedelez</div><div class="source-time">
-2026-11-28 在 Hacker News 提交
-        </div>      </li></ul></div>    </div>
-  </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article><article class="brief-card" id="story-story-fdf388d3a84419f1ae19">
-  <p class="section-label">AI 与开源</p>
-  <h3>anthropic-sdk-python 发布 v2.13.0：新增外部存储 Admin API beta 与批处理错误码，并将 Claude Opus 4.5 标记为弃用</h3>
-  <p>anthropic-sdk-python 发布 v2.13.0，发布者显示为 anthropic-sdks-releaser[bot]，发布时间为 2026-11-23T18:34:26Z。</p>
-<p class="why"><strong>为什么重要：</strong>本次发布属于官方 SDK 仓库的版本发布记录，功能与修复项均来自发布说明本身，可作为一手事实基础。</p>    <span class="status-badge">已上线</span>
+  <h3>Ollama 发布 v0.40.19</h3>
+  <p>Ollama 发布 v0.40.19，更新日志列出三项变更：inkling2 加快短历史、草案提案和对话快照（PR #19881）；mlxrunner 压缩 Engram 历史缓冲区（PR #19913）；升级 llama-server（PR #19917）。</p>
+    <div class="continuity-note">
+      <span class="continuity-badge">状态推进</span>
+<p><strong>相比此前：</strong>ollama 从“Ollama 发布 v0.40.19-rc0”推进到“Ollama 发布 v0.40.19”。</p><a href="briefs/2026-11-27.html#story-story-17d5bf7d6a98a9a292b7">此前：2026-11-27 · Ollama 发布 v0.40.19-rc0</a>    </div>
+<p class="why"><strong>为什么重要：</strong>这延续了 Ollama 在 MLX/Metal 后端的性能优化方向，短历史对话与草案提案提速会直接影响本地推理的交互体验。</p>    <span class="status-badge">已上线</span>
   <div class="card-meta">
-    <a class="primary-source" href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0" rel="noopener noreferrer">
-        GitHub · anthropics/anthropic-sdk-python · Release
+    <a class="primary-source" href="https://github.com/ollama/ollama/releases/tag/v0.40.19" rel="noopener noreferrer">
+        GitHub · ollama/ollama · Release
     </a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-Release 发布于 2026-11-23
+Release 发布于 2026-11-26
     </span>
   </div>
-<p class="uncertainty"><strong>不确定性：</strong>External Storage 仍标注为 Admin API beta，其稳定性与后续接口变更情况尚不明确。</p>  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>完整变更对比范围指向 v0.40.18...v0.40.19-rc0，而非最终版，该版本条目与 RC 的具体对应关系未核实；各 PR 所称性能改进幅度未量化。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>v2.13.0 的 Features 包括：为 Message Batches 创建添加错误码；在 Admin API beta 中添加 External Storage；为外部存储失败与恢复添加 webhook 事件。</li><li>v2.13.0 的 Bug Fixes 包括：客户端针对取值未知的 tool results 构建正确的类。</li><li>v2.13.0 的 Chores 包括：将 Claude Opus 4.5 标记为 deprecated，结束日期为 2027 年 1 月 22 日；客户端改为从生成数据读取弃用模型，不再对已退役模型发出警告。</li><li>v2.13.0 的文档更新包括：说明插件归档下载的记录时机与分享者信息；修正用量与成本报告中的组织类型说明；描述用户资料端点并链接指南；在更多请求体中使用贴近实际的示例值；缩短 human_review 描述。</li><li>该仓库在抓取时约有 4120 stars、922 forks、253 open issues。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>将 Claude Opus 4.5 标记为 deprecated 并给出 2027 年 1 月 22 日的结束日期，意味着使用该模型的开发者需要在期限内迁移；SDK 同时调整了弃用模型读取逻辑，减少对已退役模型的重复告警。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>发布说明未提及新增错误码的具体取值与触发条件。</li><li>Claude Opus 4.5 弃用日期后的实际下线影响范围未在本次输入中说明。</li></ul></div><div class="detail-tags">
-<span>实体：Anthropic、anthropics/anthropic-sdk-python、Claude Opus 4.5</span><span>产品：anthropic-sdk-python、Claude Opus 4.5、Message Batches API、External Storage Admin API</span><span>主题：AI 模型弃用、SDK 版本发布、API 功能更新</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>GitHub · anthropics/anthropic-sdk-python</strong><span class="primary-indicator">主来源</span></div>
-        <div>anthropics/anthropic-sdk-python: v2.13.0</div>
-<div>作者：anthropic-sdks-releaser[bot]</div><div class="source-time">
-Release 发布于 2026-11-23
+<div class="detail-block"><h4>已验证事实</h4><ul><li>Ollama 发布了 v0.40.19。</li><li>更新日志列出三项变更：inkling2 加快短历史、草案提案和对话快照（PR #19881，作者 dhiltgen）；mlxrunner 压缩 Engram 历史缓冲区（PR #19913，作者 pdevine）；升级 llama-server（PR #19917，作者 pdevine）。</li><li>完整变更对比范围：v0.40.18...v0.40.19-rc0。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>输入中的完整变更对比指向 v0.40.19-rc0，而非最终 v0.40.19，因此该版本条目与 RC 的具体对应关系未核实。</li><li>各 PR 所称的性能改进幅度在输入中未量化。</li></ul></div><div class="detail-tags">
+<span>实体：ollama/ollama、Ollama</span><span>产品：Ollama v0.40.19</span><span>主题：ai_infrastructure、open_source_ai</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>GitHub · ollama/ollama</strong><span class="primary-indicator">主来源</span></div>
+        <div>ollama/ollama: v0.40.19</div>
+<div>作者：github-actions[bot]</div><div class="source-time">
+Release 发布于 2026-11-26
         </div>      </li></ul></div>    </div>
   </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article><article class="brief-card" id="story-story-0e8b6bf1ed0073d197ef">
+</article><article class="brief-card" id="story-story-27da5ea98078cf720e73">
   <p class="section-label">AI 与开源</p>
-  <h3>Sakana AI CEO称其本土自研模型着眼日本产业竞争力，不止于国家安全</h3>
-  <p>Sakana AI CEO称其本土自研模型着眼日本产业竞争力，不止于国家安全</p>
-<p class="why"><strong>为什么重要：</strong>TechCrunch 报道称，Sakana AI 的目标是以本土自研 AI 模型增强日本的产业竞争力。</p>  <div class="card-meta">
-    <a class="primary-source" href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/" rel="noopener noreferrer">
+  <h3>Ollama 发布 v0.40.18，集中优化 MLX/Metal 后端</h3>
+  <p>Ollama 发布 v0.40.18，变更包含 PR #19808（mlx：在 Metal 上融合 Inkling residual mixing）、PR #19805（mlxrunner：跨架构共享 tensor helpers 与模型初始化）、PR #19865（llama.cpp 升级至 b12651 并移除 jetpack5 支持）、PR #19843（inkling2：加速 Metal decode、prefill 与 draft rounds）。</p>
+    <div class="continuity-note">
+      <span class="continuity-badge">状态推进</span>
+<p><strong>相比此前：</strong>ollama 从“Ollama 发布 v0.40.18-rc0，优化 Metal 上的 Inkling2 推理性能”推进到“Ollama 发布 v0.40.18”。</p><a href="briefs/2026-11-24.html#story-story-ac954020123b85944acc">此前：2026-11-24 · Ollama 发布 v0.40.18-rc0，优化 Metal 上的 Inkling2 推理性能</a>    </div>
+<p class="why"><strong>为什么重要：</strong>本次发布聚焦 MLX/Metal 性能与跨架构代码复用，移除 jetpack5 支持则可能影响部分既有部署环境。</p>    <span class="status-badge">已上线</span>
+  <div class="card-meta">
+    <a class="primary-source" href="https://github.com/ollama/ollama/releases/tag/v0.40.18" rel="noopener noreferrer">
+        GitHub · ollama/ollama · Release
+    </a>
+    <span class="primary-indicator">主来源</span>
+    <span class="source-time">
+Release 发布于 2026-11-24
+    </span>
+  </div>
+<p class="uncertainty"><strong>不确定性：</strong>对比链接指向 v0.40.18-rc0，未明确该版本是否为最终正式版。</p>  <details class="brief-details">
+    <summary>查看详情</summary>
+    <div class="detail-content">
+<div class="detail-block"><h4>已验证事实</h4><ul><li>Ollama 发布 v0.40.18，变更列表包含 PR #19808（mlx：在 Metal 上融合 Inkling residual mixing）、PR #19805（mlxrunner：跨架构共享 tensor helpers 与模型初始化）、PR #19865（llama.cpp 版本升至 b12651 并移除 jetpack5 支持）、PR #19843（inkling2：加速 Metal decode、prefill 与 draft rounds）。</li><li>完整变更对比链接为 https://github.com/ollama/ollama/compare/v0.40.17...v0.40.18-rc0。</li><li>仓库 ollama/ollama 在 GitHub 上有 188536 stars、19285 forks、4851 open issues。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>本次发布主要围绕 MLX/Metal 后端性能优化与跨架构代码复用，同时升级 llama.cpp 版本并移除对 jetpack5 的支持。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>发布说明中的对比链接指向 v0.40.18-rc0，未明确该版本是否为最终正式版。</li></ul></div><div class="detail-tags">
+<span>实体：Ollama</span><span>产品：Ollama v0.40.18</span><span>主题：ai_infrastructure、open_source_ai</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>GitHub · ollama/ollama</strong><span class="primary-indicator">主来源</span></div>
+        <div>ollama/ollama: v0.40.18</div>
+<div>作者：github-actions[bot]</div><div class="source-time">
+Release 发布于 2026-11-24
+        </div>      </li></ul></div>    </div>
+  </details>
+</article><article class="brief-card" id="story-story-7d61e5f0896109a89620">
+  <p class="section-label">AI 与开源</p>
+  <h3>印度 AI 编程初创公司 Rocket 宣布关闭，因投资者取消融资轮</h3>
+  <p>TechCrunch 报道，印度 AI 编程初创公司 Rocket 正在关闭。该公司定位对标 Lovable 和 Replit，曾获得 Accel 和 Salesforce Ventures 投资。Rocket 表示，在投资者取消一项计划中的融资轮后，公司仅剩数个月的资金跑道。</p>
+<p class="why"><strong>为什么重要：</strong>Rocket 的关闭反映出 AI 编程工具赛道竞争激烈，初创公司对后续融资高度依赖；已计划的融资轮被取消直接导致其资金耗尽，也说明该类初创公司面临的融资环境可能正在趋紧。</p>    <span class="status-badge">已宣布</span>
+  <div class="card-meta">
+    <a class="primary-source" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" rel="noopener noreferrer">
         TechCrunch AI · 原文
     </a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-来源条目时间：2026-11-28
+来源条目时间：2026-11-29
     </span>
   </div>
-<p class="uncertainty"><strong>不确定性：</strong>输入仅为 TechCrunch 的摘要性描述，缺少 CEO 的原话与具体产品、发布时间等信息。</p>  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>报道未披露 Rocket 关闭的具体时间表、员工安置方案及资产处置细节；投资者取消融资轮的具体原因也未在摘要中说明。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>不确定性</h4><ul><li>Sakana AI 具体投入的模型能力、规模和落地场景尚不明确。</li></ul></div><div class="detail-tags">
-<span>实体：Sakana AI</span><span>主题：本土AI模型、日本产业竞争力、国家安全</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+<div class="detail-block"><h4>已验证事实</h4><ul><li>TechCrunch 报道，Rocket 是印度一家对标 Lovable 和 Replit 的 AI 编程初创公司，正在关闭。</li><li>Rocket 曾获得 Accel 和 Salesforce Ventures 投资。</li><li>Rocket 表示，在投资者取消一项计划中的融资轮后，公司仅剩数个月的资金跑道。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>Rocket 的关闭反映了 AI 编程工具赛道竞争激烈，且初创公司对后续融资高度依赖。</li><li>投资者取消已计划的融资轮直接导致 Rocket 资金耗尽，说明融资环境对该类初创公司可能趋紧。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>报道未披露 Rocket 关闭的具体时间表、员工安置方案及资产处置细节。</li><li>投资者取消融资轮的具体原因未在摘要中说明。</li></ul></div><div class="detail-tags">
+<span>实体：Rocket、Accel、Salesforce Ventures、Lovable、Replit</span><span>产品：Rocket</span><span>主题：ai_coding、startup_shutdown、funding</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
         <div><strong>TechCrunch AI</strong><span class="primary-indicator">主来源</span></div>
-        <div>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</div>
-<div>作者：Kate Park</div><div class="source-time">
-来源条目时间：2026-11-28
+        <div>Rocket, an Indian rival to Lovable and Replit, is shutting down</div>
+<div>作者：Jagmeet Singh</div><div class="source-time">
+来源条目时间：2026-11-29
         </div>      </li></ul></div>    </div>
   </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article><article class="brief-card" id="story-story-b0e95af50a7f26af4089">
+</article><article class="brief-card" id="story-story-1588c3832597073f7def">
   <p class="section-label">AI 与开源</p>
-  <h3>Tim Sweeney 在社交媒体评论称静默降低模型能力属于破坏行为</h3>
-  <p>Tim Sweeney 在社交媒体评论称静默降低模型能力属于破坏行为</p>
+  <h3>Google Antigravity CLI 的 custom-agent 模式据称按不同倍率消耗配额</h3>
+  <p>Hacker News 上出现一则讨论，指向 antigravity-cli 仓库的一个 GitHub issue，声称 Google Antigravity ACP 在使用 custom-agent 模式时，每个 token 消耗的配额约为常规模式的 4 倍。该线索来自社区提交，未附可核验的一手观测或官方说明。</p>
+<p class="why"><strong>为什么重要：</strong>若该说法成立，使用 custom-agent 模式的开发者可能更快耗尽配额，直接影响 AI 编程工具的使用成本与工作流选择；但在官方确认前，不宜据此调整计费预期。</p>    <span class="status-badge">传闻</span>
   <div class="card-meta">
-    <a class="primary-source" href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" rel="noopener noreferrer">
+    <a class="primary-source" href="https://github.com/google-antigravity/antigravity-cli/issues/1890" rel="noopener noreferrer">
+github.com · 原文    </a>
+    <span class="discovery-note">经 Hacker News 发现</span>
+    <a href="https://news.ycombinator.com/item?id=50686688" rel="noopener noreferrer">Hacker News · 讨论</a>
+    <span class="primary-indicator">主来源</span>
+    <span class="source-time">
+2026-11-29 在 Hacker News 提交
+    </span>
+  </div>
+<p><strong>市场/社区：</strong>该线索在 Hacker News 获得较多关注（据输入显示为 599 分、296 条评论），但讨论热度不代表技术结论正确。</p><p class="uncertainty"><strong>不确定性：</strong>custom-agent 模式是否确实按约 4 倍倍率扣减配额尚未证实；具体倍率数值、适用范围与生效条件均不明确；该 issue 是否获得官方回应、问题是否存在或已修复，无法从输入确认。</p>  <details class="brief-details">
+    <summary>查看详情</summary>
+    <div class="detail-content">
+<div class="detail-block"><h4>分析</h4><ul><li>该条目来自 Hacker News 社区讨论，指向 GitHub issue，属于未经证实的线索，未包含可核验的一手观测或官方说明，因此不构成事实。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>custom-agent 模式是否确实按约 4 倍于常规的倍率扣减配额，未得到证实。</li><li>配额倍率的具体数值、适用范围与生效条件均不明确。</li><li>该 issue 是否获得官方回应、问题是否已修复或是否存在，均无法从输入确认。</li><li>讨论热度（599 分、296 条评论）不代表技术结论正确。</li></ul></div><div class="detail-tags">
+<span>实体：Google、Google Antigravity、antigravity-cli</span><span>产品：Google Antigravity ACP、antigravity-cli、custom-agent</span><span>主题：配额消耗、AI 编程工具计费</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>github.com · 原文</strong><span class="primary-indicator">主来源</span></div>
+<div class="discovery-note">经 Hacker News 发现</div>        <div>Google Antigravity ACP using "custom-agent" consumes 4x quota per token</div>
+<div>作者：bloopernova</div><div class="source-time">
+2026-11-29 在 Hacker News 提交
+        </div>      </li></ul></div>    </div>
+  </details>
+<p class="generation-note">输入将该条目标记为未经证实的线索（rumor），事实字段为空，分析仅来自社区讨论；本条为展示用途，未作独立核实。</p></article><article class="brief-card" id="story-story-22cdcede850d4a94eb10">
+  <p class="section-label">AI 与开源</p>
+  <h3>社区传闻称谷歌将推出新 Gemini 模型，表现优于 Neon</h3>
+  <p>Hacker News 上出现一条讨论线索，指向一则 Twitter 帖文，称谷歌将推出一款新的 Gemini 模型，且表现优于「Neon」。该说法目前仅作为社区发现信号传播，未附官方公告、技术博客或基准测试等一手材料。</p>
+<p class="why"><strong>为什么重要：</strong>若传闻属实，意味着 Google DeepMind 在 Gemini 系列上继续迭代，并可能引入新的对比对象「Neon」；但在缺乏官方确认与可验证评测的情况下，目前更适合作为待观察的市场噪音，而非可据以判断产品路线的事实。</p>    <span class="status-badge">传闻</span>
+  <div class="card-meta">
+    <a class="primary-source" href="https://twitter.com/Ar_Douillard/status/2126801364357349833" rel="noopener noreferrer">
 twitter.com · 原文    </a>
     <span class="discovery-note">经 Hacker News 发现</span>
-    <a href="https://news.ycombinator.com/item?id=50678901" rel="noopener noreferrer">Hacker News · 讨论</a>
+    <a href="https://news.ycombinator.com/item?id=50685666" rel="noopener noreferrer">Hacker News · 讨论</a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-2026-11-28 在 Hacker News 提交
+2026-11-29 在 Hacker News 提交
     </span>
   </div>
-<p class="uncertainty"><strong>不确定性：</strong>该推文的具体内容与上下文未能从输入中获取（content_excerpt 为空）。</p>  <details class="brief-details">
+<p><strong>市场/社区：</strong>该线索通过 Hacker News 提交进入社区视野，讨论入口指向原始 Twitter 帖文；输入未提供具体的评论倾向、热度数据或开发者反馈内容。</p><p class="uncertainty"><strong>不确定性：</strong>该说法属于未经证实的线索（unverified lead），仅在 Hacker News 作为社区发现信号出现，没有官方或一手证据支撑。新 Gemini 模型的身份、发布时间、规格与能力均不明确；「Neon」指代何物（另一模型、产品或项目）无法从输入中确认；「优于 Neon」没有任何可验证的基准或测试依据；传闻是否真实、是否与谷歌官方发布计划相关，均无法确认。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>不确定性</h4><ul><li>Tim Sweeney 所指的具体模型、公司或项目不明。</li><li>所谓“静默降级”是否真实发生、由谁实施，均无原始证据。</li><li>Hacker News 讨论页（248 条评论、611 分）中的具体观点与事实性内容未在输入中呈现。</li></ul></div><div class="detail-tags">
-<span>实体：Tim Sweeney、Hacker News</span><span>主题：模型能力静默降级、AI 治理争议</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+<div class="detail-block"><h4>不确定性</h4><ul><li>该说法来源为 Twitter 帖文，属于未经证实的线索（unverified lead），仅在 Hacker News 上作为社区发现信号出现，没有官方或一手证据支撑。</li><li>所谓新 Gemini 模型的身份、发布时间、规格与能力均不明确。</li><li>文中提到“Neon”指代何物（另一模型、产品或项目）无法从输入中确认。</li><li>帖文所声称的“优于 Neon”没有任何可验证的基准或测试依据。</li><li>该传闻是否真实、是否与谷歌官方发布计划相关，均无法确认。</li></ul></div><div class="detail-tags">
+<span>实体：Google DeepMind、Gemini</span><span>产品：Gemini、Neon</span><span>主题：新模型传闻、模型对比</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
         <div><strong>twitter.com · 原文</strong><span class="primary-indicator">主来源</span></div>
-<div class="discovery-note">经 Hacker News 发现</div>        <div>Silently degrading the model's capabilities is sabotage</div>
-<div>作者：tosh</div><div class="source-time">
-2026-11-28 在 Hacker News 提交
+<div class="discovery-note">经 Hacker News 发现</div>        <div>A new Gemini model coming, better than Neon</div>
+<div>作者：_hmj</div><div class="source-time">
+2026-11-29 在 Hacker News 提交
         </div>      </li></ul></div>    </div>
   </details>
-<p class="generation-note">补充分析未生成，已保留已验证事实与来源。</p></article><article class="brief-card" id="story-story-c01a861ccca0872b06f8">
-  <p class="section-label">AI 与开源</p>
-  <h3>《华尔街日报》报道称中国在网络安全领域已比肩 Anthropic，或改写 AI 竞赛格局</h3>
-  <p>《华尔街日报》报道称中国在网络安全领域已比肩 Anthropic，或改写 AI 竞赛格局</p>
-    <span class="status-badge">传闻</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2" rel="noopener noreferrer">
-wsj.com · 原文    </a>
-    <span class="discovery-note">经 Hacker News 发现</span>
-    <a href="https://news.ycombinator.com/item?id=50680578" rel="noopener noreferrer">Hacker News · 讨论</a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-2026-11-28 在 Hacker News 提交
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>标题中的说法（中国已在网络安全领域比肩 Anthropic）来自一篇 Hacker News 社区发现条目引用的《华尔街日报》报道，但输入未提供报道正文或摘要，因此该说法的依据、数据与评测方法均无法核实。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>不确定性</h4><ul><li>输入未说明“网络安全能力比肩”的具体衡量标准，也未说明涉及的模型或系统（产品名 Mythos 仅出自 URL 片段）。</li><li>该条目在输入中的陈述类型为 unverified_lead，不能作为已核实事实。</li><li>《华尔街日报》原文的实际内容与结论无法从输入确认。</li></ul></div><div class="detail-tags">
-<span>实体：Anthropic、Wall Street Journal</span><span>产品：Mythos</span><span>主题：AI 网络安全、AI 竞赛、中美 AI 竞争</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>wsj.com · 原文</strong><span class="primary-indicator">主来源</span></div>
-<div class="discovery-note">经 Hacker News 发现</div>        <div>China Has Matched Anthropic in Cybersecurity, Resetting AI Race</div>
-<div>作者：yogthos</div><div class="source-time">
-2026-11-28 在 Hacker News 提交
-        </div>      </li></ul></div>    </div>
-  </details>
-<p class="generation-note">补充分析未生成，已保留已验证事实与来源。</p></article><article class="brief-card" id="story-story-185c655eb27a44c3ee76">
-  <p class="section-label">AI 与开源</p>
-  <h3>openai-agents-python 发布 v0.26.0</h3>
-  <p>openai/openai-agents-python 于 2026-11-24 发布 v0.26.0。</p>
-<p class="why"><strong>为什么重要：</strong>本次为 minor 版本升级，发布说明将 Docker 挂载与自定义 Realtime 追踪的变化作为需要 minor 版本的依据，并称两者均有受支持的升级路径。</p>    <span class="status-badge">已上线</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://github.com/openai/openai-agents-python/releases/tag/v0.26.0" rel="noopener noreferrer">
-        GitHub · openai/openai-agents-python · Release
-    </a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-Release 发布于 2026-11-24
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>发布说明称部分 Docker 会话需要替换，但摘要未列出具体受影响的会话范围与替换步骤。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>该版本 Features 项包含将 GPT-Live demo 升级至 1.1。</li><li>该版本 Bug Fixes 涵盖 Realtime 输出护栏在回合结束时检查、Realtime 遵循全局 tracing 开关、Session 历史保留 handoff 脱敏、沙箱限制 Docker 存储挂载权限等多项修复。</li><li>发布说明中的发布就绪审查显示，自 v0.25.0 起变更 55 个文件（+4,127/−458），版本定为 minor 0.26.0，审查结论为可发布。</li><li>发布说明称 SDK 仍支持 Python 3.10+，依赖边界不变，session 与 RunState 的 schema 未变。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>发布说明提到部分 Docker 会话可能需要替换，说明本次升级对使用 Docker 沙箱的用户存在迁移成本。</li></ul></div><div class="detail-tags">
-<span>实体：OpenAI、openai-agents-python</span><span>产品：openai-agents-python、GPT-Live、Codex tool</span><span>主题：ai_coding、open_source_ai</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>GitHub · openai/openai-agents-python</strong><span class="primary-indicator">主来源</span></div>
-        <div>openai/openai-agents-python: v0.26.0</div>
-<div>作者：openai-sdks[bot]</div><div class="source-time">
-Release 发布于 2026-11-24
-        </div>      </li></ul></div>    </div>
-  </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article><article class="brief-card" id="story-story-7dc6b3cc9afefede7b35">
-  <p class="section-label">AI 与开源</p>
-  <h3>openai-python 发布 v3.58.0，新增 Agent 会话支出限额读写支持</h3>
-  <p>openai/openai-python 发布了 v3.58.0，发布日期为 2026-11-23。</p>
-<p class="why"><strong>为什么重要：</strong>本次版本迭代属于 SDK 层的常规发布，两个变更条目均标注为 api 范围，分别涉及 Agent 会话支出限额的设置与读取，以及 completion choice 数量省略时机的说明澄清。</p>    <span class="status-badge">已上线</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://github.com/openai/openai-python/releases/tag/v3.58.0" rel="noopener noreferrer">
-        GitHub · openai/openai-python · Release
-    </a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-Release 发布于 2026-11-23
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>release note 未说明 agent session spending limits 对应的 API 端点、字段名和默认行为，实际用法需查阅 SDK 文档或源码。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>v3.58.0 的功能变更（Features）为：api: set and read agent session spending limits（#4315）。</li><li>v3.58.0 的缺陷修复（Bug Fixes）为：api: clarify when to omit completion choice count（#4298）。</li><li>该 release 页面由 openai-sdks[bot] 发布，仓库为 openai/openai-python。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>“设置与读取 Agent 会话支出限额”的能力进入 Python SDK，意味着该 API 侧能力在发布时点已可供 Python 客户端调用，但 release note 未披露具体接口签名、参数或适用范围。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>completion choice count 省略时机的“clarify”具体改动了行为还是仅修改文档/注释，输入中无法确认。</li><li>该能力是否同步在其他官方 SDK 语言版本中提供，输入未涉及。</li></ul></div><div class="detail-tags">
-<span>实体：OpenAI、openai/openai-python</span><span>产品：openai-python、v3.58.0</span><span>主题：ai_coding、open_source_ai</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>GitHub · openai/openai-python</strong><span class="primary-indicator">主来源</span></div>
-        <div>openai/openai-python: v3.58.0</div>
-<div>作者：openai-sdks[bot]</div><div class="source-time">
-Release 发布于 2026-11-23
-        </div>      </li></ul></div>    </div>
-  </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article>  </div>
+<p class="generation-note">依据单条传闻类 Story 生成展示条目，事实与分析已分开，未引入输入之外的信息。</p></article>  </div>
 </section>
-<section class="radar-signals">
-  <h2>雷达信号 · 尚待验证</h2>
-  <div class="cards">
-    <article class="radar-signal">
-      <p class="section-label">尚待验证</p>
-      <h3>Simon Willison 观察到，由前沿文本 LLM 通过代码生成的 AI 插图，在实际使用中比专用图像模型生成的图片更有用。</h3>
-      <p>若该观察成立，图像生成的价值就不只取决于像素质量，还取决于可编辑、可迭代的代码表示，这可能影响设计、插图和原型工作流。</p>
-      <p class="uncertainty"><strong>不确定性：</strong>这是实践者的初步观察，摘要未给出量化或系统性对比，不能证明代码驱动插图普遍优于专用图像模型。</p>
-<p><strong>还缺：</strong>与哪些专用图像模型进行了对比；具体案例、评估标准和可复现结果；所用前沿 LLM 的版本与提示细节</p>      <div class="sources">
-<a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" rel="noopener noreferrer">simonwillison.net</a>      </div>
-    </article>
-  </div>
-</section>
+    <section><h2>方向观察</h2><div class="observation">AI 模型主题连续三日维持关注度，且由多来源、多公司事件共同支撑，显示该主题仍处于持续讨论状态。</div></section>
+    <section><h2>值得继续思考</h2><div class="observation">当 Ollama 连续几个小版本都在 MLX/Metal 上做底层融合与缓冲区压缩，这类优化累积到什么程度时，本地推理的体验差异才会被用户明确感知，而不只是体现在 PR 标题里？</div></section>
   </main>
-  <footer>市场数据仅供信息参考，不构成投资建议。生成于 2026-11-29 00:51:19.792882+00:00。</footer>
+  <footer>市场数据仅供信息参考，不构成投资建议。生成于 2026-11-30 01:40:20.449946+00:00。</footer>
 </body>
 </html>

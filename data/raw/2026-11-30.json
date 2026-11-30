@@ -97,6 +97,7 @@
     "id": "item-a3fee5fc8afbd7315b29",
     "language": "en-US",
     "metadata": {
+      "content_version": "5b9c96365301bd9e1666",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -127,6 +128,7 @@
     "id": "item-512e6210ed674ab4cd62",
     "language": "en-US",
     "metadata": {
+      "content_version": "e84583ab1c8ce95588b3",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -188,6 +190,7 @@
     "id": "item-e079ec726cf17149085d",
     "language": "en-us",
     "metadata": {
+      "content_version": "374571a60c9eb6d1d252",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -340,6 +343,7 @@
     "id": "item-8e4bba6cb4448b8e0e4d",
     "language": "en-US",
     "metadata": {
+      "content_version": "371e4b1c942e0f265a80",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -431,6 +435,7 @@
     "id": "item-e4cec6c9ac7277f2d46d",
     "language": "en-us",
     "metadata": {
+      "content_version": "dc6955cc7a1700d88366",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -583,6 +588,7 @@
     "id": "item-357dfc9cdadffc92dfd9",
     "language": "en-US",
     "metadata": {
+      "content_version": "12d825a25687e72f6551",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -48707,6 +48713,7 @@
     "id": "item-417be228cec59f8a2ed9",
     "language": "en",
     "metadata": {
+      "content_version": "e1157f3617d661783e9f",
       "data_anomaly": true,
       "forks": 35342,
       "official": true,
@@ -49506,6 +49513,7 @@
     "id": "item-5e7004317a04e455b2d7",
     "language": "en",
     "metadata": {
+      "content_version": "8b55c9b411218f7c31aa",
       "data_anomaly": false,
       "forks": 19285,
       "official": true,
@@ -49545,6 +49553,7 @@
     "id": "item-dbf3279a2f3448f95b8e",
     "language": "en",
     "metadata": {
+      "content_version": "4d706e9f85b317a01f18",
       "data_anomaly": false,
       "forks": 19285,
       "official": true,
@@ -50769,6 +50778,7 @@
     "metadata": {
       "comments": 75,
       "community_signal": true,
+      "content_version": "348982d67384aca635cc",
       "discussion_url": "https://news.ycombinator.com/item?id=50689816",
       "official": false,
       "original_url": "https://bencane.com/posts/2026-11-25-failover-often/",
@@ -50829,11 +50839,19 @@
     "metadata": {
       "comments": 109,
       "community_signal": true,
+      "discovery_paths": [
+        "hn_search:anthropic:Anthropic"
+      ],
+      "discovery_reasons": [
+        "high_signal_discovery",
+        "watchlist_discovery"
+      ],
       "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+      "lab_id": "anthropic",
       "official": false,
       "original_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "score": 180,
-      "selection_reason": "high_signal_discovery",
+      "selection_reason": "watchlist_discovery",
       "source_id": "hn"
     },
     "practice_signal_kind": null,
@@ -50859,6 +50877,7 @@
     "metadata": {
       "comments": 320,
       "community_signal": true,
+      "content_version": "b672a7f0f0fc8279ae71",
       "discussion_url": "https://news.ycombinator.com/item?id=50690685",
       "official": false,
       "original_url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
@@ -50889,6 +50908,7 @@
     "metadata": {
       "comments": 111,
       "community_signal": true,
+      "content_version": "b69f74100c8a75dcd1b6",
       "discussion_url": "https://news.ycombinator.com/item?id=50693315",
       "official": false,
       "original_url": "https://bannedfromgoogle.com/",
@@ -51009,6 +51029,7 @@
     "metadata": {
       "comments": 296,
       "community_signal": true,
+      "content_version": "ca62b712e3de3f793f8a",
       "discussion_url": "https://news.ycombinator.com/item?id=50686688",
       "official": false,
       "original_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
@@ -51039,6 +51060,7 @@
     "metadata": {
       "comments": 68,
       "community_signal": true,
+      "content_version": "918db48a1606a058abab",
       "discussion_url": "https://news.ycombinator.com/item?id=50689903",
       "official": false,
       "original_url": "https://arxiv.org/abs/2611.27425",
@@ -51069,6 +51091,7 @@
     "metadata": {
       "comments": 177,
       "community_signal": true,
+      "content_version": "57a7d77a0a1cd2c0569c",
       "discussion_url": "https://news.ycombinator.com/item?id=50681616",
       "official": false,
       "original_url": "https://tinysfo.com/",
@@ -51199,6 +51222,7 @@
     "metadata": {
       "change_percent": 0.0068106382643488205,
       "close": 274.9599914550781,
+      "content_version": "7795a67fa9be43d4a745",
       "freshness_policy": "latest_market_trading_day",
       "official": false,
       "previous_close": 273.1000061035156,
@@ -52370,38 +52394,6 @@
     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
   },
   {
-    "author": "bifftastic",
-    "company_candidates": [],
-    "content_excerpt": "",
-    "fetched_at": "2026-11-30T01:36:57.592665Z",
-    "id": "item-6b950b6de4f63ad4a76b",
-    "language": "en",
-    "metadata": {
-      "community_signal": true,
-      "discovery_paths": [
-        "hn_search:anthropic:Anthropic"
-      ],
-      "discussion_url": "https://news.ycombinator.com/item?id=50691466",
-      "hn_submission_time": 1795982042,
-      "lab_id": "anthropic",
-      "original_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "selection_reason": "watchlist_discovery",
-      "source_id": "hn"
-    },
-    "practice_signal_kind": null,
-    "product_candidates": [],
-    "published_at": "2026-11-29T19:54:02Z",
-    "repository_candidates": [],
-    "source_name": "Hacker News",
-    "source_role": "community_discovery",
-    "source_type": "hacker_news",
-    "statement_type": "unverified_lead",
-    "summary": "",
-    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-    "topic_candidates": [],
-    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
-  },
-  {
     "author": "cebert",
     "company_candidates": [],
     "content_excerpt": "",
@@ -52670,6 +52662,7 @@
     "language": "en",
     "metadata": {
       "community_signal": true,
+      "content_version": "6dfe7c6d192ae5653c7a",
       "discovery_paths": [
         "hn_search:google_deepmind:Gemini"
       ],

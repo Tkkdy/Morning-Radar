@@ -1,0 +1,46 @@
+[
+  {
+    "claim": "一篇 arXiv 论文标题声称可通过权重空间编程对 VLM 实现一次性后门注入（TrojanMaxxing）。",
+    "id": "radar-5763a74b2a6ae24ed6a4",
+    "missing_evidence": [
+      "论文摘要与实验设置",
+      "攻击成功率、基线对比和复现条件",
+      "是否经过同行评审或独立复现"
+    ],
+    "observed_at": "2026-11-30T01:36:57.592665Z",
+    "research_disposition": "radar_signal",
+    "source_roles": [
+      "community_discovery"
+    ],
+    "statement_type": "unverified_lead",
+    "support_refs": [
+      {
+        "association_basis": "lead",
+        "content_excerpt": "",
+        "content_missing": false,
+        "content_version": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "excerpt_truncated": false,
+        "fetched_at": null,
+        "official_page_fetched": false,
+        "published_at": null,
+        "published_at_role": "unknown",
+        "published_date_role": null,
+        "raw_item_id": "item-073172a228670d6ea993",
+        "source_date": null,
+        "source_name": null,
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": null,
+        "statement_type": null,
+        "summary": "",
+        "text_omission_reason": null,
+        "title": null,
+        "url": "https://arxiv.org/abs/2611.27425"
+      }
+    ],
+    "uncertainty": "目前仅有论文标题，缺少正文、实验数据和复现信息，不能确认该方法的实际效果与适用范围。",
+    "why_notable": "若成立，说明视觉语言模型的后门攻击可能更高效，对模型供应链安全和部署评估有直接影响。"
+  }
+]

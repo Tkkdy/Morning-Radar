@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T01:40:20.449946Z",
+  "judgements": [],
+  "relations": [
+    {
+      "change_summary": "ollama 从“Ollama 发布 v0.40.19-rc0”推进到“Ollama 发布 v0.40.19”。",
+      "current_story": {
+        "date": "2026-11-30",
+        "story_id": "story-e56be9efc712143e1e35"
+      },
+      "disposition": "confirmed",
+      "evidence_refs": [
+        {
+          "fact_indexes": [],
+          "story": {
+            "date": "2026-11-27",
+            "story_id": "story-17d5bf7d6a98a9a292b7"
+          }
+        },
+        {
+          "fact_indexes": [],
+          "story": {
+            "date": "2026-11-30",
+            "story_id": "story-e56be9efc712143e1e35"
+          }
+        }
+      ],
+      "previous_story": {
+        "date": "2026-11-27",
+        "story_id": "story-17d5bf7d6a98a9a292b7"
+      },
+      "rationale": "同一明确产品在相邻版本或预发布到稳定版本之间发生可验证推进。",
+      "recorded_at": "2026-11-30T01:40:20.449946Z",
+      "relation_id": "relation-c771b508e8362cf0bb2f",
+      "relation_type": "status_transition",
+      "retracts_relation_id": null
+    },
+    {
+      "change_summary": "ollama 从“Ollama 发布 v0.40.18-rc0，优化 Metal 上的 Inkling2 推理性能”推进到“Ollama 发布 v0.40.18”。",
+      "current_story": {
+        "date": "2026-11-30",
+        "story_id": "story-27da5ea98078cf720e73"
+      },
+      "disposition": "confirmed",
+      "evidence_refs": [
+        {
+          "fact_indexes": [],
+          "story": {
+            "date": "2026-11-24",
+            "story_id": "story-ac954020123b85944acc"
+          }
+        },
+        {
+          "fact_indexes": [],
+          "story": {
+            "date": "2026-11-30",
+            "story_id": "story-27da5ea98078cf720e73"
+          }
+        }
+      ],
+      "previous_story": {
+        "date": "2026-11-24",
+        "story_id": "story-ac954020123b85944acc"
+      },
+      "rationale": "同一明确产品在相邻版本或预发布到稳定版本之间发生可验证推进。",
+      "recorded_at": "2026-11-30T01:40:20.449946Z",
+      "relation_id": "relation-015c42552a0f300586a7",
+      "relation_type": "status_transition",
+      "retracts_relation_id": null
+    },
+    {
+      "change_summary": "transformers 从“Hugging Face Transformers 发布 v5.24.0，新增 Inkling 2 Mini、Apertus 1.5 等多个模型支持”推进到“Hugging Face Transformers 发布 v5.24.1 补丁版本”。",
+      "current_story": {
+        "date": "2026-11-30",
+        "story_id": "story-e65610762a6ed5d572a2"
+      },
+      "disposition": "confirmed",
+      "evidence_refs": [
+        {
+          "fact_indexes": [],
+          "story": {
+            "date": "2026-11-22",
+            "story_id": "story-43cc17199ed109dc75ad"
+          }
+        },
+        {
+          "fact_indexes": [],
+          "story": {
+            "date": "2026-11-30",
+            "story_id": "story-e65610762a6ed5d572a2"
+          }
+        }
+      ],
+      "previous_story": {
+        "date": "2026-11-22",
+        "story_id": "story-43cc17199ed109dc75ad"
+      },
+      "rationale": "同一明确产品在相邻版本或预发布到稳定版本之间发生可验证推进。",
+      "recorded_at": "2026-11-30T01:40:20.449946Z",
+      "relation_id": "relation-ac64d080574f2efaa365",
+      "relation_type": "follow_up",
+      "retracts_relation_id": null
+    }
+  ],
+  "watch_events": []
+}
