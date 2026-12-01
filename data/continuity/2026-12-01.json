@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:08:19.109272Z",
+  "judgements": [],
+  "relations": [],
+  "watch_events": [
+    {
+      "entity_anchors": [
+        "GitHub",
+        "GitHub Copilot"
+      ],
+      "event_type": "opened",
+      "expectation": "关注 GitHub Copilot 是否在 Cladue Opus 4.8 (fast) 弃用后公布替代模型或迁移建议。",
+      "matched_story_refs": [],
+      "product_anchors": [
+        "Copilot Chat",
+        "Claude Opus 4.8 (fast)"
+      ],
+      "rationale": null,
+      "recorded_at": "2026-12-01T09:08:19.109272Z",
+      "source_story_refs": [
+        {
+          "date": "2026-12-01",
+          "story_id": "story-9a4b15758c51318f4237"
+        }
+      ],
+      "topic_anchors": [
+        "模型弃用",
+        "ai_coding"
+      ],
+      "watch_id": "watch-a81d9a281900b03b4fcb"
+    },
+    {
+      "entity_anchors": [
+        "Soket AI"
+      ],
+      "event_type": "opened",
+      "expectation": "关注 Soket AI 超过 2 亿美元融资的最终金额与条款，以及其万亿参数模型在 2027 年的开发进度。",
+      "matched_story_refs": [],
+      "product_anchors": [],
+      "rationale": null,
+      "recorded_at": "2026-12-01T09:08:19.109272Z",
+      "source_story_refs": [
+        {
+          "date": "2026-12-01",
+          "story_id": "story-76a90d0c236c00cdfa5f"
+        }
+      ],
+      "topic_anchors": [
+        "万亿参数模型",
+        "AI 模型融资"
+      ],
+      "watch_id": "watch-7b42147b9dee2973c56d"
+    },
+    {
+      "entity_anchors": [
+        "Hugging Face"
+      ],
+      "event_type": "opened",
+      "expectation": "关注 Hugging Face 是否发布该报告的正文要点或数据摘要。",
+      "matched_story_refs": [],
+      "product_anchors": [],
+      "rationale": null,
+      "recorded_at": "2026-12-01T09:08:19.109272Z",
+      "source_story_refs": [
+        {
+          "date": "2026-12-01",
+          "story_id": "story-a65f523bdabbc7c25386"
+        }
+      ],
+      "topic_anchors": [
+        "open_source_ai"
+      ],
+      "watch_id": "watch-ebf2fd6cee2e8f287edd"
+    }
+  ]
+}

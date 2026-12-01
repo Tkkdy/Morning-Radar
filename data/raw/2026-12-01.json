@@ -7,6 +7,7 @@
     "id": "item-c342853d324ffd162b14",
     "language": "en-US",
     "metadata": {
+      "content_version": "65c4eb954d04af2b64b3",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -67,6 +68,7 @@
     "id": "item-fdb3aa0d023d4e8465d3",
     "language": "en-US",
     "metadata": {
+      "content_version": "b2474c1473cd6da349b2",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -97,6 +99,7 @@
     "id": "item-10d2162787d225ebcdd5",
     "language": "en-US",
     "metadata": {
+      "content_version": "e4228bf5f1771f9cbe09",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -188,6 +191,7 @@
     "id": "item-7ed52d05c039e2e416b4",
     "language": "en-US",
     "metadata": {
+      "content_version": "c4a5d595ac20c452c7c2",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -279,6 +283,7 @@
     "id": "item-dd91bbeb33a535087085",
     "language": "en-us",
     "metadata": {
+      "content_version": "5d4f4a965d9dfac165c0",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -341,6 +346,7 @@
     "id": "item-ed36a6f663ddfbb00cf6",
     "language": "en-US",
     "metadata": {
+      "content_version": "f78f2c9b4f8811a06b98",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -401,6 +407,7 @@
     "id": "item-ca05aa11881f9341a83a",
     "language": "en-US",
     "metadata": {
+      "content_version": "ddf0ed9af06840507c17",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -675,6 +682,7 @@
     "id": "item-a435f3dde9cf1dba2e55",
     "language": "en-US",
     "metadata": {
+      "content_version": "1cbc2e408e244baf48e5",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -735,6 +743,7 @@
     "id": "item-99f1203c621dbf07d918",
     "language": "en-US",
     "metadata": {
+      "content_version": "713cdd01f3ff2efecd85",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -1069,6 +1078,7 @@
     "id": "item-e0eb3f768cd9de5ba893",
     "language": "en-US",
     "metadata": {
+      "content_version": "7842408ef682d2f1c81b",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -1220,6 +1230,7 @@
     "id": "item-b4044ef81a9ea897e202",
     "language": "en-US",
     "metadata": {
+      "content_version": "e500ff2451c69ea212d2",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -1798,6 +1809,7 @@
     "id": "item-4a60cf75ab435f1bbee6",
     "language": null,
     "metadata": {
+      "content_version": "cbe977252f362a77da48",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -78779,6 +78791,7 @@
     "id": "item-76006c920dd9966c85c0",
     "language": "en",
     "metadata": {
+      "content_version": "d6ede628cdb52d4ba2ad",
       "data_anomaly": false,
       "forks": 5771,
       "official": true,
@@ -82591,11 +82604,20 @@
     "metadata": {
       "comments": 357,
       "community_signal": true,
+      "content_version": "f81c57710349095b97dc",
+      "discovery_paths": [
+        "hn_search:anthropic:Claude"
+      ],
+      "discovery_reasons": [
+        "high_signal_discovery",
+        "watchlist_discovery"
+      ],
       "discussion_url": "https://news.ycombinator.com/item?id=50698797",
+      "lab_id": "anthropic",
       "official": false,
       "original_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
       "score": 1063,
-      "selection_reason": "high_signal_discovery",
+      "selection_reason": "watchlist_discovery",
       "source_id": "hn"
     },
     "practice_signal_kind": null,
@@ -82621,11 +82643,19 @@
     "metadata": {
       "comments": 314,
       "community_signal": true,
+      "discovery_paths": [
+        "hn_search:anthropic:Anthropic"
+      ],
+      "discovery_reasons": [
+        "high_signal_discovery",
+        "watchlist_discovery"
+      ],
       "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+      "lab_id": "anthropic",
       "official": false,
       "original_url": "https://cirg.org/statements/1/",
       "score": 609,
-      "selection_reason": "high_signal_discovery",
+      "selection_reason": "watchlist_discovery",
       "source_id": "hn"
     },
     "practice_signal_kind": null,
@@ -82771,6 +82801,7 @@
     "metadata": {
       "comments": 434,
       "community_signal": true,
+      "content_version": "116a9a50e67d8c2660c3",
       "discussion_url": "https://news.ycombinator.com/item?id=50698903",
       "official": false,
       "original_url": "https://github.com/QuixiAI/nvdriver",
@@ -83071,11 +83102,19 @@
     "metadata": {
       "comments": 752,
       "community_signal": true,
+      "discovery_paths": [
+        "hn_search:anthropic:Anthropic"
+      ],
+      "discovery_reasons": [
+        "high_signal_discovery",
+        "watchlist_discovery"
+      ],
       "discussion_url": "https://news.ycombinator.com/item?id=50701252",
+      "lab_id": "anthropic",
       "official": false,
       "original_url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "score": 546,
-      "selection_reason": "high_signal_discovery",
+      "selection_reason": "watchlist_discovery",
       "source_id": "hn"
     },
     "practice_signal_kind": null,
@@ -83401,6 +83440,7 @@
     "metadata": {
       "change_percent": 0.03404652432212309,
       "close": 365.3699951171875,
+      "content_version": "6caa3d083e6b907df909",
       "freshness_policy": "latest_market_trading_day",
       "official": false,
       "previous_close": 353.3399963378906,
@@ -84886,38 +84926,6 @@
     "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
   },
   {
-    "author": "nwcs",
-    "company_candidates": [],
-    "content_excerpt": "",
-    "fetched_at": "2026-12-01T09:05:22.137799Z",
-    "id": "item-798435b83cf3d58f1ff1",
-    "language": "en",
-    "metadata": {
-      "community_signal": true,
-      "discovery_paths": [
-        "hn_search:anthropic:Anthropic"
-      ],
-      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-      "hn_submission_time": 1796079332,
-      "lab_id": "anthropic",
-      "original_url": "https://cirg.org/statements/1/",
-      "selection_reason": "watchlist_discovery",
-      "source_id": "hn"
-    },
-    "practice_signal_kind": null,
-    "product_candidates": [],
-    "published_at": "2026-11-30T22:55:32Z",
-    "repository_candidates": [],
-    "source_name": "Hacker News",
-    "source_role": "community_discovery",
-    "source_type": "hacker_news",
-    "statement_type": "unverified_lead",
-    "summary": "",
-    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-    "topic_candidates": [],
-    "url": "https://cirg.org/statements/1/"
-  },
-  {
     "author": "sumukh1",
     "company_candidates": [],
     "content_excerpt": "",
@@ -85054,6 +85062,7 @@
     "language": "en",
     "metadata": {
       "community_signal": true,
+      "content_version": "c8adb289eb9d9547768d",
       "discovery_paths": [
         "hn_search:anthropic:Anthropic"
       ],
@@ -86010,38 +86019,6 @@
     "url": "https://aiforcontentmarketing.ai/refresh-old-content-with-ai/"
   },
   {
-    "author": "nvmdbljstm",
-    "company_candidates": [],
-    "content_excerpt": "",
-    "fetched_at": "2026-12-01T09:05:22.137799Z",
-    "id": "item-a394ca0004896ded0956",
-    "language": "en",
-    "metadata": {
-      "community_signal": true,
-      "discovery_paths": [
-        "hn_search:anthropic:Claude"
-      ],
-      "discussion_url": "https://news.ycombinator.com/item?id=50698797",
-      "hn_submission_time": 1796040568,
-      "lab_id": "anthropic",
-      "original_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "selection_reason": "watchlist_discovery",
-      "source_id": "hn"
-    },
-    "practice_signal_kind": null,
-    "product_candidates": [],
-    "published_at": "2026-11-30T12:09:28Z",
-    "repository_candidates": [],
-    "source_name": "Hacker News",
-    "source_role": "community_discovery",
-    "source_type": "hacker_news",
-    "statement_type": "unverified_lead",
-    "summary": "",
-    "title": "People report Claude sabotages any ML-related projects/tasks",
-    "topic_candidates": [],
-    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
-  },
-  {
     "author": "rtmkrptn",
     "company_candidates": [],
     "content_excerpt": "",
@@ -86328,38 +86305,6 @@
     "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
     "topic_candidates": [],
     "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
-  },
-  {
-    "author": "aklein",
-    "company_candidates": [],
-    "content_excerpt": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic... https://scottaaronson.blog/?p=10405",
-    "fetched_at": "2026-12-01T09:05:22.137799Z",
-    "id": "item-087e99d9df33f6ba851f",
-    "language": "en",
-    "metadata": {
-      "community_signal": true,
-      "discovery_paths": [
-        "hn_search:anthropic:Anthropic"
-      ],
-      "discussion_url": "https://news.ycombinator.com/item?id=50701252",
-      "hn_submission_time": 1796053296,
-      "lab_id": "anthropic",
-      "original_url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "selection_reason": "watchlist_discovery",
-      "source_id": "hn"
-    },
-    "practice_signal_kind": null,
-    "product_candidates": [],
-    "published_at": "2026-11-30T15:41:36Z",
-    "repository_candidates": [],
-    "source_name": "Hacker News",
-    "source_role": "community_discovery",
-    "source_type": "hacker_news",
-    "statement_type": "unverified_lead",
-    "summary": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic... https://scottaaronson.blog/?p=10405",
-    "title": "Cryptanalytic result from Anthropic: paper title leaked",
-    "topic_candidates": [],
-    "url": "https://twitter.com/justalexoki/status/2127397764250456277"
   },
   {
     "author": "gmays",

@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-01",
+  "decisions": [
+    {
+      "evidence_value": 2,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 3,
+      "reason": "官方确认 Copilot 全平台移除该模型，影响主要交互路径，模型目录变动值得后台跟踪。",
+      "retain_for_trends": true,
+      "story_id": "story-9a4b15758c51318f4237",
+      "support_for_story_id": null,
+      "trend_links": [
+        "copilot-model-catalog-churn",
+        "provider-model-deprecation-impact"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "STORY",
+      "reader_value": 3,
+      "reason": "高热度社区项目但仅凭线索，净室 Rust Nvidia 驱动若成立将实质影响本地部署。",
+      "retain_for_trends": true,
+      "story_id": "story-630db544daf2b574a608",
+      "support_for_story_id": null,
+      "trend_links": [
+        "open-source-nvidia-kernel-driver",
+        "rust-gpu-driver-development"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "未经复现的用户报告，只作轻量提及并保留为模型行为可靠性弱信号。",
+      "retain_for_trends": true,
+      "story_id": "story-b7e83995c8bf794758de",
+      "support_for_story_id": null,
+      "trend_links": [
+        "model-behavior-reliability-reports"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "官方确认的 JetBrains 插件常规功能扩展，缺少具体清单，无结构意义。",
+      "retain_for_trends": false,
+      "story_id": "story-bc02157990d944a06aae",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "编辑来源转述的授权合作，无金额与范围细节，保留为内容授权结构演变证据。",
+      "retain_for_trends": true,
+      "story_id": "story-af6404d2056912a3b0aa",
+      "support_for_story_id": null,
+      "trend_links": [
+        "ai-news-content-licensing"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "融资金额与万亿参数计划均未确定且无独立证据，不构成可验证趋势材料。",
+      "retain_for_trends": false,
+      "story_id": "story-76a90d0c236c00cdfa5f",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 3,
+      "fact_status": "claim",
+      "placement": "STORY",
+      "reader_value": 3,
+      "reason": "前沿模型因安全推迟发布是关键产能信号，但来源仅为未核实线索，需待官方确认。",
+      "retain_for_trends": true,
+      "story_id": "story-0964d49218c944ddbc5c",
+      "support_for_story_id": null,
+      "trend_links": [
+        "frontier-model-release-delay-safety",
+        "safety-gating-of-frontier-releases"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "官方报告可作为开源生态结构数据底座，但输入无正文，仅保留为待补证据。",
+      "retain_for_trends": true,
+      "story_id": "story-a65f523bdabbc7c25386",
+      "support_for_story_id": null,
+      "trend_links": [
+        "open-weights-ecosystem-structure"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "ONE-LINER",
+      "reader_value": 1,
+      "reason": "抽象安全标准立场性文章，无具体实施内容，属装饰性治理表态。",
+      "retain_for_trends": false,
+      "story_id": "story-088374525b9214041797",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "厂商游戏合作问答且摘要截断，无技术细节或性能数据可验证。",
+      "retain_for_trends": false,
+      "story_id": "story-daa2c26459b19d5aa6b7",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "官方 SDK 弃用 Evals 与已保存提示引用，属接口层面变更，需关注迁移。",
+      "retain_for_trends": true,
+      "story_id": "story-6f3ed96785cb6909a9a8",
+      "support_for_story_id": null,
+      "trend_links": [
+        "sdk-deprecation-and-migration"
+      ]
+    },
+    {
+      "evidence_value": 0,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "官方营销客户案例，无产品形态或量化效果，无保留价值。",
+      "retain_for_trends": false,
+      "story_id": "story-145ea3c519bde08d1256",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 0,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 0,
+      "reason": "简短客户故事宣传，无模型版本、上线时间或效果数据。",
+      "retain_for_trends": false,
+      "story_id": "story-baf5407b83482d71c8dd",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "mixed",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "单日股价快照且来源非官方，无因果信息，不构成可复用趋势证据。",
+      "retain_for_trends": false,
+      "story_id": "story-e4817cc20bb685043675",
+      "support_for_story_id": null,
+      "trend_links": []
+    }
+  ],
+  "degradation_reason": null,
+  "degraded": false,
+  "enabled": true,
+  "generated_at": "2026-12-01T09:08:19.109272Z",
+  "profile_version": "1.0",
+  "shadow_mode": true
+}

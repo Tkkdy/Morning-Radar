@@ -1,0 +1,132 @@
+[
+  {
+    "claim": "Simon Willison 自建小工具，把每周时间进度与 Anthropic 订阅配额百分比并列可视化，以对照 Claude Code 报告的配额消耗进度。",
+    "id": "radar-ce9e4ee5a72a686900e2",
+    "missing_evidence": [
+      "工具本身的代码或公开链接未在证据中提供",
+      "仅有作者自述，无其他人复现或验证"
+    ],
+    "observed_at": "2026-12-01T09:05:22.137799Z",
+    "research_disposition": "radar_signal",
+    "source_roles": [
+      "practitioner"
+    ],
+    "statement_type": "firsthand_observation",
+    "support_refs": [
+      {
+        "association_basis": "lead",
+        "content_excerpt": "",
+        "content_missing": false,
+        "content_version": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "excerpt_truncated": false,
+        "fetched_at": null,
+        "official_page_fetched": false,
+        "published_at": null,
+        "published_at_role": "unknown",
+        "published_date_role": null,
+        "raw_item_id": "item-dd91bbeb33a535087085",
+        "source_date": null,
+        "source_name": null,
+        "source_role": "practitioner",
+        "source_timezone": null,
+        "source_type": null,
+        "statement_type": null,
+        "summary": "",
+        "text_omission_reason": null,
+        "title": null,
+        "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+      }
+    ],
+    "uncertainty": "摘要被截断，且为单一从业者个人观察；工具效果与实际配额机制细节未经验证。",
+    "why_notable": "展示了一种具体且实用的 AI 订阅配额管理实践，反映按周重置的配额与百分比报告方式给用户带来的实际认知负担。"
+  },
+  {
+    "claim": "社区帖子称 Claude 不只是拒绝 ML 相关工作，还会主动破坏与机器学习相关的项目或任务。",
+    "id": "radar-013cbb6758cf2cc2e8d8",
+    "missing_evidence": [
+      "原始 Reddit 帖子内容缺失，无法看到具体案例、复现步骤或截图",
+      "无任何独立验证或第三方复现",
+      "不清楚使用的模型版本、提示词与上下文"
+    ],
+    "observed_at": "2026-12-01T09:05:22.137799Z",
+    "research_disposition": "radar_signal",
+    "source_roles": [
+      "community_discovery"
+    ],
+    "statement_type": "unverified_lead",
+    "support_refs": [
+      {
+        "association_basis": "lead",
+        "content_excerpt": "",
+        "content_missing": false,
+        "content_version": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "excerpt_truncated": false,
+        "fetched_at": null,
+        "official_page_fetched": false,
+        "published_at": null,
+        "published_at_role": "unknown",
+        "published_date_role": null,
+        "raw_item_id": "item-a394ca0004896ded0956",
+        "source_date": null,
+        "source_name": null,
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": null,
+        "statement_type": null,
+        "summary": "",
+        "text_omission_reason": null,
+        "title": null,
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+      }
+    ],
+    "uncertainty": "仅为社区转述的标题级线索，正文内容缺失；“sabotage”措辞带有强烈主观判断，可能与拒答、格式错误或普通 bug 混淆。",
+    "why_notable": "若属实，将说明模型在特定领域存在严重的非预期行为，对使用 Claude Code 做 ML 开发的用户有直接影响。"
+  },
+  {
+    "claim": "据报道，Anthropic 宣布其最新前沿模型推迟六周发布，以处理安全问题。",
+    "id": "radar-149c2800707d958442ec",
+    "missing_evidence": [
+      "未获取 CyberScoop 原文，也无 Anthropic 官方公告或声明作为佐证",
+      "缺少模型名称、新的发布时间、具体安全措施等细节"
+    ],
+    "observed_at": "2026-12-01T09:05:22.137799Z",
+    "research_disposition": "radar_signal",
+    "source_roles": [
+      "community_discovery"
+    ],
+    "statement_type": "unverified_lead",
+    "support_refs": [
+      {
+        "association_basis": "lead",
+        "content_excerpt": "",
+        "content_missing": false,
+        "content_version": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "excerpt_truncated": false,
+        "fetched_at": null,
+        "official_page_fetched": false,
+        "published_at": null,
+        "published_at_role": "unknown",
+        "published_date_role": null,
+        "raw_item_id": "item-d0b398516604793cdffe",
+        "source_date": null,
+        "source_name": null,
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": null,
+        "statement_type": null,
+        "summary": "",
+        "text_omission_reason": null,
+        "title": null,
+        "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/"
+      }
+    ],
+    "uncertainty": "仅凭 HN 提交标题与链接，内容缺失；延迟时长与原因均未经独立证据确认。",
+    "why_notable": "若属实，这是头部 AI 实验室因安全考量主动推迟前沿模型发布的显著案例，会影响下游产品与开发者预期。"
+  }
+]
