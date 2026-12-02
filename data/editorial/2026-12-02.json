@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-02",
+  "decisions": [
+    {
+      "evidence_value": 3,
+      "fact_status": "verified_fact",
+      "placement": "STORY",
+      "reader_value": 4,
+      "reason": "官方预发布确认 SDK 默认运行时切换为 Codex harness 且带来破坏性迁移，对开发者实际工作流影响显著。",
+      "retain_for_trends": true,
+      "story_id": "story-7719962a17fc7ecf7cad",
+      "support_for_story_id": null,
+      "trend_links": [
+        "agent-harness-default-runtime",
+        "codex-harness-python-sdk-breakage"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "verified_fact",
+      "placement": "STORY",
+      "reader_value": 3,
+      "reason": "官方确认主动式助手向 Plus 全球放量，是助手从问答转向跨应用执行的可验证节点。",
+      "retain_for_trends": true,
+      "story_id": "story-198a702cde717ea07d1b",
+      "support_for_story_id": null,
+      "trend_links": [
+        "proactive-agent-cross-app-execution"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "仅官方博客标题与摘要，LPU 用于量子纠错解码的性能主张缺少规格和基准，保留为弱信号。",
+      "retain_for_trends": true,
+      "story_id": "story-eefe627bc0a1f6c211a8",
+      "support_for_story_id": null,
+      "trend_links": [
+        "low-latency-inference-quantum-decoding"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "仅有标题无正文，无法确认任何可复用的 harness engineering 细节。",
+      "retain_for_trends": false,
+      "story_id": "story-a013bc64c8a382268e7b",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "SUPPORT",
+      "reader_value": 1,
+      "reason": "媒体二手报道同一 Dots 发布，作为官方 Story 的补充材料。",
+      "retain_for_trends": false,
+      "story_id": "story-d33353dbf81ae7b70a22",
+      "support_for_story_id": "story-198a702cde717ea07d1b",
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "官方确认下架 Copilot 组织级模型定向预览，涉及企业模型治理能力收缩。",
+      "retain_for_trends": true,
+      "story_id": "story-154cf7eb707d9b722313",
+      "support_for_story_id": null,
+      "trend_links": [
+        "copilot-enterprise-model-governance-controls"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 3,
+      "reason": "据媒体报道 Claude 首次可进客户数据中心，若属实对数据驻留场景意义重大，但缺官方一手确认。",
+      "retain_for_trends": true,
+      "story_id": "story-b50cbea5d6687d01c7f1",
+      "support_for_story_id": null,
+      "trend_links": [
+        "frontier-model-on-premises-deployment"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "verified_fact",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "隐私设置选项更新与开发者工具及部署能力无直接关系，无趋势复用价值。",
+      "retain_for_trends": false,
+      "story_id": "story-05efc6b21c23f83b34c7",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "ONE-LINER",
+      "reader_value": 2,
+      "reason": "社区讨论有热度但无正文与可复现证据，一句带过即可。",
+      "retain_for_trends": false,
+      "story_id": "story-8a327ee05322e0786097",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 0,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "内容仅为人物肖像描述，缺少产品变更或可验证论述。",
+      "retain_for_trends": false,
+      "story_id": "story-fe216b034037e6446270",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "多语言评测扩张有助于暴露英语单语分数的盲区，但缺正文细节，保留为评测方法演进证据。",
+      "retain_for_trends": true,
+      "story_id": "story-6b45841a8d985cd67db2",
+      "support_for_story_id": null,
+      "trend_links": [
+        "multilingual-benchmark-coverage-gap"
+      ]
+    },
+    {
+      "evidence_value": 0,
+      "fact_status": "verified_fact",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "普通补丁级依赖兼容修复，无结构意义。",
+      "retain_for_trends": false,
+      "story_id": "story-192092366377f7a72324",
+      "support_for_story_id": null,
+      "trend_links": []
+    }
+  ],
+  "degradation_reason": null,
+  "degraded": false,
+  "enabled": true,
+  "generated_at": "2026-12-02T15:52:29.853983Z",
+  "profile_version": "1.0",
+  "shadow_mode": true
+}

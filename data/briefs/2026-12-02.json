@@ -1,0 +1,955 @@
+{
+  "ai_and_open_source": [
+    {
+      "continuity_contexts": [],
+      "generation_note": null,
+      "generation_reason": null,
+      "generation_status": "generated",
+      "id": "brief-3cb39cc9058a28ac07c7",
+      "market_or_community_reaction": null,
+      "section": "ai_and_open_source",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "若该报道属实，Claude 的部署形态将从公有云 API 扩展到客户本地机房，这在合规与数据驻留要求较高的场景中具有意义。",
+            "报道将 AI Factories 描述为 AWS 的全托管基础设施，Claude 作为其中的一个可选组件，而非独立的本地化产品线。"
+          ],
+          "canonical_title": "AWS 首次将 Anthropic Claude 以本地部署选项接入 AI Factories 基础设施",
+          "category": "ai_models",
+          "entity_names": [
+            "AWS",
+            "Anthropic",
+            "Claude",
+            "AI Factories"
+          ],
+          "facts": [
+            "据 TechCrunch AI 报道，Anthropic 的 Claude 成为 AWS 全托管 AI Factories 基础设施中的一个选项。",
+            "报道称这是 Claude 首次进入客户自己的数据中心。"
+          ],
+          "primary_source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "product_names": [
+            "Claude",
+            "AI Factories"
+          ],
+          "published_at": "2026-12-02T14:00:00Z",
+          "source_refs": [
+            {
+              "author": "Julie Bort",
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T14:00:00Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-9c24255ea816555a1791",
+              "source_date": null,
+              "source_name": "TechCrunch AI",
+              "source_role": "editorial",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "unknown",
+              "title": "AWS is making Anthropic Claude available on-premises for the first time",
+              "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+            }
+          ],
+          "status": "announced",
+          "story_id": "story-b50cbea5d6687d01c7f1",
+          "topic_names": [
+            "ai_models",
+            "on-premises deployment",
+            "cloud infrastructure"
+          ],
+          "uncertainties": [
+            "除 TechCrunch 的报道摘要外，尚未见 AWS 或 Anthropic 的官方公告细节，具体可用区域、定价、上线时间和部署形态均不明确。",
+            "“首次”这一表述的范围未界定，是指 Claude 首次提供本地部署，还是指首次进入客户数据中心，需原文进一步核实。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-b50cbea5d6687d01c7f1"
+      ],
+      "title": "AWS 据报首次将 Anthropic Claude 接入 AI Factories 本地部署选项",
+      "uncertainty": "尚未见 AWS 或 Anthropic 官方公告细节，具体可用区域、定价、上线时间和部署形态均不明确；“首次”的范围也未界定，需原文进一步核实。",
+      "what_happened": "据 TechCrunch AI 报道，Anthropic 的 Claude 成为 AWS 全托管 AI Factories 基础设施中的一个选项，并称这是 Claude 首次进入客户自己的数据中心。",
+      "why_it_matters": "若报道属实，Claude 的部署形态将从公有云 API 扩展到客户本地机房，这对合规与数据驻留要求较高的场景具有实际意义；AI Factories 被描述为 AWS 全托管基础设施，Claude 是其中可选组件，而非独立本地化产品线。"
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": null,
+      "generation_reason": null,
+      "generation_status": "generated",
+      "id": "brief-b8617a55f5b4c186a8e8",
+      "market_or_community_reaction": null,
+      "section": "ai_and_open_source",
+      "source_urls": [
+        "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "从标题看，文章聚焦于通过配置方式开展 harness engineering，并总结 VAKRA 对 CUGA 的经验启示。"
+          ],
+          "canonical_title": "IBM Research 博客：CUGA 从 VAKRA 学到 Harness Engineering 配置化经验",
+          "category": "ai_models",
+          "entity_names": [
+            "IBM Research",
+            "CUGA",
+            "VAKRA",
+            "Hugging Face"
+          ],
+          "facts": [
+            "Hugging Face Blog 于 2026-12-01 发布了 IBM Research 的博客文章，标题为《Harness Engineering Through Configuration: What VAKRA Taught CUGA》。",
+            "该文章由 IBM Research 发布在 Hugging Face Blog 平台。"
+          ],
+          "primary_source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "product_names": [
+            "CUGA",
+            "VAKRA"
+          ],
+          "published_at": "2026-12-01T15:50:26Z",
+          "source_refs": [
+            {
+              "author": null,
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-01T15:50:26Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-167cc122864d48b1c744",
+              "source_date": null,
+              "source_name": "Hugging Face Blog",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "factual_announcement",
+              "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+              "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+            }
+          ],
+          "status": "available",
+          "story_id": "story-a013bc64c8a382268e7b",
+          "topic_names": [
+            "harness engineering",
+            "configuration",
+            "AI agent"
+          ],
+          "uncertainties": [
+            "输入内容仅提供标题与来源，缺少文章正文，无法确认 VAKRA 与 CUGA 的具体技术细节、二者关系，以及文中所述结论。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-a013bc64c8a382268e7b"
+      ],
+      "title": "IBM Research 博客讨论 CUGA 从 VAKRA 学到的 Harness Engineering 配置化经验",
+      "uncertainty": "输入内容仅提供标题与来源，缺少文章正文，无法确认 VAKRA 与 CUGA 的具体技术细节、二者关系以及文中所述结论。",
+      "what_happened": "Hugging Face Blog 于 2026-12-01 发布了 IBM Research 的博客文章，标题为《Harness Engineering Through Configuration: What VAKRA Taught CUGA》。",
+      "why_it_matters": "从标题看，文章聚焦于通过配置方式开展 harness engineering，并总结 VAKRA 对 CUGA 的经验启示；输入未提供正文，具体技术结论尚不明确。"
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": null,
+      "generation_reason": null,
+      "generation_status": "generated",
+      "id": "brief-04bbc35ec85fda30b8ac",
+      "market_or_community_reaction": null,
+      "section": "ai_and_open_source",
+      "source_urls": [
+        "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "该博文主题表明 EVA-Bench 已推出多语言版本，并讨论了英语单语分数无法反映的多语言能力差异。"
+          ],
+          "canonical_title": "EVA-Bench 新增多语言评测版本",
+          "category": "ai_models",
+          "entity_names": [
+            "ServiceNow",
+            "Hugging Face"
+          ],
+          "facts": [
+            "Hugging Face 博客于 2026-12-02 发布了 ServiceNow AI 关于 EVA-Bench 的博文，标题为 EVA-Bench Goes Multilingual: What English Scores Don't Tell You。"
+          ],
+          "primary_source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "product_names": [
+            "EVA-Bench"
+          ],
+          "published_at": "2026-12-02T15:06:47Z",
+          "source_refs": [
+            {
+              "author": null,
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T15:06:47Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-8d911eb36001a8ea18e1",
+              "source_date": null,
+              "source_name": "Hugging Face Blog",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "factual_announcement",
+              "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+              "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+            }
+          ],
+          "status": "announced",
+          "story_id": "story-6b45841a8d985cd67db2",
+          "topic_names": [
+            "多语言评测",
+            "基准测试",
+            "AI 模型评估"
+          ],
+          "uncertainties": [
+            "输入未提供博文正文，EVA-Bench 多语言版本的具体语言范围、指标设计、发布时间与数据细节均无法确认。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-6b45841a8d985cd67db2"
+      ],
+      "title": "EVA-Bench 推出多语言评测版本",
+      "uncertainty": "输入未提供博文正文，EVA-Bench 多语言版本的具体语言范围、指标设计、发布时间与数据细节均无法确认。",
+      "what_happened": "Hugging Face 博客于 2026-12-02 发布了 ServiceNow AI 关于 EVA-Bench 的博文，标题为《EVA-Bench Goes Multilingual: What English Scores Don't Tell You》。",
+      "why_it_matters": "该博文主题表明 EVA-Bench 已推出多语言版本，并讨论了英语单语分数无法反映的多语言能力差异。"
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": null,
+      "generation_reason": null,
+      "generation_status": "generated",
+      "id": "brief-f20e1ca757f72519967b",
+      "market_or_community_reaction": null,
+      "section": "ai_and_open_source",
+      "source_urls": [
+        "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "该公告属于 GitHub 官方 Changelog 发布的产品下线通知，涉及 Copilot 企业侧的组织级模型定向能力，影响使用该预览功能的组织管理员。"
+          ],
+          "canonical_title": "GitHub 关闭 Copilot Business 与 Copilot Enterprise 定向组织模型规则预览",
+          "category": "产品公告",
+          "entity_names": [
+            "GitHub",
+            "Copilot Business",
+            "Copilot Enterprise",
+            "github.com",
+            "GHE.com"
+          ],
+          "facts": [
+            "GitHub 宣布关闭 github.com 和 GHE.com 上面向 Copilot Business 与 Copilot Enterprise 的定向组织模型规则预览。",
+            "GitHub 表示，Copilot 定向模型规则的支持将于 1 月 12 日结束。"
+          ],
+          "primary_source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+          "product_names": [
+            "Copilot Business",
+            "Copilot Enterprise"
+          ],
+          "published_at": "2026-12-01T22:10:45Z",
+          "source_refs": [
+            {
+              "author": null,
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-01T22:10:45Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-03131219414bb0369d3a",
+              "source_date": null,
+              "source_name": "GitHub Changelog",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "factual_announcement",
+              "title": "Targeted organization model rules are closing down",
+              "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+            }
+          ],
+          "status": "announced",
+          "story_id": "story-154cf7eb707d9b722313",
+          "topic_names": [
+            "AI 编程",
+            "产品下线"
+          ],
+          "uncertainties": [
+            "摘要未给出结束支持的具体年份，仅显示“1 月 12 日”。",
+            "摘要未说明关闭后替代功能或迁移方案。",
+            "摘要未说明受影响组织的具体数量或范围。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-154cf7eb707d9b722313"
+      ],
+      "title": "GitHub 关闭 Copilot Business 与 Copilot Enterprise 定向组织模型规则预览",
+      "uncertainty": "摘要未给出结束支持的具体年份，仅显示“1 月 12 日”；未说明关闭后的替代功能或迁移方案，也未说明受影响组织的具体数量或范围。",
+      "what_happened": "GitHub 宣布关闭 github.com 和 GHE.com 上面向 Copilot Business 与 Copilot Enterprise 的定向组织模型规则预览，并表示该支持将于 1 月 12 日结束。",
+      "why_it_matters": "该官方 Changelog 通知涉及 Copilot 企业侧的组织级模型定向能力，影响使用该预览功能的组织管理员。"
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": "补充分析未生成，已保留已验证事实与来源。",
+      "generation_reason": "recovery_budget_unavailable",
+      "generation_status": "fallback_no_analysis",
+      "id": "brief-72f05b62ac6390901a64",
+      "market_or_community_reaction": null,
+      "section": "ai_and_open_source",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "https://news.ycombinator.com/item?id=50724017"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [],
+          "canonical_title": "Simon Willison 文章讨论：代码驱动的 AI 插图比图像生成模型生成的图片更有用",
+          "category": "AI 工具与方法论讨论",
+          "entity_names": [
+            "Simon Willison",
+            "Hacker News"
+          ],
+          "facts": [],
+          "primary_source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "product_names": [],
+          "published_at": "2026-12-02T01:56:11Z",
+          "source_refs": [
+            {
+              "author": "gmays",
+              "date_precision": null,
+              "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T01:56:11Z",
+              "published_at_role": "hn_submission_time",
+              "published_date_role": null,
+              "raw_item_id": "item-d925c1cea36b58b53323",
+              "source_date": null,
+              "source_name": "Hacker News",
+              "source_role": "community_discovery",
+              "source_timezone": null,
+              "source_type": "hacker_news",
+              "statement_type": "unverified_lead",
+              "title": "Code-driven AI illustrations are more useful than images from image models",
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+            }
+          ],
+          "status": "unknown",
+          "story_id": "story-8a327ee05322e0786097",
+          "topic_names": [
+            "AI 插图生成",
+            "代码驱动可视化",
+            "图像生成模型"
+          ],
+          "uncertainties": [
+            "输入仅含标题、链接与 Hacker News 讨论元数据（359 分、175 条评论），无正文摘要，因此无法确认文章的具体论证、示例与结论。",
+            "原文链接指向 simonwillison.net 2026/Nov/28 的博文，但输入未提供文章内容，其主张细节与证据范围均不可核实。",
+            "该条目来源类型为 community_discovery、statement_type 为 unverified_lead，标题中的比较判断是否成立尚无一手测试证据支持。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-8a327ee05322e0786097"
+      ],
+      "title": "Simon Willison 文章讨论：代码驱动的 AI 插图比图像生成模型生成的图片更有用",
+      "uncertainty": "输入仅含标题、链接与 Hacker News 讨论元数据（359 分、175 条评论），无正文摘要，因此无法确认文章的具体论证、示例与结论。",
+      "what_happened": "Simon Willison 文章讨论：代码驱动的 AI 插图比图像生成模型生成的图片更有用",
+      "why_it_matters": null
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": "本次成稿使用已验证的已有分析。",
+      "generation_reason": "recovery_budget_unavailable",
+      "generation_status": "fallback_existing_analysis",
+      "id": "brief-6bfd6f7e29d7e98c2623",
+      "market_or_community_reaction": null,
+      "section": "ai_and_open_source",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "该条目属于官方渠道的发布，但提供的摘要与正文摘录只有对肖像图片的描述，未包含关于智能体如何重塑软件工程的具体论述或产品变更信息。",
+            "来源将其归入官方一手来源，并标记为高优先级、事实性公告，这提示该文章可能是面向开发者工具与智能体主题的人物介绍或系列内容，而非新产品发布。"
+          ],
+          "canonical_title": "Google 介绍 Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "category": "AI 开发者工具",
+          "entity_names": [
+            "Google",
+            "Google Antigravity",
+            "Varun Mohan"
+          ],
+          "facts": [
+            "Google AI 博客于 2026-11-30 发布一篇由 Lindsay Schneider 撰写的文章，标题为《How agents are reshaping software engineering》，URL 为 https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/。",
+            "该条目将 Varun Mohan 称为 Google Antigravity 负责人，并配有一张其在户外微笑、戴眼镜、穿深绿色针织 polo 衫的肖像图。"
+          ],
+          "primary_source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "product_names": [
+            "Google Antigravity"
+          ],
+          "published_at": "2026-11-30T17:00:00Z",
+          "source_refs": [
+            {
+              "author": "Lindsay Schneider",
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-11-30T17:00:00Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-af6f245f558be2b21504",
+              "source_date": null,
+              "source_name": "Google AI",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "factual_announcement",
+              "title": "How agents are reshaping software engineering",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+            }
+          ],
+          "status": "unknown",
+          "story_id": "story-fe216b034037e6446270",
+          "topic_names": [
+            "AI 智能体",
+            "软件工程"
+          ],
+          "uncertainties": [
+            "摘要与正文摘录仅有图片描述，无法确认文章中关于智能体重塑软件工程的具体观点、案例或数据。",
+            "无法确认 Varun Mohan 在 Google Antigravity 中的具体职责范围以及该项目的当前阶段。",
+            "该内容是否涉及产品发布、功能更新或纯属人物访谈，现有输入不足以判断。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-fe216b034037e6446270"
+      ],
+      "title": "Google 介绍 Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+      "uncertainty": "摘要与正文摘录仅有图片描述，无法确认文章中关于智能体重塑软件工程的具体观点、案例或数据。",
+      "what_happened": "Google AI 博客于 2026-11-30 发布一篇由 Lindsay Schneider 撰写的文章，标题为《How agents are reshaping software engineering》，URL 为 https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/。",
+      "why_it_matters": "该条目属于官方渠道的发布，但提供的摘要与正文摘录只有对肖像图片的描述，未包含关于智能体如何重塑软件工程的具体论述或产品变更信息。"
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": "本次成稿使用已验证的已有分析。",
+      "generation_reason": "recovery_budget_unavailable",
+      "generation_status": "fallback_existing_analysis",
+      "id": "brief-daaf9cebf23cc0cd732a",
+      "market_or_community_reaction": null,
+      "section": "ai_and_open_source",
+      "source_urls": [
+        "https://github.com/openai/openai-python/releases/tag/v3.62.2"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "这是一次补丁级（patch）发布，变更范围仅限一项依赖兼容性修复，没有新增功能或破坏性变更。",
+            "修复表明在新版 websockets 17 发布后，openai-python 的 realtime 可选依赖需要更新以保持可用。"
+          ],
+          "canonical_title": "openai-python 发布 v3.62.2，修复 realtime extra 对 websockets 17 的支持",
+          "category": "open_source_ai",
+          "entity_names": [
+            "OpenAI",
+            "openai/openai-python"
+          ],
+          "facts": [
+            "openai/openai-python 发布 v3.62.2 版本，发布日期为 2026-12-02。",
+            "该版本修复了 api 模块的缺陷：在 realtime extra 中支持 websockets 17（对应 issue #4359，commit 358c61e）。"
+          ],
+          "primary_source_url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+          "product_names": [
+            "openai-python",
+            "websockets"
+          ],
+          "published_at": "2026-12-02T02:35:18Z",
+          "source_refs": [
+            {
+              "author": "openai-sdks[bot]",
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T02:35:18Z",
+              "published_at_role": "github_release_published_time",
+              "published_date_role": null,
+              "raw_item_id": "item-0abb83084e8c2bbed409",
+              "source_date": null,
+              "source_name": "GitHub · openai/openai-python",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "github",
+              "statement_type": "factual_announcement",
+              "title": "openai/openai-python: v3.62.2",
+              "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2"
+            }
+          ],
+          "status": "available",
+          "story_id": "story-192092366377f7a72324",
+          "topic_names": [
+            "ai_coding",
+            "open_source_ai"
+          ],
+          "uncertainties": []
+        }
+      ],
+      "story_ids": [
+        "story-192092366377f7a72324"
+      ],
+      "title": "openai-python 发布 v3.62.2，修复 realtime extra 对 websockets 17 的支持",
+      "uncertainty": null,
+      "what_happened": "openai/openai-python 发布 v3.62.2 版本，发布日期为 2026-12-02。",
+      "why_it_matters": "这是一次补丁级（patch）发布，变更范围仅限一项依赖兼容性修复，没有新增功能或破坏性变更。"
+    }
+  ],
+  "cognitive_extension": "如果 OpenAI Agents SDK 的根 API 默认运行与 Codex CLI 相同的 agent loop，而经典 Python loop 仅作为 openai_agents.classic 保留，这是否意味着 OpenAI 正在把“智能体运行时”与“应用侧编排”分离，并让 Codex 成为默认执行层？",
+  "date": "2026-12-02",
+  "developer_discussions": [],
+  "direction_observation": null,
+  "generated_at": "2026-12-02T15:52:29.853983Z",
+  "market_and_companies": [],
+  "other_reading": [],
+  "radar_signals": [],
+  "run_stats": {
+    "active_channel_count": 4,
+    "after_global_cap": 2829,
+    "ai_brief_batch_failed": true,
+    "ai_brief_batch_failures": 1,
+    "ai_brief_batches": 3,
+    "ai_brief_fallback": true,
+    "ai_brief_item_fallbacks": 3,
+    "ai_brief_recovery_attempts": 0,
+    "ai_brief_recovery_budget_exhausted": true,
+    "ai_brief_recovery_successes": 0,
+    "ai_brief_story_inputs": 11,
+    "ai_classify_completion_tokens": 1083,
+    "ai_classify_finish_stop": 1,
+    "ai_classify_prompt_tokens": 6800,
+    "ai_classify_reasoning_tokens": 0,
+    "ai_completion_tokens": 12303,
+    "ai_direction_fallback": true,
+    "ai_direction_fallback_reason": "AI daily input character limit exceeded",
+    "ai_evaluate_editorial_completion_tokens": 1025,
+    "ai_evaluate_editorial_finish_stop": 1,
+    "ai_evaluate_editorial_prompt_tokens": 9436,
+    "ai_evaluate_editorial_reasoning_tokens": 0,
+    "ai_input_characters": 118514,
+    "ai_maximum_input_characters": 120000,
+    "ai_merge_story_completion_tokens": 4340,
+    "ai_merge_story_finish_stop": 12,
+    "ai_merge_story_prompt_tokens": 12017,
+    "ai_merge_story_reasoning_tokens": 0,
+    "ai_model": "deepseek-v4-flash",
+    "ai_prompt_tokens": 53275,
+    "ai_provider": "deepseek",
+    "ai_reasoning_tokens": 427,
+    "ai_resolve_research_cases_completion_tokens": 789,
+    "ai_resolve_research_cases_finish_stop": 1,
+    "ai_resolve_research_cases_prompt_tokens": 1945,
+    "ai_resolve_research_cases_reasoning_tokens": 427,
+    "ai_score_story_completion_tokens": 1973,
+    "ai_score_story_finish_stop": 12,
+    "ai_score_story_prompt_tokens": 13897,
+    "ai_score_story_reasoning_tokens": 0,
+    "ai_signal_inputs": 2,
+    "ai_write_brief_completion_tokens": 3093,
+    "ai_write_brief_finish_stop": 2,
+    "ai_write_brief_prompt_tokens": 9180,
+    "ai_write_brief_reasoning_tokens": 0,
+    "aihot_enabled": false,
+    "completion_tokens": 12303,
+    "configured_seed_count": 10,
+    "continuity_budget_skipped": 1,
+    "continuity_candidates": 18,
+    "continuity_character_budget_available": 0,
+    "continuity_input_chars": 0,
+    "continuity_judgement_inputs": 0,
+    "continuity_logical_ai_calls": 0,
+    "continuity_network_requests": 0,
+    "continuity_relation_inputs": 0,
+    "continuity_watch_inputs": 0,
+    "direction_signal_inputs": 1,
+    "dry_run": false,
+    "editorial_decisions": 12,
+    "editorial_degraded": false,
+    "editorial_enabled": true,
+    "editorial_shadow_mode": true,
+    "fixture_mode": false,
+    "historical_story_candidates": 127,
+    "judgement_candidates": 0,
+    "judgement_created": 0,
+    "judgement_deep_review_calls": 0,
+    "judgement_deep_review_triggers": 0,
+    "judgement_direct_revisions": 0,
+    "judgement_updates": 0,
+    "judgements_created": 0,
+    "logical_ai_calls": 29,
+    "logical_ai_tasks": 29,
+    "main_brief_items": 10,
+    "model": "deepseek-v4-flash",
+    "needs_review": 0,
+    "network_ai_requests": 29,
+    "open_watches_considered": 20,
+    "other_reading_items": 0,
+    "overturned": 0,
+    "practitioners_with_active_channels": 4,
+    "prompt_tokens": 53275,
+    "provider": "deepseek",
+    "provider_circuit_opened": false,
+    "provider_circuit_reason": "",
+    "radar_signals": 0,
+    "radar_signals_displayed": 0,
+    "radar_signals_generated": 0,
+    "radar_signals_suppressed_as_visible_brief_duplicates": 0,
+    "reasoning_tokens": 427,
+    "recent_24h": 133,
+    "relation_ai_inputs": 0,
+    "relation_confirmed": 0,
+    "relation_deterministic": 0,
+    "relation_rejected": 0,
+    "relation_unresolved": 18,
+    "relations_confirmed": 0,
+    "relations_rejected": 0,
+    "relations_unresolved": 18,
+    "research_cases": 2,
+    "research_duplicate_cases": 0,
+    "research_input_characters": 3805,
+    "research_invalid_cases": 0,
+    "research_logical_ai_calls": 1,
+    "research_missing_cases": 0,
+    "research_omitted_cases": 0,
+    "research_truncated_fields": 1,
+    "research_unknown_cases": 0,
+    "research_unresolved": 2,
+    "research_verified_story_candidates": 0,
+    "revised": 0,
+    "routine_market_suppressed": 1,
+    "signals": 2,
+    "stories": 12,
+    "story_candidate_input": 15,
+    "structured_watches_opened": 4,
+    "task": "daily_pipeline",
+    "tendency_logical_ai_calls": 0,
+    "tendency_workflow_status": "persisted_projection",
+    "threshold_eligible_stories": 11,
+    "total_displayed_items": 10,
+    "watch_inputs": 0,
+    "watch_matches": 0
+  },
+  "tendencies": [],
+  "timezone": "Asia/Singapore",
+  "top_stories": [
+    {
+      "continuity_contexts": [],
+      "generation_note": null,
+      "generation_reason": null,
+      "generation_status": "generated",
+      "id": "brief-1d6cc6b0e8ebd7aa56ce",
+      "market_or_community_reaction": null,
+      "section": "top_stories",
+      "source_urls": [
+        "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "v1.0.0-alpha.3 属于命名空间与默认运行时行为的破坏性调整：根 API 由经典 Python loop 切换为 Codex harness，旧工作流需显式迁移到 openai_agents.classic。",
+            "以绑定 SHA-256 摘要的 wheel 直链分发而非 PyPI，说明该阶段仅面向可控环境验证，依赖供应链需手动锁定版本与摘要。",
+            "官方提示按发行名称未锁定安装可能选中 v0，意味着 v0 与 v1 在两套并行语义下共存，迁移期存在误装与 API 混用风险。"
+          ],
+          "canonical_title": "OpenAI Agents SDK 发布 v1.0.0-alpha.3，默认以 Codex harness 驱动 Python 智能体",
+          "category": "open_source_ai",
+          "entity_names": [
+            "OpenAI",
+            "openai/openai-agents-python",
+            "Codex"
+          ],
+          "facts": [
+            "OpenAI Agents SDK 发布 v1.0.0-alpha.3，为 GitHub 上的预发布版本，未发布到 PyPI。",
+            "该版本在 Python 进程内运行与 Codex CLI 相同的 agent loop，应用负责提供工具、访问控制、审批与存储。",
+            "从 openai_agents 导入 Agent 与 Runner 现在选择 Codex，wheel 中已包含编译后的 engine。",
+            "现有 Python 工作流可使用 openai_agents.classic（含 Voice 与 Python 模型适配器），语音到语音应用使用 openai_agents.realtime。",
+            "Codex agent 可对工具结果作出反应、压缩长对话，并在另一个 worker 上恢复已保存的 checkpoint。",
+            "与 alpha.2 不同，此版本使用 openai_agents 命名空间，且根 API 始终运行 Codex，根层面没有 agents 别名或 provider 切换。",
+            "该 GitHub-only 预发布提供四个平台 wheel 和 SHA256SUMS，面向 64 位 CPython 3.10 至 3.14 环境。",
+            "wheel 覆盖 Linux x86-64（glibc 2.28+）、Linux ARM64（glibc 2.28+）、macOS 11+ Apple Silicon 与 Windows x64。",
+            "按发行名称进行未锁定版本的安装可能选中 v0。",
+            "运行首个 turn 需设置 OPENAI_API_KEY 与 OPENAI_MODEL，请求会产生计费。",
+            "迁移路径：保留 Python loop 需将 from agents import Agent, Runner 改为 from openai_agents.classic import Agent, Runner；Realtime 导入移至 openai_agents.realtime；使用 Codex 时从 openai_agents 导入 Agent 与 Runner、从 openai_agents.codex 导入 Codex 工具，并读取 result.output_text 而非 Classic 的 result.final_output。",
+            "代码与已保存的对话不会自动迁移，官方建议在独立环境中测试，并在验证兼容性前将现有对话保留在原 loop 上。"
+          ],
+          "primary_source_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+          "product_names": [
+            "OpenAI Agents SDK",
+            "openai_agents",
+            "openai_agents.classic",
+            "openai_agents.realtime",
+            "openai_agents.codex"
+          ],
+          "published_at": "2026-12-02T08:37:55Z",
+          "source_refs": [
+            {
+              "author": "markstuart-oai",
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T08:37:55Z",
+              "published_at_role": "github_release_published_time",
+              "published_date_role": null,
+              "raw_item_id": "item-fe9f3047591c3d654359",
+              "source_date": null,
+              "source_name": "GitHub · openai/openai-agents-python",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "github",
+              "statement_type": "factual_announcement",
+              "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.3",
+              "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
+            }
+          ],
+          "status": "available",
+          "story_id": "story-7719962a17fc7ecf7cad",
+          "topic_names": [
+            "ai_coding",
+            "open_source_ai",
+            "agent_sdk"
+          ],
+          "uncertainties": [
+            "官方未说明该预发布版本在真实生产负载下的稳定性与性能表现。",
+            "包装含编译后的 engine，其具体实现与平台二进制行为未在发布说明中展开。",
+            "Codex 与 Classic 两套 loop 长期并存或最终统一的时间表未披露。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-7719962a17fc7ecf7cad"
+      ],
+      "title": "OpenAI Agents SDK 发布 v1.0.0-alpha.3，根 API 默认切换至 Codex harness",
+      "uncertainty": "官方未说明该预发布版本在真实生产负载下的稳定性与性能表现；编译后 engine 的具体实现与平台二进制行为未在发布说明中展开；Codex 与 Classic 两套 loop 长期并存或最终统一的时间表未披露。",
+      "what_happened": "OpenAI 在 GitHub 发布 openai-agents-python v1.0.0-alpha.3 预发布版本，未上传至 PyPI。该版本在 Python 进程内运行与 Codex CLI 相同的 agent loop，应用负责提供工具、访问控制、审批与存储。从 openai_agents 导入 Agent 与 Runner 现在默认选择 Codex，wheel 中已包含编译后的 engine。现有 Python 工作流可通过 openai_agents.classic 保留经典 loop，语音到语音应用使用 openai_agents.realtime。此次发布提供四个平台 wheel 与 SHA256SUMS，覆盖 64 位 CPython 3.10 至 3.14。",
+      "why_it_matters": "这是命名空间与默认运行时行为的破坏性调整：根 API 从经典 Python loop 切换为 Codex harness，旧工作流需显式迁移到 openai_agents.classic。以 wheel 直链而非 PyPI 分发，并提示未锁定版本安装可能选中 v0，说明迁移期存在误装与 API 混用风险，依赖供应链需手动锁定版本与摘要。"
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": null,
+      "generation_reason": null,
+      "generation_status": "generated",
+      "id": "brief-eb392f78629730b79fb5",
+      "market_or_community_reaction": null,
+      "section": "top_stories",
+      "source_urls": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "Dots 的发布将 ChatGPT 的定位从对话式问答扩展到跨应用的主动任务执行，可能改变用户对助手主动性的预期。",
+            "OpenAI 选择先向 ChatGPT Plus 付费订阅用户开放，属于分层放量策略，后续可能扩大覆盖范围。"
+          ],
+          "canonical_title": "OpenAI 向全球 ChatGPT Plus 用户推出 Dots 主动式助手",
+          "category": "产品发布",
+          "entity_names": [
+            "OpenAI",
+            "ChatGPT Plus"
+          ],
+          "facts": [
+            "OpenAI 宣布 Dots 已在全球范围内向 ChatGPT Plus 用户开放。",
+            "OpenAI 称 Dots 是一款主动式助手，可处理日常事务、跨应用工作，并在家庭和工作场景中提供帮助。"
+          ],
+          "primary_source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "product_names": [
+            "ChatGPT",
+            "Dots"
+          ],
+          "published_at": "2026-12-02T00:00:00Z",
+          "source_refs": [
+            {
+              "author": null,
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T00:00:00Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-02aec8b53abe4b2322f6",
+              "source_date": null,
+              "source_name": "OpenAI News",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "factual_announcement",
+              "title": "Bringing dots to more people in ChatGPT",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+            }
+          ],
+          "status": "available",
+          "story_id": "story-198a702cde717ea07d1b",
+          "topic_names": [
+            "AI 助手",
+            "产品发布"
+          ],
+          "uncertainties": [
+            "摘要未说明 Dots 支持的具体应用范围、平台限制与地区例外。",
+            "摘要未说明 Dots 是否会在未来向免费用户开放，也未披露定价或用量限制细节。"
+          ]
+        },
+        {
+          "analysis": [
+            "TechCrunch 报道称，OpenAI 将 Dots 代理推广至 ChatGPT Plus 用户，并同步更新 ChatGPT 移动应用设计，新增 Dots 标签页。"
+          ],
+          "canonical_title": "OpenAI 向 ChatGPT Plus 推出 Dots 代理并更新移动应用设计",
+          "category": "产品发布",
+          "entity_names": [
+            "OpenAI",
+            "ChatGPT Plus"
+          ],
+          "facts": [],
+          "primary_source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "product_names": [
+            "ChatGPT",
+            "Dots"
+          ],
+          "published_at": "2026-12-02T14:35:00Z",
+          "source_refs": [
+            {
+              "author": "Ivan Mehta",
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T14:35:00Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-d0f803352d4b5c46ae6a",
+              "source_date": null,
+              "source_name": "TechCrunch AI",
+              "source_role": "editorial",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "unknown",
+              "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+            }
+          ],
+          "status": "announced",
+          "story_id": "story-d33353dbf81ae7b70a22",
+          "topic_names": [
+            "AI 代理"
+          ],
+          "uncertainties": [
+            "Dots 代理的具体功能、可用范围与上线时间仅有媒体标题和摘要描述，尚无官方一手确认。",
+            "ChatGPT 移动应用新增 Dots 标签页的细节与生效范围尚不明确。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-198a702cde717ea07d1b",
+        "story-d33353dbf81ae7b70a22"
+      ],
+      "title": "OpenAI 向全球 ChatGPT Plus 用户推出 Dots 主动式助手",
+      "uncertainty": "官方摘要未说明 Dots 支持的具体应用范围、平台限制与地区例外，也未说明是否会向免费用户开放或披露定价与用量限制；移动应用新增 Dots 标签页的细节仅来自媒体报道，尚无一手指南。",
+      "what_happened": "OpenAI 宣布 Dots 已在全球范围内向 ChatGPT Plus 用户开放。OpenAI 称 Dots 是一款主动式助手，可处理日常事务、跨应用工作，并在家庭和工作场景中提供帮助。TechCrunch 另报道称，ChatGPT 移动应用同步更新设计，新增 Dots 标签页。",
+      "why_it_matters": "Dots 将 ChatGPT 的定位从对话式问答扩展到跨应用的主动任务执行，可能改变用户对助手主动性的预期。OpenAI 选择先向付费订阅用户开放，属于分层放量策略。"
+    },
+    {
+      "continuity_contexts": [],
+      "generation_note": null,
+      "generation_reason": null,
+      "generation_status": "generated",
+      "id": "brief-3e3cfdf2769aed86ac40",
+      "market_or_community_reaction": "NVIDIA 最近交易日股价变动约 -3.7%，但该价格变化可能由多种因素共同导致，不构成与本次公告的因果确认。",
+      "section": "top_stories",
+      "source_urls": [
+        "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+      ],
+      "story_contexts": [
+        {
+          "analysis": [
+            "该公告将低延迟 AI 推理硬件（LPU）的应用场景扩展至量子纠错解码，表明 NVIDIA 试图把 AI 加速能力与量子计算工作负载结合。",
+            "由于来源为 NVIDIA 官方开发者博客，其内容可作为产品定位和功能声明的原始事实底座，但具体性能与实现细节仍需后续技术材料或独立测试验证。"
+          ],
+          "canonical_title": "NVIDIA 发布 Groq 3 LPX，用语言处理单元加速量子纠错解码",
+          "category": "AI基础设施与量子计算",
+          "entity_names": [
+            "NVIDIA",
+            "Groq"
+          ],
+          "facts": [
+            "NVIDIA 开发者博客发布了一篇由 Shane Caldwell 撰写的文章，标题为《Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX》。",
+            "文章摘要指出，NVIDIA Groq 3 LPX 中的语言处理单元（LPU）专为低延迟 AI 推理设计。",
+            "文章摘要称，这些 LPU 为量子纠错解码提供了一种新方法。"
+          ],
+          "primary_source_url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "product_names": [
+            "NVIDIA Groq 3 LPX",
+            "语言处理单元（LPU）"
+          ],
+          "published_at": "2026-12-02T15:10:00Z",
+          "source_refs": [
+            {
+              "author": "Shane Caldwell",
+              "date_precision": null,
+              "discussion_url": null,
+              "fetched_at": "2026-12-02T15:46:06.702263Z",
+              "practice_signal_kind": null,
+              "published_at": "2026-12-02T15:10:00Z",
+              "published_at_role": "feed_entry_time",
+              "published_date_role": null,
+              "raw_item_id": "item-c304407594bd76da7368",
+              "source_date": null,
+              "source_name": "NVIDIA Developer Blog",
+              "source_role": "official_primary",
+              "source_timezone": null,
+              "source_type": "rss",
+              "statement_type": "factual_announcement",
+              "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+              "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+            }
+          ],
+          "status": "announced",
+          "story_id": "story-eefe627bc0a1f6c211a8",
+          "topic_names": [
+            "量子纠错解码",
+            "低延迟 AI 推理",
+            "量子工作负载"
+          ],
+          "uncertainties": [
+            "输入材料仅为文章标题和摘要，未提供 Groq 3 LPX 的具体规格、LPU 数量、量子纠错解码的延迟指标或基准测试结果。",
+            "摘要未说明“量子工作负载”具体涵盖哪些量子纠错码或应用场景。",
+            "NVIDIA Groq 3 LPX 的产品状态（如是否已可用、发布时间表）未在输入中明确。"
+          ]
+        }
+      ],
+      "story_ids": [
+        "story-eefe627bc0a1f6c211a8"
+      ],
+      "title": "NVIDIA 发布 Groq 3 LPX，以语言处理单元加速量子纠错解码",
+      "uncertainty": "输入材料仅为文章标题和摘要，未提供 Groq 3 LPX 的具体规格、LPU 数量、量子纠错解码的延迟指标或基准测试结果；未说明具体涵盖哪些量子纠错码或应用场景；产品可用状态与发布时间表未在输入中明确。",
+      "what_happened": "NVIDIA 开发者博客发布文章《Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX》，称 Groq 3 LPX 中的语言处理单元（LPU）专为低延迟 AI 推理设计，并为量子纠错解码提供一种新方法。",
+      "why_it_matters": "该公告将低延迟 AI 推理硬件的应用场景扩展至量子纠错解码，表明 NVIDIA 试图把 AI 加速能力与量子计算工作负载结合。"
+    }
+  ],
+  "trend_radar": [],
+  "watch_next": [
+    "关注 Dots 在 ChatGPT Plus 之外是否向免费用户或其他地区扩展，以及其支持的应用范围是否公开更多细节。",
+    "关注 NVIDIA 是否发布 Groq 3 LPX 在量子纠错解码上的具体延迟指标、基准测试或可用性信息。",
+    "关注 AWS 或 Anthropic 是否发布关于 Claude 在 AI Factories 本地部署的官方公告，并披露可用区域、定价与上线时间。",
+    "关注 GitHub 是否说明 Copilot 定向组织模型规则预览关闭后的替代方案或迁移路径。"
+  ]
+}
