@@ -37,6 +37,7 @@
     "id": "item-4346a676d698d15a2edc",
     "language": "en-us",
     "metadata": {
+      "content_version": "cfa5a0f5e485a7b0f990",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -67,6 +68,7 @@
     "id": "item-b3750d9742861c19501d",
     "language": "en-US",
     "metadata": {
+      "content_version": "2c0fe8017837d8276120",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -97,6 +99,7 @@
     "id": "item-c86dc9c84cf7f4909bc1",
     "language": "en-US",
     "metadata": {
+      "content_version": "5ed00825708eb39df778",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -128,6 +131,7 @@
     "id": "item-7fb88366096936502558",
     "language": null,
     "metadata": {
+      "content_version": "7d760fbbcf479ffeb68b",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -188,6 +192,7 @@
     "id": "item-954a5cab6888cd47b95a",
     "language": "en-US",
     "metadata": {
+      "content_version": "8eb097c6b3a5880715c8",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -279,6 +284,7 @@
     "id": "item-2f13771013b3b2cb4311",
     "language": "en-us",
     "metadata": {
+      "content_version": "c7ca7052d7cfc8341aa9",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -401,6 +407,7 @@
     "id": "item-69b4fed232c74abae06d",
     "language": "en-US",
     "metadata": {
+      "content_version": "5c9d880af5ec1d33b891",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -462,6 +469,7 @@
     "id": "item-c67e06cdec4ecc769a32",
     "language": null,
     "metadata": {
+      "content_version": "d8a21c65b0843350e209",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -735,6 +743,7 @@
     "id": "item-49abbdc1c6e300e0ccc2",
     "language": "en-US",
     "metadata": {
+      "content_version": "4504e15ee5b59c25be9c",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -947,6 +956,7 @@
     "id": "item-9fcc5748ec26c1b3bba2",
     "language": "en-us",
     "metadata": {
+      "content_version": "67cbecbbc0da3e27a8b1",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -1009,6 +1019,7 @@
     "id": "item-b29cd02dde08de0185eb",
     "language": "en-US",
     "metadata": {
+      "content_version": "337cf64fe3397c4c87f1",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -1069,6 +1080,7 @@
     "id": "item-d9bef26ad861bf04619b",
     "language": "en-US",
     "metadata": {
+      "content_version": "b81e415b92b12cd1e308",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -1554,6 +1566,7 @@
     "id": "item-ba70fe8a3d568fa4530b",
     "language": "en-US",
     "metadata": {
+      "content_version": "923ac0c1fa1114213457",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -79993,6 +80006,7 @@
     "id": "item-f4d915acb5aecba78ebc",
     "language": "en",
     "metadata": {
+      "content_version": "132ebf55c6626db6f269",
       "data_anomaly": false,
       "forks": 933,
       "official": true,
@@ -83195,6 +83209,7 @@
     "metadata": {
       "comments": 676,
       "community_signal": true,
+      "content_version": "53c5c85759f449450df4",
       "discussion_url": "https://news.ycombinator.com/item?id=50744748",
       "official": false,
       "original_url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
@@ -83345,6 +83360,7 @@
     "metadata": {
       "comments": 220,
       "community_signal": true,
+      "content_version": "bd6cb23ee72bdcacc81a",
       "discussion_url": "https://news.ycombinator.com/item?id=50736464",
       "official": false,
       "original_url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -83405,11 +83421,20 @@
     "metadata": {
       "comments": 547,
       "community_signal": true,
+      "discovery_paths": [
+        "hn_search:anthropic:Anthropic",
+        "hn_search:openai:OpenAI"
+      ],
+      "discovery_reasons": [
+        "high_signal_discovery",
+        "watchlist_discovery"
+      ],
       "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+      "lab_id": "anthropic",
       "official": false,
       "original_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "score": 839,
-      "selection_reason": "high_signal_discovery",
+      "selection_reason": "watchlist_discovery",
       "source_id": "hn"
     },
     "practice_signal_kind": null,
@@ -83795,6 +83820,7 @@
     "metadata": {
       "change_percent": 0.014975360972214765,
       "close": 376.1600036621094,
+      "content_version": "b599fcceb30d0c699798",
       "freshness_policy": "latest_market_trading_day",
       "official": false,
       "previous_close": 370.6099853515625,
@@ -85494,42 +85520,6 @@
     "title": "Anthropic discovers new quantum algorithms for lattice-based cryptography",
     "topic_candidates": [],
     "url": "https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b"
-  },
-  {
-    "author": "jekude",
-    "company_candidates": [],
-    "content_excerpt": "",
-    "fetched_at": "2026-12-03T20:17:44.040442Z",
-    "id": "item-81c8e757e7f458b5ba24",
-    "language": "en",
-    "metadata": {
-      "community_signal": true,
-      "discovery_paths": [
-        "hn_search:anthropic:Anthropic",
-        "hn_search:openai:OpenAI"
-      ],
-      "discovery_reasons": [
-        "watchlist_discovery"
-      ],
-      "discussion_url": "https://news.ycombinator.com/item?id=50735572",
-      "hn_submission_time": 1796243334,
-      "lab_id": "anthropic",
-      "original_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "selection_reason": "watchlist_discovery",
-      "source_id": "hn"
-    },
-    "practice_signal_kind": null,
-    "product_candidates": [],
-    "published_at": "2026-12-02T20:28:54Z",
-    "repository_candidates": [],
-    "source_name": "Hacker News",
-    "source_role": "community_discovery",
-    "source_type": "hacker_news",
-    "statement_type": "unverified_lead",
-    "summary": "",
-    "title": "Anthropic and OpenAI should release their secret internal models",
-    "topic_candidates": [],
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
   },
   {
     "author": "theanonymousone",

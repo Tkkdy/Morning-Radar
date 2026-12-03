@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Morning Radar：可追溯的 AI、市场与开发者晨报">
-  <title>Morning Radar · 2026-12-02</title>
+  <title>Morning Radar · 2026-12-04</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <header class="hero">
     <nav><a class="brand" href="index.html">Morning Radar</a><a href="archive.html">历史晨报</a></nav>
-    <p class="eyebrow">2026-12-02 · Asia/Singapore</p>
+    <p class="eyebrow">2026-12-04 · Asia/Singapore</p>
     <h1>少而重要，事实可追溯。</h1>
     <p class="lede">AI 科技、重点公司与开发者生态的每日信号。</p>
   </header>
@@ -18,85 +18,78 @@
 <section>
   <h2>今日重点</h2>
   <div class="cards">
-<article class="brief-card" id="story-story-7719962a17fc7ecf7cad">
+<article class="brief-card" id="story-story-2a3fb9c057f9715214ac">
   <p class="section-label">今日重点</p>
-  <h3>OpenAI Agents SDK 发布 v1.0.0-alpha.3，根 API 默认切换至 Codex harness</h3>
-  <p>OpenAI 在 GitHub 发布 openai-agents-python v1.0.0-alpha.3 预发布版本，未上传至 PyPI。该版本在 Python 进程内运行与 Codex CLI 相同的 agent loop，应用负责提供工具、访问控制、审批与存储。从 openai_agents 导入 Agent 与 Runner 现在默认选择 Codex，wheel 中已包含编译后的 engine。现有 Python 工作流可通过 openai_agents.classic 保留经典 loop，语音到语音应用使用 openai_agents.realtime。此次发布提供四个平台 wheel 与 SHA256SUMS，覆盖 64 位 CPython 3.10 至 3.14。</p>
-<p class="why"><strong>为什么重要：</strong>这是命名空间与默认运行时行为的破坏性调整：根 API 从经典 Python loop 切换为 Codex harness，旧工作流需显式迁移到 openai_agents.classic。以 wheel 直链而非 PyPI 分发，并提示未锁定版本安装可能选中 v0，说明迁移期存在误装与 API 混用风险，依赖供应链需手动锁定版本与摘要。</p>    <span class="status-badge">已上线</span>
+  <h3>Molmo 3：开放视觉语言模型加入 3D 理解与空间定位能力</h3>
+  <p>Hugging Face 博客发布了 Allen AI 关于 Molmo 3 的介绍文章，标题为“Molmo 3: Bringing 3D understanding and grounding to an open vision-language model”。文章于 2026-12-03 发布，来源标记为官方一手的事实性公告。</p>
+<p class="why"><strong>为什么重要：</strong>从标题看，Molmo 3 被定位为开放视觉语言模型，并强调 3D 理解与 grounding 两类能力，通常意味着模型在空间关系推理和目标定位方面有所扩展。但输入未提供正文，具体能力边界尚无法确认。</p>    <span class="status-badge">已宣布</span>
   <div class="card-meta">
-    <a class="primary-source" href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3" rel="noopener noreferrer">
-        GitHub · openai/openai-agents-python · Release
+    <a class="primary-source" href="https://huggingface.co/blog/allenai/molmo3" rel="noopener noreferrer">
+        Hugging Face Blog · 原文
     </a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-Release 发布于 2026-12-02
+来源条目时间：2026-12-03
     </span>
   </div>
-<p class="uncertainty"><strong>不确定性：</strong>官方未说明该预发布版本在真实生产负载下的稳定性与性能表现；编译后 engine 的具体实现与平台二进制行为未在发布说明中展开；Codex 与 Classic 两套 loop 长期并存或最终统一的时间表未披露。</p>  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>输入未提供文章正文或摘要，Molmo 3 的具体模型规模、训练数据、基准测试结果、开放许可与发布形态均无法确认；“3D understanding”和“grounding”的具体评测方式未说明。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>OpenAI Agents SDK 发布 v1.0.0-alpha.3，为 GitHub 上的预发布版本，未发布到 PyPI。</li><li>该版本在 Python 进程内运行与 Codex CLI 相同的 agent loop，应用负责提供工具、访问控制、审批与存储。</li><li>从 openai_agents 导入 Agent 与 Runner 现在选择 Codex，wheel 中已包含编译后的 engine。</li><li>现有 Python 工作流可使用 openai_agents.classic（含 Voice 与 Python 模型适配器），语音到语音应用使用 openai_agents.realtime。</li><li>Codex agent 可对工具结果作出反应、压缩长对话，并在另一个 worker 上恢复已保存的 checkpoint。</li><li>与 alpha.2 不同，此版本使用 openai_agents 命名空间，且根 API 始终运行 Codex，根层面没有 agents 别名或 provider 切换。</li><li>该 GitHub-only 预发布提供四个平台 wheel 和 SHA256SUMS，面向 64 位 CPython 3.10 至 3.14 环境。</li><li>wheel 覆盖 Linux x86-64（glibc 2.28+）、Linux ARM64（glibc 2.28+）、macOS 11+ Apple Silicon 与 Windows x64。</li><li>按发行名称进行未锁定版本的安装可能选中 v0。</li><li>运行首个 turn 需设置 OPENAI_API_KEY 与 OPENAI_MODEL，请求会产生计费。</li><li>迁移路径：保留 Python loop 需将 from agents import Agent, Runner 改为 from openai_agents.classic import Agent, Runner；Realtime 导入移至 openai_agents.realtime；使用 Codex 时从 openai_agents 导入 Agent 与 Runner、从 openai_agents.codex 导入 Codex 工具，并读取 result.output_text 而非 Classic 的 result.final_output。</li><li>代码与已保存的对话不会自动迁移，官方建议在独立环境中测试，并在验证兼容性前将现有对话保留在原 loop 上。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>v1.0.0-alpha.3 属于命名空间与默认运行时行为的破坏性调整：根 API 由经典 Python loop 切换为 Codex harness，旧工作流需显式迁移到 openai_agents.classic。</li><li>以绑定 SHA-256 摘要的 wheel 直链分发而非 PyPI，说明该阶段仅面向可控环境验证，依赖供应链需手动锁定版本与摘要。</li><li>官方提示按发行名称未锁定安装可能选中 v0，意味着 v0 与 v1 在两套并行语义下共存，迁移期存在误装与 API 混用风险。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>官方未说明该预发布版本在真实生产负载下的稳定性与性能表现。</li><li>包装含编译后的 engine，其具体实现与平台二进制行为未在发布说明中展开。</li><li>Codex 与 Classic 两套 loop 长期并存或最终统一的时间表未披露。</li></ul></div><div class="detail-tags">
-<span>实体：OpenAI、openai/openai-agents-python、Codex</span><span>产品：OpenAI Agents SDK、openai_agents、openai_agents.classic、openai_agents.realtime、openai_agents.codex</span><span>主题：ai_coding、open_source_ai、agent_sdk</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>GitHub · openai/openai-agents-python</strong><span class="primary-indicator">主来源</span></div>
-        <div>openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.3</div>
-<div>作者：markstuart-oai</div><div class="source-time">
-Release 发布于 2026-12-02
+<div class="detail-block"><h4>已验证事实</h4><ul><li>Hugging Face博客发布了Allen AI关于Molmo 3的介绍文章，标题为“Molmo 3: Bringing 3D understanding and grounding to an open vision-language model”。</li><li>该文章由Hugging Face Blog于2026-12-03T15:55:32Z发布，来源被标记为official_primary的factual_announcement。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>从标题表述看，Molmo 3被定位为开放视觉语言模型，并强调3D理解与grounding两类能力，这通常意味着模型在空间关系推理和目标定位方面有所扩展。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>输入未提供文章正文或摘要，因此Molmo 3的具体模型规模、训练数据、基准测试结果、开放许可与发布形态均无法确认。</li><li>“3D understanding”和“grounding”的具体能力边界与评测方式未在输入中说明。</li></ul></div><div class="detail-tags">
+<span>实体：Allen Institute for AI、Hugging Face</span><span>产品：Molmo 3</span><span>主题：开放视觉语言模型、3D理解、视觉定位</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>Hugging Face Blog</strong><span class="primary-indicator">主来源</span></div>
+        <div>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</div>
+<div class="source-time">
+来源条目时间：2026-12-03
         </div>      </li></ul></div>    </div>
   </details>
-</article><article class="brief-card" id="story-story-198a702cde717ea07d1b">
+</article><article class="brief-card" id="story-story-84353ea0d8297970a8b6">
   <p class="section-label">今日重点</p>
-  <h3>OpenAI 向全球 ChatGPT Plus 用户推出 Dots 主动式助手</h3>
-  <p>OpenAI 宣布 Dots 已在全球范围内向 ChatGPT Plus 用户开放。OpenAI 称 Dots 是一款主动式助手，可处理日常事务、跨应用工作，并在家庭和工作场景中提供帮助。TechCrunch 另报道称，ChatGPT 移动应用同步更新设计，新增 Dots 标签页。</p>
-<p class="why"><strong>为什么重要：</strong>Dots 将 ChatGPT 的定位从对话式问答扩展到跨应用的主动任务执行，可能改变用户对助手主动性的预期。OpenAI 选择先向付费订阅用户开放，属于分层放量策略。</p>    <span class="status-badge">已上线</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" rel="noopener noreferrer">
-        OpenAI News · 原文
-    </a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-来源条目时间：2026-12-02
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>官方摘要未说明 Dots 支持的具体应用范围、平台限制与地区例外，也未说明是否会向免费用户开放或披露定价与用量限制；移动应用新增 Dots 标签页的细节仅来自媒体报道，尚无一手指南。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>OpenAI 宣布 Dots 已在全球范围内向 ChatGPT Plus 用户开放。</li><li>OpenAI 称 Dots 是一款主动式助手，可处理日常事务、跨应用工作，并在家庭和工作场景中提供帮助。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>Dots 的发布将 ChatGPT 的定位从对话式问答扩展到跨应用的主动任务执行，可能改变用户对助手主动性的预期。</li><li>OpenAI 选择先向 ChatGPT Plus 付费订阅用户开放，属于分层放量策略，后续可能扩大覆盖范围。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>摘要未说明 Dots 支持的具体应用范围、平台限制与地区例外。</li><li>摘要未说明 Dots 是否会在未来向免费用户开放，也未披露定价或用量限制细节。</li></ul></div><div class="detail-tags">
-<span>实体：OpenAI、ChatGPT Plus</span><span>产品：ChatGPT、Dots</span><span>主题：AI 助手、产品发布</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>OpenAI News</strong><span class="primary-indicator">主来源</span></div>
-        <div>Bringing dots to more people in ChatGPT</div>
-<div class="source-time">
-来源条目时间：2026-12-02
-        </div>      </li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>TechCrunch 报道称，OpenAI 将 Dots 代理推广至 ChatGPT Plus 用户，并同步更新 ChatGPT 移动应用设计，新增 Dots 标签页。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>Dots 代理的具体功能、可用范围与上线时间仅有媒体标题和摘要描述，尚无官方一手确认。</li><li>ChatGPT 移动应用新增 Dots 标签页的细节与生效范围尚不明确。</li></ul></div><div class="detail-tags">
-<span>实体：OpenAI、ChatGPT Plus</span><span>产品：ChatGPT、Dots</span><span>主题：AI 代理</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>TechCrunch AI</strong><span class="primary-indicator">主来源</span></div>
-        <div>OpenAI rolls out Dots agent to ChatGPT Plus</div>
-<div>作者：Ivan Mehta</div><div class="source-time">
-来源条目时间：2026-12-02
-        </div><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" rel="noopener noreferrer">原文</a>      </li></ul></div>    </div>
-  </details>
-</article><article class="brief-card" id="story-story-eefe627bc0a1f6c211a8">
-  <p class="section-label">今日重点</p>
-  <h3>NVIDIA 发布 Groq 3 LPX，以语言处理单元加速量子纠错解码</h3>
-  <p>NVIDIA 开发者博客发布文章《Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX》，称 Groq 3 LPX 中的语言处理单元（LPU）专为低延迟 AI 推理设计，并为量子纠错解码提供一种新方法。</p>
-<p class="why"><strong>为什么重要：</strong>该公告将低延迟 AI 推理硬件的应用场景扩展至量子纠错解码，表明 NVIDIA 试图把 AI 加速能力与量子计算工作负载结合。</p>    <span class="status-badge">已宣布</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/" rel="noopener noreferrer">
+  <h3>NVIDIA CUDA Tile 支持在同一内核中组合 Tile 代码与 SIMT 库调用</h3>
+  <p>NVIDIA Developer Blog 发布文章《Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile》，作者为 Dheemanth Manur。文章介绍 CUDA Tile 允许开发者以 tile 而非线程为单位编写 GPU 内核：加载一块数据、将其作为整体处理、再存储结果；标题表明它支持在同一个内核中组合 tile 代码与 SIMT 库调用。</p>
+<p class="why"><strong>为什么重要：</strong>以 tile 为单位的抽象可能降低 GPU 内核编写对线程级细节的依赖；两种编程范式可在同一内核中共存，意味着开发者不必为了使用 SIMT 库而拆分内核。</p>  <div class="card-meta">
+    <a class="primary-source" href="https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/" rel="noopener noreferrer">
         NVIDIA Developer Blog · 原文
     </a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-来源条目时间：2026-12-02
+来源条目时间：2026-12-03
     </span>
   </div>
-<p><strong>市场/社区：</strong>NVIDIA 最近交易日股价变动约 -3.7%，但该价格变化可能由多种因素共同导致，不构成与本次公告的因果确认。</p><p class="uncertainty"><strong>不确定性：</strong>输入材料仅为文章标题和摘要，未提供 Groq 3 LPX 的具体规格、LPU 数量、量子纠错解码的延迟指标或基准测试结果；未说明具体涵盖哪些量子纠错码或应用场景；产品可用状态与发布时间表未在输入中明确。</p>  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>输入仅提供标题、摘要和简短正文摘录，未给出 CUDA Tile 的具体 API、版本要求、支持的 GPU 架构或性能数据；也未说明该能力是全新发布还是既有功能的用法说明。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>NVIDIA 开发者博客发布了一篇由 Shane Caldwell 撰写的文章，标题为《Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX》。</li><li>文章摘要指出，NVIDIA Groq 3 LPX 中的语言处理单元（LPU）专为低延迟 AI 推理设计。</li><li>文章摘要称，这些 LPU 为量子纠错解码提供了一种新方法。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>该公告将低延迟 AI 推理硬件（LPU）的应用场景扩展至量子纠错解码，表明 NVIDIA 试图把 AI 加速能力与量子计算工作负载结合。</li><li>由于来源为 NVIDIA 官方开发者博客，其内容可作为产品定位和功能声明的原始事实底座，但具体性能与实现细节仍需后续技术材料或独立测试验证。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>输入材料仅为文章标题和摘要，未提供 Groq 3 LPX 的具体规格、LPU 数量、量子纠错解码的延迟指标或基准测试结果。</li><li>摘要未说明“量子工作负载”具体涵盖哪些量子纠错码或应用场景。</li><li>NVIDIA Groq 3 LPX 的产品状态（如是否已可用、发布时间表）未在输入中明确。</li></ul></div><div class="detail-tags">
-<span>实体：NVIDIA、Groq</span><span>产品：NVIDIA Groq 3 LPX、语言处理单元（LPU）</span><span>主题：量子纠错解码、低延迟 AI 推理、量子工作负载</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+<div class="detail-block"><h4>已验证事实</h4><ul><li>NVIDIA Developer Blog 发布文章《Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile》，作者为 Dheemanth Manur。</li><li>文章介绍 NVIDIA CUDA Tile 允许开发者以 tile 而非线程为单位编写 GPU 内核：加载一块数据、将其作为整体处理，再存储结果。</li><li>文章标题表明 CUDA Tile 支持在同一个内核中组合 tile 代码与 SIMT 库调用。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>以 tile 为单位的编程抽象可能降低 GPU 内核编写中对线程级细节的依赖，而 CUDA Tile 与 SIMT 库调用可在同一内核中共存，则意味着两种编程范式之间不需要拆分内核。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>输入仅提供标题、摘要和简短正文摘录，未给出 CUDA Tile 的具体 API、版本要求、支持的 GPU 架构或性能数据。</li><li>输入未说明该能力是全新发布还是既有功能的用法说明，也未给出可用时间与获取途径。</li></ul></div><div class="detail-tags">
+<span>实体：NVIDIA、CUDA Tile</span><span>产品：CUDA Tile</span><span>主题：GPU 编程模型、SIMT 库调用</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
         <div><strong>NVIDIA Developer Blog</strong><span class="primary-indicator">主来源</span></div>
-        <div>Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</div>
-<div>作者：Shane Caldwell</div><div class="source-time">
-来源条目时间：2026-12-02
+        <div>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</div>
+<div>作者：Dheemanth Manur</div><div class="source-time">
+来源条目时间：2026-12-03
+        </div>      </li></ul></div>    </div>
+  </details>
+</article><article class="brief-card" id="story-story-0f200d94a01939b18efc">
+  <p class="section-label">今日重点</p>
+  <h3>Google 在 Gemini API 中预览对话中途指令与工具变更</h3>
+  <p>Google AI 发布博客文章，介绍 Gemini API 的对话中途指令功能，该公告同时涉及对话中途的工具变更，并处于预览阶段。</p>
+<p class="why"><strong>为什么重要：</strong>该功能针对多轮对话场景，允许在会话进行中调整指令和工具配置，可能减少重新发起会话的需要。</p>    <span class="status-badge">官方预告</span>
+  <div class="card-meta">
+    <a class="primary-source" href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" rel="noopener noreferrer">
+        Google AI · 原文
+    </a>
+    <span class="primary-indicator">主来源</span>
+    <span class="source-time">
+来源条目时间：2026-12-03
+    </span>
+  </div>
+<p class="uncertainty"><strong>不确定性：</strong>公告仅提及预览，未说明具体可用范围、配额或发布时间表；未提供技术细节、支持模型版本或限制条件。</p>  <details class="brief-details">
+    <summary>查看详情</summary>
+    <div class="detail-content">
+<div class="detail-block"><h4>已验证事实</h4><ul><li>Google AI 发布博客文章，介绍 Gemini API 的对话中途指令功能。</li><li>该公告同时涉及对话中途的工具变更，并处于预览阶段。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>公告仅提及预览，未说明具体可用范围、配额或发布时间表。</li><li>未提供技术细节、支持模型版本或限制条件。</li></ul></div><div class="detail-tags">
+<span>实体：Google、Gemini API</span><span>产品：Gemini API</span><span>主题：对话中途指令、工具变更</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>Google AI</strong><span class="primary-indicator">主来源</span></div>
+        <div>Introducing mid-conversation instructions in the Gemini API</div>
+<div>作者：Daniel Kyme</div><div class="source-time">
+来源条目时间：2026-12-03
         </div>      </li></ul></div>    </div>
   </details>
 </article>  </div>
@@ -104,185 +97,184 @@ Release 发布于 2026-12-02
 <section>
   <h2>AI 与开源</h2>
   <div class="cards">
-<article class="brief-card" id="story-story-b50cbea5d6687d01c7f1">
+<article class="brief-card" id="story-story-24d265d2f6640c312838">
   <p class="section-label">AI 与开源</p>
-  <h3>AWS 据报首次将 Anthropic Claude 接入 AI Factories 本地部署选项</h3>
-  <p>据 TechCrunch AI 报道，Anthropic 的 Claude 成为 AWS 全托管 AI Factories 基础设施中的一个选项，并称这是 Claude 首次进入客户自己的数据中心。</p>
-<p class="why"><strong>为什么重要：</strong>若报道属实，Claude 的部署形态将从公有云 API 扩展到客户本地机房，这对合规与数据驻留要求较高的场景具有实际意义；AI Factories 被描述为 AWS 全托管基础设施，Claude 是其中可选组件，而非独立本地化产品线。</p>    <span class="status-badge">已宣布</span>
+  <h3>GitHub Copilot 通过 MCP 连接器新增 17 个服务集成</h3>
+  <p>GitHub 官方 changelog 于 2026-12-03 宣布，用户可以通过连接器将另外 17 个服务接入 GitHub Copilot，新增服务包括 Azure DevOps、Trello 和 Cypress。这些连接器是经 GitHub 验证的 MCP 服务器，目前处于公开预览阶段。加入后 Copilot 可接入的服务总数超过 30 个。</p>
+<p class="why"><strong>为什么重要：</strong>Copilot 的第三方集成明确走 MCP 协议生态，而非私有插件路径。这意味着 Copilot 正在围绕开放连接协议扩展上下文来源，可能影响 AI 编程助手与外部工具链的集成方式。</p>    <span class="status-badge">已上线</span>
   <div class="card-meta">
-    <a class="primary-source" href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" rel="noopener noreferrer">
-        TechCrunch AI · 原文
-    </a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-来源条目时间：2026-12-02
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>尚未见 AWS 或 Anthropic 官方公告细节，具体可用区域、定价、上线时间和部署形态均不明确；“首次”的范围也未界定，需原文进一步核实。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>据 TechCrunch AI 报道，Anthropic 的 Claude 成为 AWS 全托管 AI Factories 基础设施中的一个选项。</li><li>报道称这是 Claude 首次进入客户自己的数据中心。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>若该报道属实，Claude 的部署形态将从公有云 API 扩展到客户本地机房，这在合规与数据驻留要求较高的场景中具有意义。</li><li>报道将 AI Factories 描述为 AWS 的全托管基础设施，Claude 作为其中的一个可选组件，而非独立的本地化产品线。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>除 TechCrunch 的报道摘要外，尚未见 AWS 或 Anthropic 的官方公告细节，具体可用区域、定价、上线时间和部署形态均不明确。</li><li>“首次”这一表述的范围未界定，是指 Claude 首次提供本地部署，还是指首次进入客户数据中心，需原文进一步核实。</li></ul></div><div class="detail-tags">
-<span>实体：AWS、Anthropic、Claude、AI Factories</span><span>产品：Claude、AI Factories</span><span>主题：ai_models、on-premises deployment、cloud infrastructure</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>TechCrunch AI</strong><span class="primary-indicator">主来源</span></div>
-        <div>AWS is making Anthropic Claude available on-premises for the first time</div>
-<div>作者：Julie Bort</div><div class="source-time">
-来源条目时间：2026-12-02
-        </div>      </li></ul></div>    </div>
-  </details>
-</article><article class="brief-card" id="story-story-a013bc64c8a382268e7b">
-  <p class="section-label">AI 与开源</p>
-  <h3>IBM Research 博客讨论 CUGA 从 VAKRA 学到的 Harness Engineering 配置化经验</h3>
-  <p>Hugging Face Blog 于 2026-12-01 发布了 IBM Research 的博客文章，标题为《Harness Engineering Through Configuration: What VAKRA Taught CUGA》。</p>
-<p class="why"><strong>为什么重要：</strong>从标题看，文章聚焦于通过配置方式开展 harness engineering，并总结 VAKRA 对 CUGA 的经验启示；输入未提供正文，具体技术结论尚不明确。</p>    <span class="status-badge">已上线</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" rel="noopener noreferrer">
-        Hugging Face Blog · 原文
-    </a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-来源条目时间：2026-12-01
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>输入内容仅提供标题与来源，缺少文章正文，无法确认 VAKRA 与 CUGA 的具体技术细节、二者关系以及文中所述结论。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>该文章由 IBM Research 发布在 Hugging Face Blog 平台。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>从标题看，文章聚焦于通过配置方式开展 harness engineering，并总结 VAKRA 对 CUGA 的经验启示。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>输入内容仅提供标题与来源，缺少文章正文，无法确认 VAKRA 与 CUGA 的具体技术细节、二者关系，以及文中所述结论。</li></ul></div><div class="detail-tags">
-<span>实体：IBM Research、CUGA、VAKRA、Hugging Face</span><span>产品：CUGA、VAKRA</span><span>主题：harness engineering、configuration、AI agent</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>Hugging Face Blog</strong><span class="primary-indicator">主来源</span></div>
-        <div>Harness Engineering Through Configuration: What VAKRA Taught CUGA</div>
-<div class="source-time">
-来源条目时间：2026-12-01
-        </div>      </li></ul></div>    </div>
-  </details>
-</article><article class="brief-card" id="story-story-6b45841a8d985cd67db2">
-  <p class="section-label">AI 与开源</p>
-  <h3>EVA-Bench 推出多语言评测版本</h3>
-  <p>Hugging Face 博客于 2026-12-02 发布了 ServiceNow AI 关于 EVA-Bench 的博文，标题为《EVA-Bench Goes Multilingual: What English Scores Don't Tell You》。</p>
-<p class="why"><strong>为什么重要：</strong>该博文主题表明 EVA-Bench 已推出多语言版本，并讨论了英语单语分数无法反映的多语言能力差异。</p>    <span class="status-badge">已宣布</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual" rel="noopener noreferrer">
-        Hugging Face Blog · 原文
-    </a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-来源条目时间：2026-12-02
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>输入未提供博文正文，EVA-Bench 多语言版本的具体语言范围、指标设计、发布时间与数据细节均无法确认。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>Hugging Face 博客于 2026-12-02 发布了 ServiceNow AI 关于 EVA-Bench 的博文，标题为 EVA-Bench Goes Multilingual: What English Scores Don't Tell You。</li></ul></div><div class="detail-tags">
-<span>实体：ServiceNow、Hugging Face</span><span>产品：EVA-Bench</span><span>主题：多语言评测、基准测试、AI 模型评估</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>Hugging Face Blog</strong><span class="primary-indicator">主来源</span></div>
-        <div>EVA-Bench Goes Multilingual: What English Scores Don't Tell You</div>
-<div class="source-time">
-来源条目时间：2026-12-02
-        </div>      </li></ul></div>    </div>
-  </details>
-</article><article class="brief-card" id="story-story-154cf7eb707d9b722313">
-  <p class="section-label">AI 与开源</p>
-  <h3>GitHub 关闭 Copilot Business 与 Copilot Enterprise 定向组织模型规则预览</h3>
-  <p>GitHub 宣布关闭 github.com 和 GHE.com 上面向 Copilot Business 与 Copilot Enterprise 的定向组织模型规则预览，并表示该支持将于 1 月 12 日结束。</p>
-<p class="why"><strong>为什么重要：</strong>该官方 Changelog 通知涉及 Copilot 企业侧的组织级模型定向能力，影响使用该预览功能的组织管理员。</p>    <span class="status-badge">已宣布</span>
-  <div class="card-meta">
-    <a class="primary-source" href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/" rel="noopener noreferrer">
+    <a class="primary-source" href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/" rel="noopener noreferrer">
         GitHub Changelog · 原文
     </a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-来源条目时间：2026-12-01
+来源条目时间：2026-12-03
     </span>
   </div>
-<p class="uncertainty"><strong>不确定性：</strong>摘要未给出结束支持的具体年份，仅显示“1 月 12 日”；未说明关闭后的替代功能或迁移方案，也未说明受影响组织的具体数量或范围。</p>  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>除 Azure DevOps、Trello、Cypress 外的其余新连接器名单未在输入中列出；公开预览转为正式可用的时间表未公布。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>GitHub 宣布关闭 github.com 和 GHE.com 上面向 Copilot Business 与 Copilot Enterprise 的定向组织模型规则预览。</li><li>GitHub 表示，Copilot 定向模型规则的支持将于 1 月 12 日结束。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>该公告属于 GitHub 官方 Changelog 发布的产品下线通知，涉及 Copilot 企业侧的组织级模型定向能力，影响使用该预览功能的组织管理员。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>摘要未给出结束支持的具体年份，仅显示“1 月 12 日”。</li><li>摘要未说明关闭后替代功能或迁移方案。</li><li>摘要未说明受影响组织的具体数量或范围。</li></ul></div><div class="detail-tags">
-<span>实体：GitHub、Copilot Business、Copilot Enterprise、github.com、GHE.com</span><span>产品：Copilot Business、Copilot Enterprise</span><span>主题：AI 编程、产品下线</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+<div class="detail-block"><h4>已验证事实</h4><ul><li>GitHub 官方博客 changelog 于 2026-12-03 发布消息称，用户现在可以通过连接器将另外 17 个服务接入 GitHub Copilot。</li><li>连接器是经 GitHub 验证的 MCP 服务器。</li><li>新连接器处于公开预览（public preview）阶段。</li><li>新增连接器加入后，Copilot 可接入的服务总数超过 30 个。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>官方将连接器定义为 GitHub 验证的 MCP 服务器，这意味着 Copilot 的第三方集成走的是 MCP 协议生态，而非各自定制的私有插件路径。</li><li>以公开预览形式上线，说明功能可用但稳定性与接口仍可能调整。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>除 Azure DevOps、Trello、Cypress 外的其余新连接器具体名单未在摘要中列出。</li><li>公开预览转为正式可用（GA）的时间表未公布。</li></ul></div><div class="detail-tags">
+<span>实体：GitHub、GitHub Copilot、Azure DevOps、Trello、Cypress</span><span>产品：GitHub Copilot、Azure DevOps、Trello、Cypress</span><span>主题：AI 编程、MCP 连接器</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
         <div><strong>GitHub Changelog</strong><span class="primary-indicator">主来源</span></div>
-        <div>Targeted organization model rules are closing down</div>
+        <div>Connect Azure DevOps, Trello, Cypress, and more to Copilot</div>
 <div class="source-time">
-来源条目时间：2026-12-01
+来源条目时间：2026-12-03
         </div>      </li></ul></div>    </div>
   </details>
-</article><article class="brief-card" id="story-story-8a327ee05322e0786097">
+</article><article class="brief-card" id="story-story-2763cb949f1f2dbfa560">
   <p class="section-label">AI 与开源</p>
-  <h3>Simon Willison 文章讨论：代码驱动的 AI 插图比图像生成模型生成的图片更有用</h3>
-  <p>Simon Willison 文章讨论：代码驱动的 AI 插图比图像生成模型生成的图片更有用</p>
+  <h3>NVIDIA 介绍在硬件交付前验证 AI 工厂软件栈的方法：使用 Mokka 与 DSX Air 模拟平台</h3>
+  <p>NVIDIA Developer Blog 发布了由 Usha Kodali 撰写的文章《How to Validate an AI Factory Software Stack Ahead of Hardware Delivery》。文章介绍了一种在 GPU 硬件到位之前验证软件栈的方法：先在没有 GPU 硬件的条件下使用 NVIDIA Mokka 对 GPU 栈进行测试，随后在 NVIDIA DSX Air 模拟平台上运行。文章将 AI 工厂描述为汇集多项复杂组件的系统。</p>
+<p class="why"><strong>为什么重要：</strong>该方法将验证工作前置到物理硬件交付之前，理论上可以在硬件部署前发现配置与软件层面的问题，降低 AI 工厂上线阶段返工的风险。内容属于官方技术博客的方法论说明，偏向工作流指导。</p>    <span class="status-badge">已宣布</span>
   <div class="card-meta">
-    <a class="primary-source" href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" rel="noopener noreferrer">
-simonwillison.net · 原文    </a>
-    <span class="discovery-note">经 Hacker News 发现</span>
-    <a href="https://news.ycombinator.com/item?id=50724017" rel="noopener noreferrer">Hacker News · 讨论</a>
-    <span class="primary-indicator">主来源</span>
-    <span class="source-time">
-2026-12-02 在 Hacker News 提交
-    </span>
-  </div>
-<p class="uncertainty"><strong>不确定性：</strong>输入仅含标题、链接与 Hacker News 讨论元数据（359 分、175 条评论），无正文摘要，因此无法确认文章的具体论证、示例与结论。</p>  <details class="brief-details">
-    <summary>查看详情</summary>
-    <div class="detail-content">
-<div class="detail-block"><h4>不确定性</h4><ul><li>原文链接指向 simonwillison.net 2026/Nov/28 的博文，但输入未提供文章内容，其主张细节与证据范围均不可核实。</li><li>该条目来源类型为 community_discovery、statement_type 为 unverified_lead，标题中的比较判断是否成立尚无一手测试证据支持。</li></ul></div><div class="detail-tags">
-<span>实体：Simon Willison、Hacker News</span><span>主题：AI 插图生成、代码驱动可视化、图像生成模型</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>simonwillison.net · 原文</strong><span class="primary-indicator">主来源</span></div>
-<div class="discovery-note">经 Hacker News 发现</div>        <div>Code-driven AI illustrations are more useful than images from image models</div>
-<div>作者：gmays</div><div class="source-time">
-2026-12-02 在 Hacker News 提交
-        </div>      </li></ul></div>    </div>
-  </details>
-<p class="generation-note">补充分析未生成，已保留已验证事实与来源。</p></article><article class="brief-card" id="story-story-fe216b034037e6446270">
-  <p class="section-label">AI 与开源</p>
-  <h3>Google 介绍 Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程</h3>
-  <p>Google AI 博客于 2026-11-30 发布一篇由 Lindsay Schneider 撰写的文章，标题为《How agents are reshaping software engineering》，URL 为 https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/。</p>
-<p class="why"><strong>为什么重要：</strong>该条目属于官方渠道的发布，但提供的摘要与正文摘录只有对肖像图片的描述，未包含关于智能体如何重塑软件工程的具体论述或产品变更信息。</p>  <div class="card-meta">
-    <a class="primary-source" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" rel="noopener noreferrer">
-        Google AI · 原文
+    <a class="primary-source" href="https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/" rel="noopener noreferrer">
+        NVIDIA Developer Blog · 原文
     </a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-来源条目时间：2026-11-30
+来源条目时间：2026-12-03
     </span>
   </div>
-<p class="uncertainty"><strong>不确定性：</strong>摘要与正文摘录仅有图片描述，无法确认文章中关于智能体重塑软件工程的具体观点、案例或数据。</p>  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>输入材料仅为文章摘要与片段，未提供 Mokka 与 DSX Air 的具体版本、可用性、许可方式或实测效果数据；文章所描述方法的实际有效性尚无法从现有信息判断。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>该条目将 Varun Mohan 称为 Google Antigravity 负责人，并配有一张其在户外微笑、戴眼镜、穿深绿色针织 polo 衫的肖像图。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>来源将其归入官方一手来源，并标记为高优先级、事实性公告，这提示该文章可能是面向开发者工具与智能体主题的人物介绍或系列内容，而非新产品发布。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>无法确认 Varun Mohan 在 Google Antigravity 中的具体职责范围以及该项目的当前阶段。</li><li>该内容是否涉及产品发布、功能更新或纯属人物访谈，现有输入不足以判断。</li></ul></div><div class="detail-tags">
-<span>实体：Google、Google Antigravity、Varun Mohan</span><span>产品：Google Antigravity</span><span>主题：AI 智能体、软件工程</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>Google AI</strong><span class="primary-indicator">主来源</span></div>
-        <div>How agents are reshaping software engineering</div>
-<div>作者：Lindsay Schneider</div><div class="source-time">
-来源条目时间：2026-11-30
+<div class="detail-block"><h4>已验证事实</h4><ul><li>NVIDIA Developer Blog 发布文章《How to Validate an AI Factory Software Stack Ahead of Hardware Delivery》，作者为 Usha Kodali。</li><li>文章介绍可在无 GPU 硬件的情况下使用 NVIDIA Mokka 测试 GPU 栈，随后在 NVIDIA DSX Air 模拟平台上运行。</li><li>文章将 AI 工厂描述为汇集多项复杂组件的系统。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>该文章属于 NVIDIA 官方技术博客的说明性内容，重点在方法论与工作流：先在无硬件条件下验证软件栈，再迁移至模拟平台运行，这有助于在物理硬件交付前发现配置与软件层面的问题。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>输入仅为文章摘要与片段，未提供 Mokka 与 DSX Air 的具体版本、可用性、许可方式或实测效果数据。</li></ul></div><div class="detail-tags">
+<span>实体：NVIDIA</span><span>产品：NVIDIA Mokka、NVIDIA DSX Air</span><span>主题：AI 工厂软件栈验证、GPU 硬件前验证、AI 基础设施</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>NVIDIA Developer Blog</strong><span class="primary-indicator">主来源</span></div>
+        <div>How to Validate an AI Factory Software Stack Ahead of Hardware Delivery</div>
+<div>作者：Usha Kodali</div><div class="source-time">
+来源条目时间：2026-12-03
         </div>      </li></ul></div>    </div>
   </details>
-<p class="generation-note">本次成稿使用已验证的已有分析。</p></article><article class="brief-card" id="story-story-192092366377f7a72324">
+</article><article class="brief-card" id="story-story-87c41858dbf7f721e5a0">
   <p class="section-label">AI 与开源</p>
-  <h3>openai-python 发布 v3.62.2，修复 realtime extra 对 websockets 17 的支持</h3>
-  <p>openai/openai-python 发布 v3.62.2 版本，发布日期为 2026-12-02。</p>
-<p class="why"><strong>为什么重要：</strong>这是一次补丁级（patch）发布，变更范围仅限一项依赖兼容性修复，没有新增功能或破坏性变更。</p>    <span class="status-badge">已上线</span>
+  <h3>GitHub 推出 SHA-256 Git 仓库公共预览</h3>
+  <p>GitHub Changelog 于 2026-12-03 宣布，支持 SHA-256 的 Git 仓库在 github.com 和 GitHub Enterprise Cloud（含数据驻留）上进入公共预览。该功能被定位为面向新仓库的、比 SHA-1 更安全的替代方案。</p>
+<p class="why"><strong>为什么重要：</strong>SHA-256 仓库支持属于 Git 哈希算法迁移的一部分。GitHub 以公共预览形式先行开放，覆盖范围包括 github.com 与带数据驻留的 GitHub Enterprise Cloud，意味着平台开始在仓库层面提供更安全的哈希选项。</p>    <span class="status-badge">已上线</span>
   <div class="card-meta">
-    <a class="primary-source" href="https://github.com/openai/openai-python/releases/tag/v3.62.2" rel="noopener noreferrer">
-        GitHub · openai/openai-python · Release
+    <a class="primary-source" href="https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/" rel="noopener noreferrer">
+        GitHub Changelog · 原文
     </a>
     <span class="primary-indicator">主来源</span>
     <span class="source-time">
-Release 发布于 2026-12-02
+来源条目时间：2026-12-03
     </span>
   </div>
-  <details class="brief-details">
+<p class="uncertainty"><strong>不确定性：</strong>公共预览的具体限制、可用区域、迁移路径与正式发布时间未在输入中说明；SHA-256 仓库与现有 SHA-1 仓库的互操作细节也未在输入中披露。</p>  <details class="brief-details">
     <summary>查看详情</summary>
     <div class="detail-content">
-<div class="detail-block"><h4>已验证事实</h4><ul><li>该版本修复了 api 模块的缺陷：在 realtime extra 中支持 websockets 17（对应 issue #4359，commit 358c61e）。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>修复表明在新版 websockets 17 发布后，openai-python 的 realtime 可选依赖需要更新以保持可用。</li></ul></div><div class="detail-tags">
-<span>实体：OpenAI、openai/openai-python</span><span>产品：openai-python、websockets</span><span>主题：ai_coding、open_source_ai</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
-        <div><strong>GitHub · openai/openai-python</strong><span class="primary-indicator">主来源</span></div>
-        <div>openai/openai-python: v3.62.2</div>
-<div>作者：openai-sdks[bot]</div><div class="source-time">
-Release 发布于 2026-12-02
+<div class="detail-block"><h4>已验证事实</h4><ul><li>GitHub Changelog 于 2026-12-03 宣布，支持 SHA-256 的 Git 仓库在 github.com 和 GitHub Enterprise Cloud（含数据驻留）上进入公共预览。</li><li>该功能被定位为面向新仓库的、比 SHA-1 更安全的替代方案。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>SHA-256 仓库支持是 Git 哈希算法迁移的一部分，GitHub 以公共预览形式先行开放，范围覆盖 github.com 与带数据驻留的 GitHub Enterprise Cloud。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>公共预览的具体限制、可用区域、迁移路径与正式发布时间未在输入中说明。</li><li>SHA-256 仓库与现有 SHA-1 仓库的互操作细节未在输入中披露。</li></ul></div><div class="detail-tags">
+<span>实体：GitHub、GitHub Enterprise Cloud</span><span>产品：SHA-256 Git repositories</span><span>主题：Git 哈希算法、仓库安全</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>GitHub Changelog</strong><span class="primary-indicator">主来源</span></div>
+        <div>SHA-256 Git repositories are now in public preview</div>
+<div class="source-time">
+来源条目时间：2026-12-03
+        </div>      </li></ul></div>    </div>
+  </details>
+</article><article class="brief-card" id="story-story-83f52b5ab5ba9a601971">
+  <p class="section-label">AI 与开源</p>
+  <h3>OpenAI经济研究发布前沿推理模型企业需求分析</h3>
+  <p>OpenAI News 于 2026-12-02T20:00:00Z 发布题为《The demand for frontier intelligence》的内容。该内容摘要指出，OpenAI Economic Research 考察了企业对前沿推理模型的使用如何增长，以及使用情况如何因角色和能力而不同。</p>
+<p class="why"><strong>为什么重要：</strong>该内容由 OpenAI 官方渠道发布，属于 OpenAI Economic Research 的研究成果，可作为观察企业采用前沿推理模型趋势与不同角色使用差异的官方一手信息。</p>    <span class="status-badge">已宣布</span>
+  <div class="card-meta">
+    <a class="primary-source" href="https://openai.com/index/the-demand-for-frontier-intelligence" rel="noopener noreferrer">
+        OpenAI News · 原文
+    </a>
+    <span class="primary-indicator">主来源</span>
+    <span class="source-time">
+来源条目时间：2026-12-02
+    </span>
+  </div>
+<p class="uncertainty"><strong>不确定性：</strong>输入仅提供标题与摘要，未包含具体使用量、增长数据、样本范围或各角色与能力维度的详细结论，因此无法判断研究结论的具体方向和强度。</p>  <details class="brief-details">
+    <summary>查看详情</summary>
+    <div class="detail-content">
+<div class="detail-block"><h4>已验证事实</h4><ul><li>OpenAI News 于 2026-12-02T20:00:00Z 发布标题为《The demand for frontier intelligence》的内容。</li><li>该内容摘要指出，OpenAI Economic Research 考察了企业对前沿推理模型的使用如何增长，以及使用情况如何因角色和能力而不同。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>该条目属于 OpenAI 官方渠道发布的 OpenAI Economic Research 研究成果，构成官方一手信息底座，可用于描述企业使用前沿推理模型的增长趋势与角色差异。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>输入仅提供标题与摘要，未包含具体使用量、增长数据、样本范围或各角色与能力维度的详细结论。</li></ul></div><div class="detail-tags">
+<span>实体：OpenAI、OpenAI Economic Research</span><span>产品：frontier reasoning models</span><span>主题：ai_models</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>OpenAI News</strong><span class="primary-indicator">主来源</span></div>
+        <div>The demand for frontier intelligence</div>
+<div class="source-time">
+来源条目时间：2026-12-02
+        </div>      </li></ul></div>    </div>
+  </details>
+</article><article class="brief-card" id="story-story-4e11520f27e752cd35be">
+  <p class="section-label">AI 与开源</p>
+  <h3>anthropic-sdk-python 发布 v2.17.0，强化重试与凭证安全处理</h3>
+  <p>anthropic-sdk-python 发布 v2.17.0。根据发布说明，该版本新增 beta 版分析接口，可列出新项目体验中的项目，并新增 organization_url_fetch_disabled 错误码。客户端行为方面，当响应带有 x-should-retry: false 时，若读取响应体期间连接中断或超时，客户端改为只发一次请求后抛出错误、不再重试，错误类型不变；连接错误信息中会加入主机、原因和超时信息。APIRequest.headers 现在包含 SDK 自身头部、default_headers，以及由 api_key 或 auth_token 生成的 authorization 等凭证，并置于调用本身头部之下。安全方面，token 端点的 https 检查改为精确匹配回环主机，仅当主机恰为 localhost、127.0.0.1 或 ::1 时才允许明文 http，形如 http://localhost.example.com 或 http://localhost@example.com 的 URL 会抛出 CredentialsError，带用户名的回环 URL 则由此前被拒改为接受；token 端点错误中不再泄露 base URL 中的密码。此外，该版本修复了按请求创建类型时内存持续增长的问题，错误信息改用 API 返回的错误消息，并调整了 schema 中字段描述的保留方式。</p>
+<p class="why"><strong>为什么重要：</strong>本次发版以客户端健壮性和安全性修复为主，新增 API 能力较少。headers 行为变化可能影响依赖 request.headers 进行鉴权或日志的中间件；回环主机的精确匹配收紧了凭证交换的安全边界。schema 描述保留属于行为变更，可能改变模型输出并使相关会话线程的 prompt 缓存失效。</p>    <span class="status-badge">已上线</span>
+  <div class="card-meta">
+    <a class="primary-source" href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0" rel="noopener noreferrer">
+        GitHub · anthropics/anthropic-sdk-python · Release
+    </a>
+    <span class="primary-indicator">主来源</span>
+    <span class="source-time">
+Release 发布于 2026-12-03
+    </span>
+  </div>
+<p class="uncertainty"><strong>不确定性：</strong>发布说明中关于 allOf 成员描述不同的 schema 部分内容被截断，完整拒绝条件无法从输入确认；输入也未说明本次发布是否还包含其他未列出的变更或破坏性影响范围。</p>  <details class="brief-details">
+    <summary>查看详情</summary>
+    <div class="detail-content">
+<div class="detail-block"><h4>已验证事实</h4><ul><li>v2.17.0 新增 beta 版分析接口，可列出新项目体验中的项目。</li><li>v2.17.0 新增 organization_url_fetch_disabled 错误码。</li><li>当响应带有 x-should-retry: false 时，如果读取响应体期间连接中断或超时，客户端改为只发一次请求后抛出错误，不再重试，抛出的错误类型不变。</li><li>连接错误信息中现在会包含主机、原因和超时信息。</li><li>当请求钩子替换了请求的 extensions 时，客户端会抛出 APITimeoutError。</li><li>APIRequest.headers 现在包含 SDK 自身头部、default_headers，以及由 api_key 或 auth_token 生成的 authorization 等凭证，并置于调用本身头部之下；客户端头部名为小写，调用头部保留原有大小写。</li><li>中间件可以通过将 anthropic-workspace-id 和 anthropic-user-profile-id 设为 omit 来移除这两个头部。</li><li>在 Bedrock 上，若客户端配置了中间件，default_headers 中的 anthropic-beta 值会以 anthropic_beta 发送，且值两端的空格会被去除。</li><li>修复了按请求创建类型时内存持续增长的问题。</li><li>错误信息现在使用 API 返回的错误消息，而非整个响应体。</li><li>token 端点错误中不再泄露 base URL 中的密码。</li><li>token 端点的 https 检查改为精确匹配回环主机：仅当主机恰为 localhost、127.0.0.1 或 ::1 时才允许明文 http，形如 http://localhost.example.com 或 http://localhost@example.com 的 URL 会抛出 CredentialsError；带用户名的回环 URL 如 http://user@localhost:8080 此前被拒绝，现在被接受。</li><li>在环境 worker 中，对内存文件的 write 或 edit 会先上传内容；若存储拒绝、其他会话已修改内存，或存储未在 30 秒内确认上传，则返回带原因的错误，文件保持不变，除非存储保存了未确认的上传，此时下次同步会下载该版本。</li><li>首次下载后，每次后台同步请求的超时时间为 30 秒，即使客户端配置的 timeout 更长。</li><li>修复了在失败的 write 之后对内存文件变更的上传问题。</li><li>以 Field(description="...") 写在 $ref 旁的字段描述，现在会保留在 transform_schema() 返回的 schema 中，也会保留在使用类型作为 output_format 的各方法的 output_config.format 中；枚举或模型上的 RootModel docstring 同理。</li><li>由于此类类型发送的内容发生变化，回答可能改变，且会使该会话线程的 prompt 缓存失效。</li><li>SDK 现在会发送这些描述，因此 API 可能拒绝此前接受的 schema，例如通过 transform_schema() 传入、其 allOf 成员对同一属性给出相同 $ref 但描述不同的手写 schema。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>本次发版以客户端健壮性和安全性修复为主，新增 API 能力较少。</li><li>headers 行为变化会影响依赖 request.headers 进行鉴权或日志的中间件，官方建议在日志中对凭证做脱敏，且不要将 request.headers 转发给其他客户端。</li><li>精确匹配回环主机的改动收紧了凭证交换的安全边界，同时放宽了带用户名的回环 URL。</li><li>schema 描述保留属于行为变更，可能影响模型输出并导致 prompt 缓存失效。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>changlog 摘要中关于 allOf 成员描述不同的 schema 部分内容被截断，完整拒绝条件无法从输入确认。</li><li>输入未说明本次发布是否包含其他未列出的变更或破坏性影响范围。</li></ul></div><div class="detail-tags">
+<span>实体：Anthropic、anthropics/anthropic-sdk-python</span><span>产品：anthropic-sdk-python、v2.17.0</span><span>主题：SDK 版本发布、客户端重试行为、凭证与错误处理</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>GitHub · anthropics/anthropic-sdk-python</strong><span class="primary-indicator">主来源</span></div>
+        <div>anthropics/anthropic-sdk-python: v2.17.0</div>
+<div>作者：anthropic-sdks-releaser[bot]</div><div class="source-time">
+Release 发布于 2026-12-03
+        </div>      </li></ul></div>    </div>
+  </details>
+</article><article class="brief-card" id="story-story-0f12db28d4591af89e72">
+  <p class="section-label">AI 与开源</p>
+  <h3>GitHub REST API 新增按模型划分的 token 使用明细</h3>
+  <p>GitHub Changelog 宣布，用户现在可以通过 GitHub REST API 获取 AI credits 背后的按模型 token 明细。</p>
+<p class="why"><strong>为什么重要：</strong>该变更将 AI 用量计费数据细化到单个模型层级，便于开发者或组织核算不同模型的实际消耗。</p>    <span class="status-badge">已上线</span>
+  <div class="card-meta">
+    <a class="primary-source" href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/" rel="noopener noreferrer">
+        GitHub Changelog · 原文
+    </a>
+    <span class="primary-indicator">主来源</span>
+    <span class="source-time">
+来源条目时间：2026-12-02
+    </span>
+  </div>
+<p class="uncertainty"><strong>不确定性：</strong>摘要未完整列出会返回 token 计数的具体端点名称列表。</p>  <details class="brief-details">
+    <summary>查看详情</summary>
+    <div class="detail-content">
+<div class="detail-block"><h4>已验证事实</h4><ul><li>Changelog 指出，下列 AI credit usage 端点会返回 token 计数。</li><li>该公告发布于 2026-12-02T18:22:05Z。</li></ul></div><div class="detail-block"><h4>分析</h4><ul><li>由于摘要未列出全部端点的具体名称，具体的接口清单仍需查阅完整公告。</li></ul></div><div class="detail-block"><h4>不确定性</h4><ul><li>公告未说明是否需要特定权限或 API 版本才能访问该明细。</li></ul></div><div class="detail-tags">
+<span>实体：GitHub</span><span>产品：AI usage REST API、AI credits</span><span>主题：ai_coding、open_source_ai</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>GitHub Changelog</strong><span class="primary-indicator">主来源</span></div>
+        <div>Per-model token breakdown in the AI usage REST API</div>
+<div class="source-time">
+来源条目时间：2026-12-02
+        </div>      </li></ul></div>    </div>
+  </details>
+<p class="generation-note">本次成稿使用已验证的已有分析。</p></article><article class="brief-card" id="story-story-efebcc477dabe97ed3fc">
+  <p class="section-label">AI 与开源</p>
+  <h3>GPU租赁价格保持稳定，市场评估英伟达前景</h3>
+  <p>GPU租赁价格保持稳定，市场评估英伟达前景</p>
+<p class="why"><strong>为什么重要：</strong>TechCrunch 报道称，作为备受关注的指标，GPU 租赁价格在计算市场评估英伟达状况之际保持稳定。</p>  <div class="card-meta">
+    <a class="primary-source" href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/" rel="noopener noreferrer">
+        TechCrunch AI · 原文
+    </a>
+    <span class="primary-indicator">主来源</span>
+    <span class="source-time">
+来源条目时间：2026-12-03
+    </span>
+  </div>
+<p class="uncertainty"><strong>不确定性：</strong>GPU 租赁价格当前是否处于稳定状态、以及其与英伟达状况的具体关联，仅来自 TechCrunch 的编辑摘要，缺乏可追溯的原始数据或一手观察。</p>  <details class="brief-details">
+    <summary>查看详情</summary>
+    <div class="detail-content">
+<div class="detail-block"><h4>不确定性</h4><ul><li>“AI 最重要的指标”这一表述的具体所指与判断依据在输入中未明确。</li></ul></div><div class="detail-tags">
+<span>实体：Nvidia、TechCrunch AI、Tim Fernholz</span><span>产品：GPU</span><span>主题：ai_infrastructure、gpu_rental_prices、compute_market</span>      </div><div class="detail-block source-details"><h4>来源详情</h4><ul><li>
+        <div><strong>TechCrunch AI</strong><span class="primary-indicator">主来源</span></div>
+        <div>The most important indicator in AI hasn’t turned red yet</div>
+<div>作者：Tim Fernholz</div><div class="source-time">
+来源条目时间：2026-12-03
         </div>      </li></ul></div>    </div>
   </details>
 <p class="generation-note">本次成稿使用已验证的已有分析。</p></article>  </div>
 </section>
-    <section><h2>值得继续思考</h2><div class="observation">如果 OpenAI Agents SDK 的根 API 默认运行与 Codex CLI 相同的 agent loop，而经典 Python loop 仅作为 openai_agents.classic 保留，这是否意味着 OpenAI 正在把“智能体运行时”与“应用侧编排”分离，并让 Codex 成为默认执行层？</div></section>
-    <section><h2>继续观察</h2><ul class="watch"><li>关注 Dots 在 ChatGPT Plus 之外是否向免费用户或其他地区扩展，以及其支持的应用范围是否公开更多细节。</li><li>关注 NVIDIA 是否发布 Groq 3 LPX 在量子纠错解码上的具体延迟指标、基准测试或可用性信息。</li><li>关注 AWS 或 Anthropic 是否发布关于 Claude 在 AI Factories 本地部署的官方公告，并披露可用区域、定价与上线时间。</li><li>关注 GitHub 是否说明 Copilot 定向组织模型规则预览关闭后的替代方案或迁移路径。</li></ul></section>
+    <section><h2>继续观察</h2><ul class="watch"><li>观察 GitHub Copilot 新增的 17 个 MCP 连接器是否从公开预览转为正式可用，以及其余未列出的连接器名单是否公布。</li><li>观察 Molmo 3 是否公布模型规模、基准测试结果、开放许可与发布形态等细节。</li><li>观察 NVIDIA 是否公布 CUDA Tile 的具体 API、支持的 GPU 架构与可用版本信息。</li><li>观察 Gemini API 的对话中途指令与工具变更功能是否公布可用范围、配额和支持模型版本。</li></ul></section>
   </main>
-  <footer>市场数据仅供信息参考，不构成投资建议。生成于 2026-12-02 15:52:29.853983+00:00。</footer>
+  <footer>市场数据仅供信息参考，不构成投资建议。生成于 2026-12-03 20:21:35.423928+00:00。</footer>
 </body>
 </html>

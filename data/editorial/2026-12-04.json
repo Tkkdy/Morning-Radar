@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-04",
+  "decisions": [
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "STORY",
+      "reader_value": 3,
+      "reason": "GPU 编程抽象从线程级走向 tile 级对内核开发者有实质影响，但官方博客未给 API 与性能数据，能力仍属厂商声明。",
+      "retain_for_trends": true,
+      "story_id": "story-84353ea0d8297970a8b6",
+      "support_for_story_id": null,
+      "trend_links": [
+        "gpu-programming-model-abstraction-shift",
+        "tile-vs-simt-kernel-fusion"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "STORY",
+      "reader_value": 3,
+      "reason": "开放视觉语言模型加入 3D 理解与定位值得关注，但输入无正文、基准或许可信息，性能主张未验证。",
+      "retain_for_trends": true,
+      "story_id": "story-2a3fb9c057f9715214ac",
+      "support_for_story_id": null,
+      "trend_links": [
+        "open-weights-multimodal-3d-grounding"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 3,
+      "reason": "已验证 Gemini API 推出预览功能，对多轮 Agent 工作流有用，但细节与配额缺失，暂不作趋势证据。",
+      "retain_for_trends": false,
+      "story_id": "story-0f200d94a01939b18efc",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 3,
+      "reason": "Copilot 以验证 MCP 服务器方式扩展到 30+ 服务，是可追踪的连接器生态采纳信号，值得轻量报道。",
+      "retain_for_trends": true,
+      "story_id": "story-24d265d2f6640c312838",
+      "support_for_story_id": null,
+      "trend_links": [
+        "mcp-connector-ecosystem-expansion",
+        "coding-agent-tool-integration"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "仅为 NVIDIA 官方方法论说明文章，缺少版本、许可与实测效果，无结构意义的可验证变化。",
+      "retain_for_trends": false,
+      "story_id": "story-2763cb949f1f2dbfa560",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "SHA-256 仓库公共预览是 Git 哈希迁移的可验证平台动作，对仓库安全与互操作有长期影响。",
+      "retain_for_trends": true,
+      "story_id": "story-87c41858dbf7f721e5a0",
+      "support_for_story_id": null,
+      "trend_links": [
+        "git-hash-migration-sha256"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "SDK 发版以健壮性与安全修复为主，属维护性更新，仅升级用户需注意 headers 与 schema 行为变化。",
+      "retain_for_trends": false,
+      "story_id": "story-4e11520f27e752cd35be",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "verified_fact",
+      "placement": "ONE-LINER",
+      "reader_value": 1,
+      "reason": "AI 用量 API 增加按模型 token 明细，属计费可见性的小步改进，一句说明即可。",
+      "retain_for_trends": false,
+      "story_id": "story-0f12db28d4591af89e72",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "OpenAI 自家经济研究仅有标题与摘要，无数据与方法细节，无法作为企业需求的独立证据。",
+      "retain_for_trends": false,
+      "story_id": "story-83f52b5ab5ba9a601971",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "GPU 租赁价格稳定关乎算力市场结构，但仅有 TechCrunch 编辑判断、无可追溯价格数据，暂不保留为趋势证据。",
+      "retain_for_trends": false,
+      "story_id": "story-efebcc477dabe97ed3fc",
+      "support_for_story_id": null,
+      "trend_links": []
+    }
+  ],
+  "degradation_reason": null,
+  "degraded": false,
+  "enabled": true,
+  "generated_at": "2026-12-03T20:21:35.423928Z",
+  "profile_version": "1.0",
+  "shadow_mode": true
+}

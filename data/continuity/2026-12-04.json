@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T20:21:35.423928Z",
+  "judgements": [],
+  "relations": [],
+  "watch_events": [
+    {
+      "entity_anchors": [
+        "GitHub",
+        "GitHub Copilot"
+      ],
+      "event_type": "opened",
+      "expectation": "观察 GitHub Copilot 新增的 17 个 MCP 连接器是否从公开预览转为正式可用，以及其余未列出的连接器名单是否公布。",
+      "matched_story_refs": [],
+      "product_anchors": [
+        "GitHub Copilot",
+        "Azure DevOps",
+        "Trello",
+        "Cypress"
+      ],
+      "rationale": null,
+      "recorded_at": "2026-12-03T20:21:35.423928Z",
+      "source_story_refs": [
+        {
+          "date": "2026-12-04",
+          "story_id": "story-24d265d2f6640c312838"
+        }
+      ],
+      "topic_anchors": [
+        "MCP 连接器",
+        "AI 编程"
+      ],
+      "watch_id": "watch-65ff0f3005bc078ad2a8"
+    },
+    {
+      "entity_anchors": [
+        "Allen Institute for AI",
+        "Hugging Face"
+      ],
+      "event_type": "opened",
+      "expectation": "观察 Molmo 3 是否公布模型规模、基准测试结果、开放许可与发布形态等细节。",
+      "matched_story_refs": [],
+      "product_anchors": [
+        "Molmo 3"
+      ],
+      "rationale": null,
+      "recorded_at": "2026-12-03T20:21:35.423928Z",
+      "source_story_refs": [
+        {
+          "date": "2026-12-04",
+          "story_id": "story-2a3fb9c057f9715214ac"
+        }
+      ],
+      "topic_anchors": [
+        "开放视觉语言模型",
+        "3D理解",
+        "视觉定位"
+      ],
+      "watch_id": "watch-6cd036d3a67bbbf81cad"
+    },
+    {
+      "entity_anchors": [
+        "NVIDIA"
+      ],
+      "event_type": "opened",
+      "expectation": "观察 NVIDIA 是否公布 CUDA Tile 的具体 API、支持的 GPU 架构与可用版本信息。",
+      "matched_story_refs": [],
+      "product_anchors": [
+        "CUDA Tile"
+      ],
+      "rationale": null,
+      "recorded_at": "2026-12-03T20:21:35.423928Z",
+      "source_story_refs": [
+        {
+          "date": "2026-12-04",
+          "story_id": "story-84353ea0d8297970a8b6"
+        }
+      ],
+      "topic_anchors": [
+        "GPU 编程模型",
+        "SIMT 库调用"
+      ],
+      "watch_id": "watch-11607554f571f5ed405a"
+    },
+    {
+      "entity_anchors": [
+        "Google"
+      ],
+      "event_type": "opened",
+      "expectation": "观察 Gemini API 的对话中途指令与工具变更功能是否公布可用范围、配额和支持模型版本。",
+      "matched_story_refs": [],
+      "product_anchors": [
+        "Gemini API"
+      ],
+      "rationale": null,
+      "recorded_at": "2026-12-03T20:21:35.423928Z",
+      "source_story_refs": [
+        {
+          "date": "2026-12-04",
+          "story_id": "story-0f200d94a01939b18efc"
+        }
+      ],
+      "topic_anchors": [
+        "对话中途指令",
+        "工具变更"
+      ],
+      "watch_id": "watch-a070d0c074600aa20ec9"
+    }
+  ]
+}
