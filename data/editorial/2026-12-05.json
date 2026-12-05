@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-05",
+  "decisions": [
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "STORY",
+      "reader_value": 3,
+      "reason": "端侧前沿模型官方发布但无规格、许可与评测细节，值得关注机制但能力主张未验证。",
+      "retain_for_trends": true,
+      "story_id": "story-863371be5389098cef61",
+      "support_for_story_id": null,
+      "trend_links": [
+        "on-device-open-weights-deployment"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "verified_fact",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "预发布 alpha 的功能与迁移说明属常规迭代，无结构性影响。",
+      "retain_for_trends": false,
+      "story_id": "story-10aed8d30dc4a95808d1",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "verified_fact",
+      "placement": "ONE-LINER",
+      "reader_value": 1,
+      "reason": "度量 API 增加 PR 活动字段属增量改进，无独立趋势价值。",
+      "retain_for_trends": false,
+      "story_id": "story-58ef6a20b9be7490ef94",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "ONE-LINER",
+      "reader_value": 2,
+      "reason": "厂商自述 2 倍吞吐量缺乏基线复现，作为待验证推理优化信号保留。",
+      "retain_for_trends": true,
+      "story_id": "story-ab5c319da9a3ac07c653",
+      "support_for_story_id": null,
+      "trend_links": [
+        "vendor-inference-throughput-claim-validation-gap"
+      ]
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "NEWS",
+      "reader_value": 2,
+      "reason": "官方对齐度量框架自述可作方法论证据，但不构成模型对齐水平验证。",
+      "retain_for_trends": true,
+      "story_id": "story-66399d54700d7daeaa74",
+      "support_for_story_id": null,
+      "trend_links": [
+        "alignment-evaluation-methodology-disclosure"
+      ]
+    },
+    {
+      "evidence_value": 0,
+      "fact_status": "verified_fact",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "无具体变更内容的例行月度版本汇总，装饰性更新。",
+      "retain_for_trends": false,
+      "story_id": "story-f951566922d4cf0a415a",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 2,
+      "fact_status": "claim",
+      "placement": "ONE-LINER",
+      "reader_value": 1,
+      "reason": "厂商客户案例的成效叙事无独立口径，仅作后台弱信号保留。",
+      "retain_for_trends": true,
+      "story_id": "story-3c1657626c6356aabf6a",
+      "support_for_story_id": null,
+      "trend_links": [
+        "vendor-customer-case-productivity-claim"
+      ]
+    },
+    {
+      "evidence_value": 1,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 1,
+      "reason": "仅有社区发现链接且无任何事实内容，传闻无法命名可验证机制。",
+      "retain_for_trends": false,
+      "story_id": "story-207be92fa55ae52fc27e",
+      "support_for_story_id": null,
+      "trend_links": []
+    },
+    {
+      "evidence_value": 0,
+      "fact_status": "claim",
+      "placement": "DROP",
+      "reader_value": 0,
+      "reason": "正文抓取为空泛汇总性公告，无任何可读或可验证信息。",
+      "retain_for_trends": false,
+      "story_id": "story-b35160a7e09a36e9cdc3",
+      "support_for_story_id": null,
+      "trend_links": []
+    }
+  ],
+  "degradation_reason": null,
+  "degraded": false,
+  "enabled": true,
+  "generated_at": "2026-12-05T02:05:34.697836Z",
+  "profile_version": "1.0",
+  "shadow_mode": true
+}

@@ -67,6 +67,7 @@
     "id": "item-24cf67395203e3cdb1f3",
     "language": "en-US",
     "metadata": {
+      "content_version": "c810c827135617dff0e9",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -128,6 +129,7 @@
     "id": "item-173dc41b4f6961ff07dd",
     "language": null,
     "metadata": {
+      "content_version": "5a4e1180931e315a7225",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -188,6 +190,7 @@
     "id": "item-db164f27165d3f6f2d7e",
     "language": "en-US",
     "metadata": {
+      "content_version": "65043ff25b631dc0e221",
       "official": false,
       "practitioner_id": null,
       "priority": "medium",
@@ -279,6 +282,7 @@
     "id": "item-88329a5d803f1a974292",
     "language": "en-us",
     "metadata": {
+      "content_version": "b0bbec2a58edfe287656",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -341,6 +345,7 @@
     "id": "item-d5586bff1aad9fb6a4c5",
     "language": "en-US",
     "metadata": {
+      "content_version": "a1cc0536e3296f07582d",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -371,6 +376,7 @@
     "id": "item-b609acd62fea23332e1a",
     "language": "en-us",
     "metadata": {
+      "content_version": "56b04fc1ae6939f86f65",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -401,6 +407,7 @@
     "id": "item-4ff93e3e5d9968b92ca6",
     "language": "en-US",
     "metadata": {
+      "content_version": "881ebc4492c2ea4a4d9f",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -431,6 +438,7 @@
     "id": "item-5eca8860eaebf67e9975",
     "language": "en-US",
     "metadata": {
+      "content_version": "29eebb59e5aac610b9f8",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -675,6 +683,7 @@
     "id": "item-945434b71ed25cba0649",
     "language": "en-US",
     "metadata": {
+      "content_version": "44996bd0889d2be24794",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -735,6 +744,7 @@
     "id": "item-ed8721f5db57f7eb8741",
     "language": "en-US",
     "metadata": {
+      "content_version": "a9f62fe15a44c72d1e6d",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -947,6 +957,7 @@
     "id": "item-4044c23321c899e4a269",
     "language": "en-us",
     "metadata": {
+      "content_version": "cc3b96cdd0e4b24dee7d",
       "official": false,
       "practitioner_id": "simon-willison",
       "priority": "high",
@@ -1069,6 +1080,7 @@
     "id": "item-176cbcb97efa2ed5e936",
     "language": "en-US",
     "metadata": {
+      "content_version": "2733fa434bfefd9a564f",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -1403,6 +1415,7 @@
     "id": "item-3df09f08c1c75e9e0ce0",
     "language": "en-US",
     "metadata": {
+      "content_version": "a6912ed8361c66a765ff",
       "official": true,
       "practitioner_id": null,
       "priority": "high",
@@ -79735,6 +79748,7 @@
     "id": "item-5f11de0ecd2801a3ade7",
     "language": "en",
     "metadata": {
+      "content_version": "7e28becc8624120b0765",
       "data_anomaly": false,
       "forks": 5174,
       "official": true,
@@ -83197,6 +83211,7 @@
     "metadata": {
       "comments": 546,
       "community_signal": true,
+      "content_version": "36535382adc5cf254d65",
       "discussion_url": "https://news.ycombinator.com/item?id=50762585",
       "official": false,
       "original_url": "https://an.dywa.ng/ecc.html",
@@ -83257,6 +83272,7 @@
     "metadata": {
       "comments": 238,
       "community_signal": true,
+      "content_version": "099c70dd600c7015213c",
       "discussion_url": "https://news.ycombinator.com/item?id=50755448",
       "official": false,
       "original_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -83377,11 +83393,19 @@
     "metadata": {
       "comments": 173,
       "community_signal": true,
+      "discovery_paths": [
+        "hn_search:anthropic:Claude"
+      ],
+      "discovery_reasons": [
+        "high_signal_discovery",
+        "watchlist_discovery"
+      ],
       "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+      "lab_id": "anthropic",
       "official": false,
       "original_url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "score": 309,
-      "selection_reason": "high_signal_discovery",
+      "selection_reason": "watchlist_discovery",
       "source_id": "hn"
     },
     "practice_signal_kind": null,
@@ -83827,6 +83851,7 @@
     "metadata": {
       "change_percent": 0.014678510176259381,
       "close": 376.04998779296875,
+      "content_version": "0f654ae78f9ac9b6ae59",
       "freshness_policy": "latest_market_trading_day",
       "official": false,
       "previous_close": 370.6099853515625,
@@ -86094,38 +86119,6 @@
     "title": "My friend built multiplayer board games in a weekend with Claude Opus 5.5",
     "topic_candidates": [],
     "url": "https://playitall.vercel.app"
-  },
-  {
-    "author": "speckx",
-    "company_candidates": [],
-    "content_excerpt": "",
-    "fetched_at": "2026-12-05T02:03:05.890323Z",
-    "id": "item-2f0c772edd8b858ceab7",
-    "language": "en",
-    "metadata": {
-      "community_signal": true,
-      "discovery_paths": [
-        "hn_search:anthropic:Claude"
-      ],
-      "discussion_url": "https://news.ycombinator.com/item?id=50764475",
-      "hn_submission_time": 1796407399,
-      "lab_id": "anthropic",
-      "original_url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "selection_reason": "watchlist_discovery",
-      "source_id": "hn"
-    },
-    "practice_signal_kind": null,
-    "product_candidates": [],
-    "published_at": "2026-12-04T18:03:19Z",
-    "repository_candidates": [],
-    "source_name": "Hacker News",
-    "source_role": "community_discovery",
-    "source_type": "hacker_news",
-    "statement_type": "unverified_lead",
-    "summary": "",
-    "title": "Claude still falls for old jailbreak exploits",
-    "topic_candidates": [],
-    "url": "https://spectrum.ieee.org/anthropic-ipo-security"
   },
   {
     "author": "032renya",

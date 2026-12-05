@@ -1,0 +1,47 @@
+[
+  {
+    "claim": "Hacker News 提交与 Hugging Face 链接指向名为 Qwen4-35B-A3B 的潜在新模型，尚待官方确认。",
+    "id": "radar-ec122d65727320aa6a62",
+    "missing_evidence": [
+      "Qwen 官方模型卡或发布公告",
+      "模型权重、许可证与可用性信息",
+      "基准测试结果或独立评测数据",
+      "Artificial Analysis 页面所引数据的一手核验"
+    ],
+    "observed_at": "2026-12-05T02:03:05.890323Z",
+    "research_disposition": "radar_signal",
+    "source_roles": [
+      "community_discovery"
+    ],
+    "statement_type": "unverified_lead",
+    "support_refs": [
+      {
+        "association_basis": "lead",
+        "content_excerpt": "",
+        "content_missing": false,
+        "content_version": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "excerpt_truncated": false,
+        "fetched_at": null,
+        "official_page_fetched": false,
+        "published_at": null,
+        "published_at_role": "unknown",
+        "published_date_role": null,
+        "raw_item_id": "item-5a7228fe9f503d3b47fb",
+        "source_date": null,
+        "source_name": null,
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": null,
+        "statement_type": null,
+        "summary": "",
+        "text_omission_reason": null,
+        "title": null,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      }
+    ],
+    "uncertainty": "仅有社区提交和未抓取的 Hugging Face 链接，存在页面占位、命名误传或尚未正式发布等可能。",
+    "why_notable": "若属实，将是 Qwen 新模型发布线索，可能影响开源模型选型与推理成本评估；当前社区关注仅说明发现价值。"
+  }
+]

@@ -1,0 +1,572 @@
+[
+  {
+    "analysis": [
+      "标题强调“on-device”，暗示 Qwen 4 的定位侧重端侧部署能力，但输入未提供具体模型规格或性能数据。"
+    ],
+    "canonical_title": "Qwen 发布 Qwen 4，主打端侧前沿智能",
+    "category": "ai_models",
+    "credibility_score": 0.6,
+    "entity_names": [
+      "Qwen",
+      "Hugging Face"
+    ],
+    "facts": [
+      "Hugging Face 博客发布标题为“Welcome Qwen 4: Cutting-edge intelligence on-device”的文章，发布日期为 2026-12-04。",
+      "该文章由 Hugging Face 博客发布，来源类型为 rss，被标记为 official_primary 和 factual_announcement。"
+    ],
+    "id": "story-863371be5389098cef61",
+    "importance_score": 0.7,
+    "novelty_score": 0.55,
+    "primary_source_url": "https://huggingface.co/blog/qwen4",
+    "product_names": [
+      "Qwen 4"
+    ],
+    "published_at": "2026-12-04T00:00:00Z",
+    "relevance_score": 0.82,
+    "source_item_ids": [
+      "item-5eca8860eaebf67e9975"
+    ],
+    "source_refs": [
+      {
+        "author": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-04T00:00:00Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-5eca8860eaebf67e9975",
+        "source_date": null,
+        "source_name": "Hugging Face Blog",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "factual_announcement",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4"
+      }
+    ],
+    "source_urls": [
+      "https://huggingface.co/blog/qwen4"
+    ],
+    "status": "announced",
+    "topic_names": [
+      "ai_models",
+      "open_source_ai"
+    ],
+    "uncertainties": [
+      "输入未提供 Qwen 4 的模型参数规模、许可协议、具体能力评测或开放权重细节。",
+      "输入未说明 Qwen 4 是正式发布还是预览版本，也未给出可获取渠道。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [
+      "这是 1.0 系列的预发布版本，发布说明将 instructions 行为定义为破坏性变更，需要迁移到 instructions_mode 的兼容路径。",
+      "版本升级涉及 API 兼容性与导入路径的调整（Runner、RealtimeRunner、Agent.name、导入命名空间），对现有 v0 应用存在迁移成本。",
+      "通过发布平台专用 wheel 并内置 Codex runtime，降低了对 Rust 工具链的依赖，但 v0 与 v1 包名冲突要求用户做好环境隔离。"
+    ],
+    "canonical_title": "OpenAI Agents SDK 发布 v1.0.0-alpha.4 预发布版本",
+    "category": "open_source_ai",
+    "credibility_score": 0.86,
+    "entity_names": [
+      "OpenAI",
+      "openai/openai-agents-python",
+      "Codex"
+    ],
+    "facts": [
+      "GitHub 仓库 openai/openai-agents-python 发布 v1.0.0-alpha.4 预发布版本，发布者为 markstuart-oai，发布时间为 2026-12-04T03:46:21Z。",
+      "在 v1.0.0-alpha.4 中，向 Agent 提供 instructions 时会替换 Codex 基础提示词；省略 instructions 时保留默认提示词；设置 instructions_mode=\"codex\" 可将自定义 instructions 追加到基础提示词，行为与 alpha.3 相同。",
+      "版本亮点包括：在返回最终答案前按 JSON Schema 校验、应用工具策略并延迟单个函数定义、让 Codex 在同一轮内从无效参数中恢复、连接包括沙箱内 stdio 服务器在内的 MCP 服务器、将另一个 agent 作为工具调用、使用 A2A 客户端联系已批准端点、在 Redis 存储会话检查点、在存储前过滤会话快照、使用 OpenTelemetry 追踪流，以及用脚本化 Responses API 回复进行离线测试。",
+      "升级说明要求：用 agent.run() 替换已弃用的 Codex Runner 调用并省略已弃用的 Agent.name；用 agent.start() 替换 RealtimeRunner；共享同一 SQLite 会话数据库的所有 worker 需一起升级；v0 应用可将多数 agents 导入迁移到 openai_agents.classic，将 Realtime 导入迁移到 openai_agents.realtime。",
+      "该版本以编译好的 GitHub release wheel 分发，支持标准 64 位 CPython 3.10-3.14，包含 Codex runtime，无需 Rust 工具链；发布了 Linux x86-64、Linux ARM64、macOS 11+ Apple Silicon、Windows x64 四个平台的 wheel 及对应 SHA-256 摘要。",
+      "发布说明称可用 python -I -m openai_agents.codex 离线检查安装，该检查不计费且不需要 API key，预期 Codex runtime 版本为 0.172.0。",
+      "发布说明提供了一个历史问答 tutor 示例：设置 OPENAI_API_KEY 与 OPENAI_MODEL 后运行 agent.run(prompt) 发起计费的 OpenAI Responses API 请求，示例期望回答提及 476 CE。",
+      "该版本为 alpha 预发布；v0 与 v1 使用相同的 openai-agents 包名，发布说明建议将 v0 放在独立环境中。"
+    ],
+    "id": "story-10aed8d30dc4a95808d1",
+    "importance_score": 0.55,
+    "novelty_score": 0.42,
+    "primary_source_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+    "product_names": [
+      "OpenAI Agents SDK",
+      "openai-agents",
+      "Codex runtime"
+    ],
+    "published_at": "2026-12-04T03:46:21Z",
+    "relevance_score": 0.78,
+    "source_item_ids": [
+      "item-5f11de0ecd2801a3ade7"
+    ],
+    "source_refs": [
+      {
+        "author": "markstuart-oai",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-04T03:46:21Z",
+        "published_at_role": "github_release_published_time",
+        "published_date_role": null,
+        "raw_item_id": "item-5f11de0ecd2801a3ade7",
+        "source_date": null,
+        "source_name": "GitHub · openai/openai-agents-python",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "github",
+        "statement_type": "factual_announcement",
+        "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.4",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4"
+      }
+    ],
+    "source_urls": [
+      "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4"
+    ],
+    "status": "available",
+    "topic_names": [
+      "ai_coding",
+      "open_source_ai"
+    ],
+    "uncertainties": [
+      "发布说明未提供 v1.0.0 正式版的发布时间表。",
+      "v0 与 v1 共享 openai-agents 包名对已有安装环境的具体冲突表现，发布说明未展开。",
+      "JSON Schema 校验、工具策略、MCP、A2A、Redis 会话检查点与 OpenTelemetry 追踪等功能的稳定性与兼容性细节，发布说明未说明。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [
+      "该变更将 Copilot 使用度量从单纯的用量数据扩展到与代码协作产出（拉取请求）关联的用户级指标，便于企业按用户维度评估 Copilot 使用与 PR 活动的对应关系。"
+    ],
+    "canonical_title": "GitHub Copilot 用量指标 API 用户级报告新增拉取请求活动数据",
+    "category": "ai_coding",
+    "credibility_score": 0.9,
+    "entity_names": [
+      "GitHub",
+      "Copilot"
+    ],
+    "facts": [
+      "GitHub Changelog 于 2026-12-04 发布变更：Copilot usage metrics API 中面向企业和组织的用户级 1 天与 28 天报告现已包含拉取请求活动。",
+      "每个用户行包含一个 pull_requests 对象，用于展示拉取请求活动情况。"
+    ],
+    "id": "story-58ef6a20b9be7490ef94",
+    "importance_score": 0.42,
+    "novelty_score": 0.35,
+    "primary_source_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+    "product_names": [
+      "Copilot usage metrics API"
+    ],
+    "published_at": "2026-12-04T22:38:42Z",
+    "relevance_score": 0.78,
+    "source_item_ids": [
+      "item-ed8721f5db57f7eb8741"
+    ],
+    "source_refs": [
+      {
+        "author": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-04T22:38:42Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-ed8721f5db57f7eb8741",
+        "source_date": null,
+        "source_name": "GitHub Changelog",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "factual_announcement",
+        "title": "Copilot usage metrics API adds user pull request activity",
+        "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+      }
+    ],
+    "source_urls": [
+      "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+    ],
+    "status": "updated",
+    "topic_names": [
+      "ai_coding",
+      "developer_metrics"
+    ],
+    "uncertainties": [
+      "输入摘要以省略号截断，pull_requests 对象的具体字段与统计口径未完整披露。",
+      "未说明该功能是否需要额外权限或是否对所有企业、组织默认开启。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [
+      "该文以官方名义介绍 NIM 调优对开放模型吞吐量的提升，属于厂商自述的性能主张，具体基准测试条件与复现方法尚未在摘要中给出。"
+    ],
+    "canonical_title": "NVIDIA NIM 调优使开放模型吞吐量提升 2 倍",
+    "category": "ai_infrastructure",
+    "credibility_score": 0.5,
+    "entity_names": [
+      "NVIDIA",
+      "NVIDIA NIM"
+    ],
+    "facts": [
+      "NVIDIA 开发者博客发布文章《How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models》，作者为 Rajath Narasimha，发布日期为 2026-12-04T17:49:23Z。",
+      "文章称，当新的开放模型发布时，推理团队需要快速且高效地将其投入生产，这涉及选择兼容的 checkpoint。"
+    ],
+    "id": "story-ab5c319da9a3ac07c653",
+    "importance_score": 0.55,
+    "novelty_score": 0.45,
+    "primary_source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "product_names": [
+      "NVIDIA NIM"
+    ],
+    "published_at": "2026-12-04T17:49:23Z",
+    "relevance_score": 0.82,
+    "source_item_ids": [
+      "item-173dc41b4f6961ff07dd"
+    ],
+    "source_refs": [
+      {
+        "author": "Rajath Narasimha",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-04T17:49:23Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-173dc41b4f6961ff07dd",
+        "source_date": null,
+        "source_name": "NVIDIA Developer Blog",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "factual_announcement",
+        "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+      }
+    ],
+    "source_urls": [
+      "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+    ],
+    "status": "announced",
+    "topic_names": [
+      "AI推理",
+      "开放模型",
+      "模型调优",
+      "吞吐量优化"
+    ],
+    "uncertainties": [
+      "“2 倍吞吐量”的具体测试模型、硬件配置、基线以及是否覆盖所有开放模型均不明确。",
+      "文章摘要仅截断至 checkpoint 选择环节，调优方法细节无法从输入确认。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [
+      "三种方式覆盖了部署前评测、运行期监控与外部式对抗审计三种不同阶段，构成一个多层次的度量框架，而非单一指标。",
+      "官方自述方法论文章属于对流程的说明，本身不构成对任何具体模型对齐水平的证据。"
+    ],
+    "canonical_title": "OpenAI 发文介绍其对齐度量方法：静态评测、训练与部署监控及对抗性审计",
+    "category": "ai_models",
+    "credibility_score": 0.7,
+    "entity_names": [
+      "OpenAI"
+    ],
+    "facts": [
+      "OpenAI 在官方博客文章《How we measure alignment》中表示，其通过对齐度量包括静态评测（static evals）、训练与部署期间的监控，以及对抗性审计三种方式。",
+      "该文章称会说明每种方法能揭示什么以及其不足之处。"
+    ],
+    "id": "story-66399d54700d7daeaa74",
+    "importance_score": 0.45,
+    "novelty_score": 0.3,
+    "primary_source_url": "https://openai.com/index/how-we-measure-alignment",
+    "product_names": [],
+    "published_at": "2026-12-03T12:00:00Z",
+    "relevance_score": 0.6,
+    "source_item_ids": [
+      "item-945434b71ed25cba0649"
+    ],
+    "source_refs": [
+      {
+        "author": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-03T12:00:00Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-945434b71ed25cba0649",
+        "source_date": null,
+        "source_name": "OpenAI News",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "factual_announcement",
+        "title": "How we measure alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment"
+      }
+    ],
+    "source_urls": [
+      "https://openai.com/index/how-we-measure-alignment"
+    ],
+    "status": "available",
+    "topic_names": [
+      "alignment",
+      "evaluation",
+      "monitoring",
+      "adversarial auditing"
+    ],
+    "uncertainties": [
+      "文章正文仅有摘要式内容，未披露各方法的具体指标、数据集、审计频率或适用模型范围。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [
+      "该条目属于 GitHub 官方更新日志，可作为版本发布信息的原始事实来源；但摘要未披露各版本具体功能变更内容，需查阅原文获取细节。"
+    ],
+    "canonical_title": "GitHub 发布 2026 年 11 月 VS Code 中 GitHub Copilot 更新日志",
+    "category": "产品更新",
+    "credibility_score": 0.85,
+    "entity_names": [
+      "GitHub",
+      "Visual Studio Code"
+    ],
+    "facts": [
+      "GitHub Changelog 发布标题为“GitHub Copilot in VS Code, November 2026 releases”的文章，发布时间为 2026-12-04T20:53:47Z。",
+      "该更新日志涵盖 VS Code v1.145、v1.146、v1.147 和 v1.148 的主要更新，这些版本于 2026 年 11 月期间发布。"
+    ],
+    "id": "story-f951566922d4cf0a415a",
+    "importance_score": 0.32,
+    "novelty_score": 0.2,
+    "primary_source_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+    "product_names": [
+      "GitHub Copilot",
+      "VS Code v1.145",
+      "VS Code v1.146",
+      "VS Code v1.147",
+      "VS Code v1.148"
+    ],
+    "published_at": "2026-12-04T20:53:47Z",
+    "relevance_score": 0.62,
+    "source_item_ids": [
+      "item-176cbcb97efa2ed5e936"
+    ],
+    "source_refs": [
+      {
+        "author": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-04T20:53:47Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-176cbcb97efa2ed5e936",
+        "source_date": null,
+        "source_name": "GitHub Changelog",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "factual_announcement",
+        "title": "GitHub Copilot in VS Code, November 2026 releases",
+        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+      }
+    ],
+    "source_urls": [
+      "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+    ],
+    "status": "updated",
+    "topic_names": [
+      "AI 编程",
+      "开发工具更新"
+    ],
+    "uncertainties": [
+      "摘要与内容摘录仅提及四个 VS Code 版本号及发布时间范围，未列出各版本的具体功能、修复项或 Copilot 相关变更细节。",
+      "2026 年 11 月期间各版本的具体发布日期未在输入中给出。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [
+      "该案例来自 OpenAI 官方客户故事页面，属于官方一手信息，但内容由 OpenAI 与客户联合呈现，涉及成效描述时宜视为厂商叙事，而非独立验证的性能结论。",
+      "案例将 Codex 的用途扩展到内部知识问答、会议准备与代码交付等多个环节，反映出编码模型在企业内部工具建设中的通用化应用方向。"
+    ],
+    "canonical_title": "OpenAI 客户案例：Sierra 借助 Codex 在两天内完成原需三个月的工作",
+    "category": "ai_coding",
+    "credibility_score": 0.35,
+    "entity_names": [
+      "Sierra",
+      "OpenAI",
+      "Codex"
+    ],
+    "facts": [
+      "OpenAI 官网发布 Sierra 客户案例，标题为“Sierra completes 3 months of work in 2 days with Codex”。",
+      "该案例称，Sierra 使用 Codex 构建并扩展一个内部 AI 平台。",
+      "文中称该内部 AI 平台帮助员工查找答案、准备会议、交付代码等。"
+    ],
+    "id": "story-3c1657626c6356aabf6a",
+    "importance_score": 0.4,
+    "novelty_score": 0.5,
+    "primary_source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "product_names": [
+      "Codex"
+    ],
+    "published_at": "2026-12-04T00:00:00Z",
+    "relevance_score": 0.72,
+    "source_item_ids": [
+      "item-d5586bff1aad9fb6a4c5"
+    ],
+    "source_refs": [
+      {
+        "author": null,
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-04T00:00:00Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-d5586bff1aad9fb6a4c5",
+        "source_date": null,
+        "source_name": "OpenAI News",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "factual_announcement",
+        "title": "Sierra completes 3 months of work in 2 days with Codex",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      }
+    ],
+    "source_urls": [
+      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    ],
+    "status": "unknown",
+    "topic_names": [
+      "ai_models",
+      "ai_coding"
+    ],
+    "uncertainties": [
+      "“两天完成三个月工作”的具体衡量口径、统计方式与原始数据未在摘要中披露。",
+      "内部 AI 平台的规模、上线范围与员工实际使用效果缺乏独立第三方验证。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [],
+    "canonical_title": "AI 是否重新发现 NSA 自 2015 年起已知的密码学攻击？",
+    "category": "security_research",
+    "credibility_score": 0.2,
+    "entity_names": [
+      "NSA"
+    ],
+    "facts": [],
+    "id": "story-207be92fa55ae52fc27e",
+    "importance_score": 0.45,
+    "novelty_score": 0.6,
+    "primary_source_url": "https://an.dywa.ng/ecc.html",
+    "product_names": [],
+    "published_at": "2026-12-04T16:00:11Z",
+    "relevance_score": 0.35,
+    "source_item_ids": [
+      "item-095c684f0bbae22808e3"
+    ],
+    "source_refs": [
+      {
+        "author": "cbeuw",
+        "date_precision": null,
+        "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-04T16:00:11Z",
+        "published_at_role": "hn_submission_time",
+        "published_date_role": null,
+        "raw_item_id": "item-095c684f0bbae22808e3",
+        "source_date": null,
+        "source_name": "Hacker News",
+        "source_role": "community_discovery",
+        "source_timezone": null,
+        "source_type": "hacker_news",
+        "statement_type": "unverified_lead",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html"
+      }
+    ],
+    "source_urls": [
+      "https://an.dywa.ng/ecc.html",
+      "https://news.ycombinator.com/item?id=50762585"
+    ],
+    "status": "rumor",
+    "topic_names": [
+      "密码学",
+      "椭圆曲线密码学",
+      "AI 安全研究"
+    ],
+    "uncertainties": [
+      "该输入仅为社区发现链接，摘要与内容摘录均为空，无法确认文中所述攻击的具体对象、技术细节与真实性。",
+      "“NSA 自 2015 年起已知”这一说法在输入中没有一手证据支撑。",
+      "AI 是否真正独立重新发现了相关密码学攻击，尚无法从输入中核实。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  },
+  {
+    "analysis": [
+      "该条目被标记为 official_primary 和 factual_announcement，属于官方一手来源的汇总性公告，但正文内容仅为 iframe 的说明文字，未包含具体新闻条目细节。"
+    ],
+    "canonical_title": "谷歌发布2026年11月AI新闻汇总",
+    "category": "AI产品与行业动态",
+    "credibility_score": 0.7,
+    "entity_names": [
+      "Google"
+    ],
+    "facts": [
+      "Google AI 于2026年12月3日发布标题为《The latest AI news we announced in November 2026》的官方文章，汇总2026年11月的AI新闻。",
+      "该文章发布在 blog.google 的 innovation-and-ai/technology/ai 路径下，署名为 News from Google Team。"
+    ],
+    "id": "story-b35160a7e09a36e9cdc3",
+    "importance_score": 0.2,
+    "novelty_score": 0.1,
+    "primary_source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "product_names": [],
+    "published_at": "2026-12-03T17:00:00Z",
+    "relevance_score": 0.35,
+    "source_item_ids": [
+      "item-b609acd62fea23332e1a"
+    ],
+    "source_refs": [
+      {
+        "author": "News from Google Team",
+        "date_precision": null,
+        "discussion_url": null,
+        "fetched_at": "2026-12-05T02:03:05.890323Z",
+        "practice_signal_kind": null,
+        "published_at": "2026-12-03T17:00:00Z",
+        "published_at_role": "feed_entry_time",
+        "published_date_role": null,
+        "raw_item_id": "item-b609acd62fea23332e1a",
+        "source_date": null,
+        "source_name": "Google AI",
+        "source_role": "official_primary",
+        "source_timezone": null,
+        "source_type": "rss",
+        "statement_type": "factual_announcement",
+        "title": "The latest AI news we announced in November 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+      }
+    ],
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    ],
+    "status": "announced",
+    "topic_names": [
+      "ai_models",
+      "ai_infrastructure"
+    ],
+    "uncertainties": [
+      "文章正文抓取内容仅为 iframe 描述（“iframe showing a hero asset moving through image cards depicting different AI news updates”），2026年11月具体发布了哪些AI产品、模型或更新无法从现有输入确认。",
+      "topic_candidates 中标注了 ai_models 与 ai_infrastructure，但正文未给出对应细节，无法确认具体涉及哪些模型或基础设施项目。"
+    ],
+    "updated_at": "2026-12-05T02:05:34.697836Z"
+  }
+]
